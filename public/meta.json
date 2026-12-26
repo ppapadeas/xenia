@@ -474,6 +474,13 @@
 "date": "1966-04",
 "n": 68
 },
+"KTX": {
+"title": "Πηγή δεδομένων: Ν.Π.Δ.Δ. ΕΛΛΗΝΙΚΟ ΚΤΗΜΑΤΟΛΟΓΙΟ, Ψηφιακός Χάρτης",
+"url": "https://maps.ktimatologio.gr/",
+"kind": "επίσημο",
+"date": "2026-12-26",
+"n": 44
+},
 "OSM": {
 "title": "OpenStreetMap",
 "url": "https://www.openstreetmap.org/",
