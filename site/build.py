@@ -24,6 +24,11 @@ for b in DB['buildings']:
             if c['check'] in('χωρίς αντιστοίχιση σε πηγή','πρώτη καταγραφή'): e['w']=1
             if f=='coords': e['k']=c['check']
             if f=='kaek' and c['check']=='πιθανή ταύτιση': e['p']=1
+            if c['check']=='έλεγχος μηχανικού': e['ok']=1
+        for e in g.values():
+            if e.get('ok') and f=='kaek':   # ο έλεγχος του μηχανικού υπερισχύει
+                e.pop('p',None)
+                e['n']=[m for m in (re.sub(r',? ?(?:η|Η) θέση είναι πιθανή\.?','',n) for n in e['n']) if m]
         F[f]=list(g.values())
     ys=[int(y) for f in('year','d_design','d_build','d_open','d_renov') for c in b['fields'].get(f,[]) if 'δεκαετ' not in c['value'] for y in re.findall(r'\b19[5-7]\d\b',c['value'])]
     A=F.get('architect',[]); sur=sorted({p for a in A for p in parts(a['v'])})
@@ -32,6 +37,7 @@ for b in DB['buildings']:
             if p.strip(): names[p.split()[-1]].append(p.strip())
     main=max(A,key=lambda a:len(a['s']))['v'] if A else ''
     o=dict(id=b['id'],name=b['name'],region=b['region'],type=b['type'],st=b['status_key'],y=min(ys) if ys else 0,arch=main,sur=sur,set='s' if b['id'] in SEA else 'm' if b['id'] in MT else 'p',pos=b['position_check'],f=F,m=[{k:v for k,v in m.items() if v} for m in b['media']])
+    if b.get('confirmed'): o['ok']=1
     if PH.get(b['id']):
         small=lambda p,d:re.sub(r'^photos/(.+)\.\w+$',rf'photos/{d}/\1.webp',p)
         o['ph']=[{**p,'file':small(p['file'],'m'),'s':small(p['file'],'s')} for p in PH[b['id']]]
