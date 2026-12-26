@@ -7,3 +7,5 @@
 - `public/`: ό,τι δημοσιεύεται. Παράγεται, δεν αλλάζει με το χέρι.
 
 Χτίσιμο: `python3 site/build.py public` (μόνο Python 3). Οι φωτογραφίες μπαίνουν στο `public/photos/`.
+
+Δημοσίευση: κάθε push στο `main` που αλλάζει το `public/` τρέχει το `.github/workflows/publish.yml`, που στέλνει τα αρχεία στο Cloudflare Worker `xenia-papadeas` (`publish/worker.js`). Δεν υπάρχει αποθηκευμένος κωδικός: ο Worker δέχεται μόνο την υπογεγραμμένη ταυτότητα αυτής της ροής. Αλλαγή στο ίδιο το `worker.js` θέλει χωριστή εγκατάσταση στο Cloudflare.

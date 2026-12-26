@@ -1,0 +1,17 @@
+name: Δημοσίευση
+on:
+  push:
+    branches: [main]
+    paths: [public/**, publish/upload.py, .github/workflows/publish.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write
+concurrency: publish
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 publish/upload.py

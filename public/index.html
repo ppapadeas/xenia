@@ -54,7 +54,7 @@ footer{background:var(--ink);color:#fff;padding:30px var(--p)}footer p{margin:0 
 @media(max-width:900px){.art{position:static!important;height:340px!important}.hero{min-height:0}#mapw{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media(max-width:560px){#bar select{flex:1 1 100%}#bar button{flex:1}}</style></head><body>
-<nav id="nav" aria-label="Κύρια"><a class="logo" href="#top">ΞΕΝΙΑ</a><div><a href="#top" data-v="top">Αφίσες</a><a href="#chartis" data-v="chartis">Χάρτης</a><a href="#piges" data-v="piges">Πηγές και βιβλιογραφία</a></div></nav>
+<nav id="nav" aria-label="Κύρια"><a class="logo" href="#top">ΞΕΝΙΑ</a><div><a href="#chartis" data-v="map">Χάρτης</a><a href="#lista" data-v="lista">Λίστα</a><a href="#piges" data-v="piges">Πηγές και βιβλιογραφία</a></div></nav>
 <main>
 <div id="home"><header class="hero" id="hero"><div><h1>ΞΕΝΙΑ</h1><p>Τα κτίρια που έχτισε ή λειτούργησε ο ΕΟΤ για να υποδεχτεί τον κόσμο. Πού βρίσκονται, ποιος τα σχεδίασε και τι απέγιναν.</p></div><svg class="art" aria-hidden="true" viewBox="0 0 1280 640" preserveAspectRatio="xMaxYMax slice" style="position:absolute;inset:0;width:100%;height:100%;display:block"><path fill="#1d3fa6" d="M0 0h1280v640H0z"/><circle cx="930" cy="262" r="226" fill="#f2431d"/><path fill="#ffc21a" d="M0 560L190 470L420 520L640 440L900 520L1280 430V640H0z"/><path fill="#fff" d="M628 290h628v152h-628z"/><path fill="#10162e" d="M641 306h58v54h-58zM709 306h58v54h-58zM777 306h58v54h-58zM845 306h58v54h-58zM913 306h58v54h-58zM981 306h58v54h-58zM1049 306h58v54h-58zM1117 306h58v54h-58zM1185 306h58v54h-58zM641 372h58v54h-58zM709 372h58v54h-58zM777 372h58v54h-58zM845 372h58v54h-58zM913 372h58v54h-58zM981 372h58v54h-58zM1049 372h58v54h-58zM1117 372h58v54h-58zM1185 372h58v54h-58z"/><path fill="#f2431d" d="M641 340h58v20h-58zM709 306h24v54h-24zM913 340h58v20h-58zM981 306h24v54h-24zM1185 340h58v20h-58z"/><path fill="#8cc9e8" d="M777 340h58v20h-58zM845 306h24v54h-24zM1049 340h58v20h-58zM1117 306h24v54h-24z"/><path fill="#ffc21a" d="M641 372h24v54h-24zM709 406h58v20h-58zM913 372h24v54h-24zM981 406h58v20h-58zM1185 372h24v54h-24z"/><path fill="#fff" d="M777 372h24v54h-24zM845 406h58v20h-58zM1049 372h24v54h-24zM1117 406h58v20h-58z"/><path fill="#fff" d="M631 432h10v78h-10zM699 432h10v78h-10zM767 432h10v78h-10zM835 432h10v78h-10zM903 432h10v78h-10zM971 432h10v78h-10zM1039 432h10v78h-10zM1107 432h10v78h-10zM1175 432h10v78h-10zM1243 432h10v78h-10z"/><path fill="#8cc9e8" d="M0 566h1280v74H0z"/><path fill="#fff" d="M80 588h260v6H80zM420 610h340v6H420zM860 590h300v6H860z"/></svg></header>
 <section class="sec"><div class="lead"><h2 id="ttl">97 κτίρια</h2></div>
@@ -95,7 +95,7 @@ function art(r,big){const c=PAL[r.st];let b='',o='',p='';
 const poster=r=>{const c=PAL[r.st];return`<a class="po" href="#${r.id}" style="background:${c[0]};color:${c[1]}${r.st=='D'?';box-shadow:inset 0 0 0 3px #10162e':''}">${r.ph?`<img src="${esc(r.ph.file)}" alt="" loading="lazy">`:art(r)}<div><h3>${esc(r.name)}</h3><p>${esc([r.region,r.y].filter(Boolean).join(', '))}</p></div></a>`};
 const get=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()});
 Promise.all([get('buildings.json'),get('meta.json')]).then(([X,M])=>{
- const lab=Object.fromEntries(M.fields.map(f=>[f.key,f.label]));let k=null,all=false,sel='paliouri',view='top',z=1;
+ const lab=Object.fromEntries(M.fields.map(f=>[f.key,f.label]));let k=null,all=false,sel='paliouri',view='map',z=1;
  $('upd').textContent='Τελευταία ενημέρωση της βάσης: '+M.updated.split('-').reverse().join('.')+'. Κάθε διόρθωση είναι ευπρόσδεκτη.';
  const ys=X.map(x=>x.y).filter(Boolean),y0=Math.min(...ys),y1=Math.max(...ys),TT=`${X.length} κτίρια, ${y1-y0} χρόνια`;
  $('ttl').textContent=TT;
@@ -104,10 +104,10 @@ Promise.all([get('buildings.json'),get('meta.json')]).then(([X,M])=>{
  const hay=new Map(X.map(x=>[x.id,norm([x.name,x.region,x.type,x.y,...['architect','address','alt','name_now','year'].flatMap(f=>(x.f[f]||[]).map(c=>c.v))].join(' '))]));
  const hits=()=>{const q=norm($('q').value.trim());return X.filter(x=>(!k||x.st==k)&&(!$('ft').value||x.type==$('ft').value)&&(!$('fa').value||x.sur.includes($('fa').value))&&(!q||hay.get(x.id).includes(q)))};
  const pickd=()=>{const x=X.find(x=>x.id==sel);$('pick').innerHTML=poster(x)};
- function draw(){const h=hits(),filt=h.length<X.length,mp=view=='chartis',n=all||filt?h.length:30;
+ function draw(){const h=hits(),filt=h.length<X.length,mp=view=='map',n=all||filt?h.length:30;
   $('states').innerHTML=Object.keys(S).map(s=>`<button type="button" data-k="${s}" aria-pressed="${k==s}" style="background:${PAL[s][0]};color:${PAL[s][1]};box-shadow:${k==s?`inset 0 0 0 6px ${s=='C'?'#fff':'#10162e'}`:'none'}"><span class="x">${X.filter(x=>x.st==s).length}</span><span>${S[s]}</span></button>`).join('');
   $('n').textContent=h.length?`${h.length} από ${X.length} κτίρια`:'Κανένα κτίριο με αυτά τα φίλτρα.';
-  $('grid').hidden=mp;$('mapb').hidden=!mp;$('more').hidden=mp||n>=h.length;$('more').textContent=`Δείξε και τις ${h.length} αφίσες`;
+  $('grid').hidden=mp;$('mapb').hidden=!mp;$('more').hidden=mp||n>=h.length;$('more').textContent=`Δείξε και τα ${h.length} κτίρια`;
   if(!mp){$('grid').innerHTML=h.slice(0,n).map(poster).join('');return}
   const seen={};$('map').style.width=z*100+'%';
   $('map').innerHTML=`<svg aria-hidden="true" viewBox="0 0 836 724"><path fill="#8cc9e8" d="M0 0h836v724H0z"/><path d="${M.coast.ot}" fill="#b9dff0"/><path d="${M.coast.gr}" fill="#fff" stroke="#10162e" stroke-width="${.8/z}"/></svg>`+h.filter(x=>x.xy).map(x=>{const q=x.xy.map(Math.round).join(),i=seen[q]=(seen[q]??-1)+1,c=x.st=='D'?'#fff':PAL[x.st][0],ok=x.pos=='ταυτισμένο κτίριο';return`<button class="dot" type="button" data-i="${x.id}" title="${esc(x.name)}" aria-label="${esc(x.name)}" aria-pressed="${x.id==sel}" style="left:calc(${x.xy[0]}% + ${i?Math.round(13*Math.cos(i*2.2)):0}px);top:calc(${x.xy[1]}% + ${i?Math.round(13*Math.sin(i*2.2)):0}px)"><i style="${x.st=='D'?`background:linear-gradient(45deg,#fff 40%,#10162e 40% 60%,#fff 60%);border-style:${ok?'solid':'dashed'}`:`background:${ok?c:`radial-gradient(${c} 32%,#fff 38%)`}`}"></i></button>`}).join('');
@@ -144,13 +144,13 @@ Promise.all([get('buildings.json'),get('meta.json')]).then(([X,M])=>{
  const secs=[...new Set(M.bib.map(b=>b.section))],kinds={'επίσημο':'Επίσημα έγγραφα','έρευνα ή αρχείο':'Έρευνα και αρχεία','τύπος':'Τύπος','άλλο':'Άλλες πηγές'},src=Object.values(M.sources).sort((a,b)=>b.n-a.n),kn=[...new Set(src.map(s=>s.kind))];
  const A=(u,t)=>u?`<a href="${esc(u)}">${esc(t)}</a>`:esc(t);
  $('bib').innerHTML=`<header class="ph"><h1>Πηγές και<br>βιβλιογραφία</h1><p>Πρώτα η γενική βιβλιογραφία για το πρόγραμμα, μετά οι πηγές από όπου προέρχονται τα στοιχεία των κτιρίων. Σε κάθε τίτλο γράφουμε αν τον έχουμε διαβάσει.</p></header>`+secs.map((s,i)=>`<section><div style="background:${BC[i%5][0]};color:${BC[i%5][1]}"><h2>${esc(s)}</h2></div><ul>${M.bib.filter(b=>b.section==s).map(b=>`<li>${A(b.url,b.citation)}<br><span class="small">${V[b.verification]||''}</span></li>`).join('')}</ul></section>`).join('')+`<div class="sec" style="border-top:3px solid #10162e;padding-bottom:30px"><h2>Οι πηγές των στοιχείων</h2><p style="margin:0">Ο αριθμός δείχνει σε πόσα από τα ${X.length} κτίρια χρησιμοποιείται η πηγή.</p></div>`+kn.map((t,i)=>`<section><div style="background:${BC[(i+1)%5][0]};color:${BC[(i+1)%5][1]}"><h2>${esc(kinds[t]||cap(t))}</h2></div><ul>${src.filter(s=>s.kind==t).map(s=>`<li class="n"><span class="x">${s.n||'–'}</span><span>${A(s.url,s.title)}</span></li>`).join('')}</ul></section>`).join('');
- let last='';function route(){const h=decodeURIComponent(location.hash.slice(1)),x=X.find(x=>x.id==h);view=x?'one':['chartis','piges'].includes(h)?h:'top';
-  $('home').hidden=view=='one'||view=='piges';$('one').hidden=view!='one';$('bib').hidden=view!='piges';$('hero').hidden=$('prog').hidden=view=='chartis';
-  if(view=='chartis')$('ttl').textContent='Ο χάρτης των Ξενία';else $('ttl').textContent=TT;
+ let last='';function route(){const h=decodeURIComponent(location.hash.slice(1)),x=X.find(x=>x.id==h);view=x?'one':['lista','piges'].includes(h)?h:'map';
+  $('home').hidden=view=='one'||view=='piges';$('one').hidden=view!='one';$('bib').hidden=view!='piges';$('hero').hidden=$('prog').hidden=view!='map'||h=='chartis';
+  $('ttl').textContent=h=='chartis'?'Ο χάρτης των Ξενία':TT;
   const c=x?PAL[x.st]:view=='piges'?['#ffc21a','#10162e']:['#1d3fa6','#fff'];$('nav').style.background=c[0];$('nav').style.color=c[1];
   document.querySelectorAll('nav [data-v]').forEach(a=>a.dataset.v==view?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   if(x)one(x);else if(view!='piges')draw();document.title=x?x.name:'Τα Ξενία της Ελλάδας';
-  if(last){if(view=='top'&&last.y&&last.v=='one')scrollTo(0,last.y);else scrollTo(0,0)}last={v:view,y:view=='top'?0:last?.y||0}}
+  if(last){if(view=='lista'&&last.y&&last.v=='one')scrollTo(0,last.y);else scrollTo(0,0)}last={v:view,y:view=='lista'?0:last?.y||0}}
  document.addEventListener('click',e=>{if(e.target.closest('#grid a'))last.y=scrollY});
  $('states').onclick=e=>{const b=e.target.closest('button');if(!b)return;k=k==b.dataset.k?null:b.dataset.k;draw();$('states').querySelector(`[data-k="${b.dataset.k}"]`).focus()};
  $('q').oninput=$('ft').onchange=$('fa').onchange=draw;$('clr').onclick=()=>{k=null;$('q').value=$('ft').value=$('fa').value='';draw()};$('more').onclick=()=>{all=true;draw()};
