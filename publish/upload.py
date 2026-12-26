@@ -31,6 +31,6 @@ print(len(new), 'αρχεία στη δημοσιευμένη έκδοση')
 time.sleep(70)
 page = call('GET', HOST + '/', '')
 assert page == files['index.html'].read_bytes(), 'η δημόσια σελίδα δεν είναι η νέα έκδοση'
-for name in ('buildings.json', 'meta.json'):
+for name in (n for n in files if not n.startswith('photos/')):
     assert call('GET', f'{HOST}/{name}', '') == files[name].read_bytes(), name
 print('η δημόσια σελίδα είναι η νέα έκδοση')
