@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="el"><head><meta charset="utf-8">
+<title>Τα Ξενία της Ελλάδας</title>
+<meta name="description" content="Τεκμηρίωση των 97 κτιρίων Ξενία του ΕΟΤ: χάρτης, ιστορικό, συντελεστές, σημερινή κατάσταση και πηγή σε κάθε στοιχείο."><link rel="canonical" href="https://xenia.papadeas.gr/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Geologica:wght@400;600;700&family=Sofia+Sans+Extra+Condensed:wght@900&display=swap">
+<style>
+:root{color-scheme:light;--ink:#10162e;--cob:#1d3fa6;--red:#f2431d;--yel:#ffc21a;--sky:#8cc9e8;--p:max(20px,4vw)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Geologica,"Noto Sans",sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+a{color:inherit;text-underline-offset:4px}main a:hover{color:var(--cob)}
+h1,.logo{font-family:"Dela Gothic One",Geologica,sans-serif;font-weight:400;line-height:1.04;margin:0;overflow-wrap:break-word}
+h2,h3,.x{font-family:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;font-weight:900;line-height:.98;margin:0;text-wrap:balance}
+h2{font-size:clamp(38px,4.4vw,54px)}p{margin:0 0 14px}
+button,select,input{font:inherit;color:inherit;border-radius:0}button{cursor:pointer}
+:focus-visible{outline:4px solid var(--red);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:4px 28px;justify-content:space-between;padding:12px var(--p);position:relative;z-index:2}
+nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline}nav .logo{font-size:24px;font-weight:400}
+nav div{display:flex;flex-wrap:wrap;gap:0 26px}nav a[aria-current]{box-shadow:inset 0 -4px currentColor}
+.hero{position:relative;background:var(--cob);color:#fff;min-height:min(620px,56vw)}.hero>div{position:relative;z-index:1;padding:36px var(--p);max-width:640px}
+.hero h1{font-size:clamp(60px,9vw,116px)}.hero p{font-size:21px;line-height:1.45;margin-top:22px;max-width:23em}
+.sec{padding:52px var(--p)}.lead{display:flex;flex-wrap:wrap;gap:16px 56px;align-items:end;justify-content:space-between}.lead p{margin:0;max-width:36em}
+#states{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,46%),1fr));margin:30px 0 14px;border:3px solid var(--ink)}
+#states button{border:0;text-align:left;font-weight:600;font-size:15px;line-height:1.25;padding:12px 14px 14px;min-height:92px;display:flex;flex-direction:column;justify-content:space-between;gap:8px}#states .x{font-size:34px}
+#bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}#bar>*{height:50px;border:3px solid var(--ink);background:#fff;padding:0 12px;font-size:16px}#q{flex:2 1 220px}#bar select{flex:1 1 180px;text-indent:6px}#bar button,.btn{font-weight:700}#bar button[aria-pressed=true],.btn{background:var(--ink);color:#fff}
+.btn{border:0;min-height:52px;padding:0 24px;margin-top:26px}
+#grid,.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(162px,46%),1fr));gap:14px}
+.po{display:flex;flex-direction:column;text-decoration:none;transition:transform .15s}main a.po:hover{transform:translateY(-5px);color:inherit}.po svg{display:block;width:100%}.po img{display:block;width:100%;aspect-ratio:120/104;object-fit:cover}.po div{padding:12px 12px 14px}.po h3{font-size:25px}.po p{margin:7px 0 0;font-size:14px;line-height:1.35}
+#mapw{display:grid;grid-template-columns:minmax(0,3fr) minmax(220px,1fr);gap:14px;align-items:start}#scr{overflow:auto;max-height:86vh;background:var(--sky)}#map{position:relative}#map svg,.mini svg{display:block;width:100%;height:auto}
+.dot{position:absolute;width:28px;height:28px;margin:-14px 0 0 -14px;border:0;background:none;padding:6px}.dot i{display:block;height:16px;border:2px solid var(--ink);border-radius:50%}.dot:hover,.dot[aria-pressed=true]{z-index:3}.dot:hover i,.dot[aria-pressed=true] i{transform:scale(1.5)}
+.zoom{display:flex;gap:8px;margin-bottom:10px}.zoom button{width:50px;height:50px;border:3px solid var(--ink);background:#fff;font-weight:700;font-size:22px}
+.key{display:grid;gap:6px;font-size:14px;margin-top:14px}.key span{display:flex;gap:10px;align-items:center}.key i{flex:none;width:16px;height:16px;border:2px solid var(--ink);border-radius:50%}
+.small{font-size:14px;color:#454e6e}
+#tl0{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr))}#tl0 li,.tl li{padding:16px 18px 20px}#tl0 b,.tl b{font-size:48px;display:block;margin-bottom:8px}#tl0 span,.tl span{display:block;font-size:16px;line-height:1.4}
+.bh{display:flex;flex-wrap:wrap}.bh>div:first-child{flex:1 1 440px;padding:34px var(--p) 40px;display:flex;flex-direction:column;justify-content:space-between;gap:36px}.bh h1{font-size:clamp(34px,4.7vw,64px)}.bh .big{font-size:20px;margin:16px 0 0}
+.bh .pic{flex:1 1 460px;min-height:clamp(300px,42vw,540px);position:relative}.bh figure{margin:0;position:absolute;inset:0}.bh figure img{display:block;width:100%;height:100%;object-fit:cover}.bh figcaption{position:absolute;right:0;bottom:0;background:#fff;color:var(--ink);font-size:14px;line-height:1.4;padding:6px 12px;max-width:100%}.bh .pic svg{position:absolute;inset:0;width:100%;height:100%}
+.now{background:#fff;color:var(--ink);padding:18px 20px;border:3px solid var(--ink)}.now b.x{font-size:32px;display:block;margin-bottom:8px}.now p{margin:6px 0 0}.now p+p{font-size:15px;color:#454e6e}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:44px 56px}.cols h2,.sec>h2{margin-bottom:18px;font-size:44px}
+dl{margin:0}dl>div{padding:12px 0;border-top:3px solid var(--ink)}dt{font-size:14px;color:#454e6e}dd{margin:0;font-weight:600;font-size:18px;overflow-wrap:anywhere}dd+dd{margin-top:8px}dd small{display:block;font-weight:400;font-size:14px;color:#454e6e;line-height:1.4}
+.fn{display:inline-block;font:700 12px/20px Geologica,sans-serif;min-width:20px;text-align:center;background:var(--yel);color:var(--ink);margin-left:5px;text-decoration:none;vertical-align:2px}.tl .fn,.bh .fn{background:#fff;box-shadow:inset 0 0 0 1px var(--ink)}
+.tag{display:inline-block;background:var(--red);font-size:13px;font-weight:600;padding:1px 8px;margin-left:8px;color:var(--ink)}.gap{color:#5a6380;border-bottom:2px dotted #8c94ad}
+.tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr))}
+.src{margin:0;padding:0;list-style:none}.src li{padding:9px 0 9px 42px;position:relative;scroll-margin-top:20px}.src li:target{background:#fff1c4}.src b{position:absolute;left:0;top:11px;width:28px;text-align:center;background:var(--yel);font-size:14px;line-height:26px}
+.med{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:16px}.med a{display:flex;flex-direction:column;justify-content:space-between;gap:26px;padding:18px;min-height:170px;text-decoration:none;color:var(--ink)}.med a:hover u{text-decoration-thickness:3px}.med .x{font-size:28px;display:block;margin-bottom:6px}
+.lack{background:#e6e9f1}.lack p{margin:0;max-width:60em}
+.pn{display:flex;flex-wrap:wrap;gap:0;border-top:3px solid var(--ink)}.pn a{flex:1 1 260px;padding:22px var(--p);text-decoration:none;font-size:15px}.pn a b{font-size:30px;display:block}.pn a+a{text-align:right;background:var(--yel)}.pn a:hover b{text-decoration:underline}
+.bib section{display:flex;flex-wrap:wrap}.bib section>div{flex:1 1 280px;padding:30px var(--p)}.bib ul{flex:2.4 1 440px;margin:0;padding:18px var(--p) 34px;list-style:none}.bib li{padding:14px 0;border-top:3px solid var(--ink);overflow-wrap:anywhere}.bib li:first-child{border:0}.bib .n{display:grid;grid-template-columns:58px 1fr;gap:16px;align-items:baseline}.bib .n .x{font-size:36px}
+.ph{padding:30px var(--p) 48px;background:var(--yel)}.ph h1{font-size:clamp(38px,6.2vw,82px);margin-bottom:20px}.ph p{max-width:36em;font-size:18px;margin:0}
+/* λειτουργία το 1966 */
+.y66{background:var(--ink);color:#fff;padding:44px var(--p) 50px}.y66 h2{font-size:44px;margin:0 0 20px}.y66 dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0 36px}.y66 dl>div{border-color:#ffc21a}.y66 dt,.y66 dd small{color:#c9d0e4}.y66 .pr{display:flex;justify-content:space-between;gap:14px;font-size:16px;font-weight:500}.y66 .pr b{white-space:nowrap;color:#ffc21a}
+footer{background:var(--ink);color:#fff;padding:30px var(--p)}footer p{margin:0 0 6px;font-size:15px}
+.art{position:absolute;inset:0}
+@media(max-width:900px){.art{position:static!important;height:340px!important}.hero{min-height:0}#mapw{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(max-width:560px){#bar select{flex:1 1 100%}#bar button{flex:1}}</style></head><body>
+<nav id="nav" aria-label="Κύρια"><a class="logo" href="#top">ΞΕΝΙΑ</a><div><a href="#top" data-v="top">Αφίσες</a><a href="#chartis" data-v="chartis">Χάρτης</a><a href="#piges" data-v="piges">Πηγές και βιβλιογραφία</a></div></nav>
+<main>
+<div id="home"><header class="hero" id="hero"><div><h1>ΞΕΝΙΑ</h1><p>Τα κτίρια που έχτισε ή λειτούργησε ο ΕΟΤ για να υποδεχτεί τον κόσμο. Πού βρίσκονται, ποιος τα σχεδίασε και τι απέγιναν.</p></div><svg class="art" aria-hidden="true" viewBox="0 0 1280 640" preserveAspectRatio="xMaxYMax slice" style="position:absolute;inset:0;width:100%;height:100%;display:block"><path fill="#1d3fa6" d="M0 0h1280v640H0z"/><circle cx="930" cy="262" r="226" fill="#f2431d"/><path fill="#ffc21a" d="M0 560L190 470L420 520L640 440L900 520L1280 430V640H0z"/><path fill="#fff" d="M628 290h628v152h-628z"/><path fill="#10162e" d="M641 306h58v54h-58zM709 306h58v54h-58zM777 306h58v54h-58zM845 306h58v54h-58zM913 306h58v54h-58zM981 306h58v54h-58zM1049 306h58v54h-58zM1117 306h58v54h-58zM1185 306h58v54h-58zM641 372h58v54h-58zM709 372h58v54h-58zM777 372h58v54h-58zM845 372h58v54h-58zM913 372h58v54h-58zM981 372h58v54h-58zM1049 372h58v54h-58zM1117 372h58v54h-58zM1185 372h58v54h-58z"/><path fill="#f2431d" d="M641 340h58v20h-58zM709 306h24v54h-24zM913 340h58v20h-58zM981 306h24v54h-24zM1185 340h58v20h-58z"/><path fill="#8cc9e8" d="M777 340h58v20h-58zM845 306h24v54h-24zM1049 340h58v20h-58zM1117 306h24v54h-24z"/><path fill="#ffc21a" d="M641 372h24v54h-24zM709 406h58v20h-58zM913 372h24v54h-24zM981 406h58v20h-58zM1185 372h24v54h-24z"/><path fill="#fff" d="M777 372h24v54h-24zM845 406h58v20h-58zM1049 372h24v54h-24zM1117 406h58v20h-58z"/><path fill="#fff" d="M631 432h10v78h-10zM699 432h10v78h-10zM767 432h10v78h-10zM835 432h10v78h-10zM903 432h10v78h-10zM971 432h10v78h-10zM1039 432h10v78h-10zM1107 432h10v78h-10zM1175 432h10v78h-10zM1243 432h10v78h-10z"/><path fill="#8cc9e8" d="M0 566h1280v74H0z"/><path fill="#fff" d="M80 588h260v6H80zM420 610h340v6H420zM860 590h300v6H860z"/></svg></header>
+<section class="sec"><div class="lead"><h2 id="ttl">97 κτίρια</h2></div>
+<div id="states" role="group" aria-label="Κατάσταση σήμερα"></div>
+<div id="bar"><input id="q" type="search" placeholder="Τόπος, αρχιτέκτονας ή έτος" aria-label="Αναζήτηση"><select id="ft" aria-label="Τύπος"></select><select id="fa" aria-label="Αρχιτέκτονας"></select><button id="clr" type="button">Καθαρισμός</button></div>
+<p id="n" class="small" aria-live="polite">Φορτώνει ο κατάλογος.</p>
+<div id="grid"></div><button id="more" class="btn" type="button" hidden></button>
+<div id="mapb" hidden><div class="zoom" role="group" aria-label="Μεγέθυνση"><button id="zi" type="button" aria-label="Μεγέθυνση χάρτη">+</button><button id="zo" type="button" aria-label="Σμίκρυνση χάρτη">−</button></div><div id="mapw"><div id="scr" tabindex="0" role="region" aria-label="Χάρτης των Ξενία"><div id="map"></div></div><div><div id="pick" aria-live="polite"></div><div class="key"><span><i style="background:var(--ink)"></i>Το κτίριο ταυτίστηκε στον χάρτη</span><span><i style="background:radial-gradient(var(--ink) 30%,#fff 34%)"></i>Θέση κατά προσέγγιση ή μόνο ο οικισμός</span></div><p id="nomap" class="small" style="margin-top:14px"></p><p class="small">Θέσεις κτιρίων: © συνεισφέροντες <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, ODbL. Ακτογραμμή Natural Earth, οικισμοί GeoNames.</p></div></div></div>
+</section>
+<section style="background:var(--yel)" class="sec" id="prog"><h2>Ένα κρατικό πρόγραμμα, δύο περίοδοι</h2><ol id="tl0">
+<li style="background:var(--cob);color:#fff"><b class="x">1950</b><span>Ξεκινά το κτιριακό πρόγραμμα του νεοσύστατου ΕΟΤ. Την πρώτη περίοδο σφραγίζει ο Χαράλαμπος Σφαέλλος.</span></li>
+<li style="background:var(--sky)"><b class="x">1957</b><span>Ο Άρης Κωνσταντινίδης αναλαμβάνει τις μελέτες του ΕΟΤ. Παραιτείται το 1967.</span></li>
+<li style="background:#fff"><b class="x">1958</b><span>Το όνομα «Ξενία» δίνεται πρώτη φορά στο μοτέλ της Λάρισας. Από το 1960 απλώνεται σε όλο το δίκτυο.</span></li>
+<li style="background:var(--ink);color:#fff"><b class="x">1997</b><span>Κλείνει στο Παλιούρι το τελευταίο Ξενία που λειτουργούσε το κράτος.</span></li>
+<li style="background:var(--red)"><b class="x">2026</b><span>Η ΕΤΑΔ διαχειρίζεται 29 ακίνητα Ξενία, με νέες μισθώσεις και διαγωνισμούς.</span></li></ol>
+<p class="small" style="margin:18px 0 0;color:var(--ink)">Πηγές: <a href="https://jotr.eu/index.php/volume17/179-constructing-tourism-in-greece-in-50s-and-60s-the-xenia-hotels-project">M. Moussa, JTR</a>, <a href="https://www.academia.edu/35271660">Μ. Μουσά 2012</a>, <a href="https://www.lifo.gr/culture/design/h-anodos-kai-i-ptosi-ton-xenodoheion-xenia">LiFO</a>, <a href="https://www.skai.gr/news/business/ta-ksenodoxeia-ksenia-ksanazontaneyoun-ependyseis-nees-xriseis-kai-sxedio-anaviosis-gia-29">ΣΚΑΪ 2026</a>.</p></section></div>
+<div id="one" hidden></div><div id="bib" class="bib" hidden></div>
+</main>
+<footer><p>Επιμέλεια: Πιέρρος Παπαδέας, αρχιτέκτων μηχανικός ΕΜΠ.</p><p>Ανεξάρτητη τεκμηρίωση. Δεν συνδέεται με τον ΕΟΤ, με ξενοδοχεία που λειτουργούν ως Ξενία ή με την έκθεση Xenia.</p><p id="upd"></p></footer>
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt()};`),cap=s=>s?s[0].toUpperCase()+s.slice(1):s;
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ς/g,'σ');
+const S={H:'Λειτουργεί ως ξενοδοχείο',A:'Άλλη χρήση',P:'Σε έργα, μίσθωση ή σχεδιασμό',C:'Κλειστό ή εγκαταλελειμμένο',D:'Κατεδαφισμένο',U:'Δεν επιβεβαιώθηκε'};
+// φόντο, κείμενο, ήλιος, τοπίο, έδαφος, κτίριο, ανοίγματα, πετάσματα
+const PAL={H:['#ffc21a','#10162e','#f2431d','#1d3fa6','#1d3fa6','#fff','#10162e','#f2431d'],A:['#8cc9e8','#10162e','#ffc21a','#fff','#1d3fa6','#fff','#10162e','#f2431d'],P:['#f2431d','#10162e','#ffc21a','#10162e','#10162e','#fff','#10162e','#ffc21a'],C:['#10162e','#fff','#f2431d','#1d3fa6','#1d3fa6','#fff','#10162e','#8cc9e8'],D:['#fff','#10162e','#d9dde8','#eef0f5','#d9dde8','none','none','none'],U:['#bcc5d9','#10162e','#fff','#97a3bf','#6f7d9f','#fff','#10162e','#97a3bf']};
+const box=(x,y,w,h)=>`M${x} ${y}h${w}v${h}h-${w}z`;
+function art(r,big){const c=PAL[r.st];let b='',o='',p='';
+ const cx=r.y?22+(r.y-1951)*2.8:60,row=(x,y,n,w,h)=>{b+=box(x-2,y-3,n*w+4,h+6);for(let i=0;i<n;i++){o+=box(x+i*w+1.5,y+1,w-3,h-2);if((i+r.id.length)%3)p+=box(x+i*w+1.5,y+1,(w-3)/2,h-2)}},leg=(x,y,n,w,h)=>{for(let i=0;i<=n;i++)b+=box(x+i*w-1,y,2,h)};
+ const hill=r.set=='m'?'M-60 104V82L-20 58L0 90L30 40L54 66L84 30L120 78L150 50L190 104z':r.set=='p'?'M-60 76H190V104H-60z':'M-60 78L0 82L40 70L74 80L120 66L190 76V104H-60z';
+ if(r.type=='μοτέλ'){row(12,60,4,11,11);row(52,68,5,11,11);leg(52,82,5,11,8);leg(12,74,4,11,16)}
+ else if(r.type=='τουριστικό περίπτερο'){b+=box(26,58,68,5);leg(34,63,4,13,27);o+=box(48,68,24,22);p+=box(48,68,8,22)}
+ else if(r.type=='οδικός σταθμός'){b+=box(14,56,92,5);leg(24,61,2,24,29);o+=box(74,66,28,24);p+=box(74,66,28,8)}
+ else if(r.type=='ξενώνας'){row(38,58,3,14,12);row(38,74,3,14,12)}
+ else if(r.type=='bungalows'){for(const[x,y]of[[14,66],[46,60],[78,66]]){row(x,y,2,13,14);b+=box(x-6,y-6,38,4);leg(x,y+17,2,13,90-y-17)}}
+ else if(r.type=='συναφές'){row(40,34,3,13,10);row(40,48,3,13,10);row(40,62,3,13,10);leg(40,75,3,13,14)}
+ else{const n=5+r.name.length%2,w=12,x=60-n*w/2;row(x,50,n,w,11);row(x,65,n,w,11);leg(x,79,n,w,11)}
+ return`<svg aria-hidden="true" viewBox="${big?'0 6 120 98':'0 0 120 104'}" preserveAspectRatio="xMidYMax slice"><circle cx="${cx}" cy="34" r="19" fill="${c[2]}"/><path d="${hill}" fill="${c[3]}"/><path d="${b}" fill="${c[5]}" stroke="${r.st=='D'?'#10162e':'none'}"/><path d="${o}" fill="${c[6]}"/><path d="${p}" fill="${c[7]}"/><path d="${r.set=='s'?box(-60,89,250,15):box(-60,90,250,big?14:3)}" fill="${c[4]}"/></svg>`}
+const poster=r=>{const c=PAL[r.st];return`<a class="po" href="#${r.id}" style="background:${c[0]};color:${c[1]}${r.st=='D'?';box-shadow:inset 0 0 0 3px #10162e':''}">${r.ph?`<img src="${esc(r.ph.file)}" alt="" loading="lazy">`:art(r)}<div><h3>${esc(r.name)}</h3><p>${esc([r.region,r.y].filter(Boolean).join(', '))}</p></div></a>`};
+const get=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()});
+Promise.all([get('buildings.json'),get('meta.json')]).then(([X,M])=>{
+ const lab=Object.fromEntries(M.fields.map(f=>[f.key,f.label]));let k=null,all=false,sel='paliouri',view='top',z=1;
+ $('upd').textContent='Τελευταία ενημέρωση της βάσης: '+M.updated.split('-').reverse().join('.')+'. Κάθε διόρθωση είναι ευπρόσδεκτη.';
+ const ys=X.map(x=>x.y).filter(Boolean),y0=Math.min(...ys),y1=Math.max(...ys),TT=`${X.length} κτίρια, ${y1-y0} χρόνια`;
+ $('ttl').textContent=TT;
+ $('ft').innerHTML='<option value="">Όλοι οι τύποι</option>'+[...new Set(X.map(x=>x.type))].map(t=>`<option value="${esc(t)}">${esc(t=='συναφές'?'Συναφή έργα':cap(t))}</option>`).join('');
+ $('fa').innerHTML='<option value="">Όλοι οι αρχιτέκτονες</option>'+M.arch.map(a=>`<option value="${esc(a[1])}">${esc(a[0])} (${a[2]})</option>`).join('');
+ const hay=new Map(X.map(x=>[x.id,norm([x.name,x.region,x.type,x.y,...['architect','address','alt','name_now','year'].flatMap(f=>(x.f[f]||[]).map(c=>c.v))].join(' '))]));
+ const hits=()=>{const q=norm($('q').value.trim());return X.filter(x=>(!k||x.st==k)&&(!$('ft').value||x.type==$('ft').value)&&(!$('fa').value||x.sur.includes($('fa').value))&&(!q||hay.get(x.id).includes(q)))};
+ const pickd=()=>{const x=X.find(x=>x.id==sel);$('pick').innerHTML=poster(x)};
+ function draw(){const h=hits(),filt=h.length<X.length,mp=view=='chartis',n=all||filt?h.length:30;
+  $('states').innerHTML=Object.keys(S).map(s=>`<button type="button" data-k="${s}" aria-pressed="${k==s}" style="background:${PAL[s][0]};color:${PAL[s][1]};box-shadow:${k==s?`inset 0 0 0 6px ${s=='C'?'#fff':'#10162e'}`:'none'}"><span class="x">${X.filter(x=>x.st==s).length}</span><span>${S[s]}</span></button>`).join('');
+  $('n').textContent=h.length?`${h.length} από ${X.length} κτίρια`:'Κανένα κτίριο με αυτά τα φίλτρα.';
+  $('grid').hidden=mp;$('mapb').hidden=!mp;$('more').hidden=mp||n>=h.length;$('more').textContent=`Δείξε και τις ${h.length} αφίσες`;
+  if(!mp){$('grid').innerHTML=h.slice(0,n).map(poster).join('');return}
+  const seen={};$('map').style.width=z*100+'%';
+  $('map').innerHTML=`<svg aria-hidden="true" viewBox="0 0 836 724"><path fill="#8cc9e8" d="M0 0h836v724H0z"/><path d="${M.coast.ot}" fill="#b9dff0"/><path d="${M.coast.gr}" fill="#fff" stroke="#10162e" stroke-width="${.8/z}"/></svg>`+h.filter(x=>x.xy).map(x=>{const q=x.xy.map(Math.round).join(),i=seen[q]=(seen[q]??-1)+1,c=x.st=='D'?'#fff':PAL[x.st][0],ok=x.pos=='ταυτισμένο κτίριο';return`<button class="dot" type="button" data-i="${x.id}" title="${esc(x.name)}" aria-label="${esc(x.name)}" aria-pressed="${x.id==sel}" style="left:calc(${x.xy[0]}% + ${i?Math.round(13*Math.cos(i*2.2)):0}px);top:calc(${x.xy[1]}% + ${i?Math.round(13*Math.sin(i*2.2)):0}px)"><i style="${x.st=='D'?`background:linear-gradient(45deg,#fff 40%,#10162e 40% 60%,#fff 60%);border-style:${ok?'solid':'dashed'}`:`background:${ok?c:`radial-gradient(${c} 32%,#fff 38%)`}`}"></i></button>`}).join('');
+  const no=h.filter(x=>!x.xy);$('nomap').innerHTML=no.length?'Χωρίς θέση ακόμη: '+no.map(x=>`<a href="#${x.id}">${esc(x.name)}</a>`).join(', ')+'.':'';pickd()}
+ const VAR=['architect','beds','rooms','class','area_b','area_p'];
+ function one(x){const c=PAL[x.st],ord=[],F=x.f,ig=x.m.find(m=>m.source=='IG'&&m.url.includes('imagininggreece'));
+  const fn=s=>s.map(i=>{let n=ord.indexOf(i);return n<0?ord.push(i)-1:n}).sort((a,b)=>a-b).map(n=>{return`<a class="fn" href="#p-${n+1}" data-p="${n+1}" aria-label="Πηγή ${n+1}">${n+1}</a>`}).join('');
+  const note=e=>(e.n.length?`<small>${esc(cap(e.n.map(n=>/^\d{4}$/.test(n)?'Το '+n:n).join('. ')))}</small>`:'')+(e.w?'<small>Θέλει επαλήθευση στην πηγή</small>':'');
+  const row=f=>F[f]?`<div><dt>${esc(lab[f])}${VAR.includes(f)&&F[f].length>1?`<span class="tag">${F[f].length} εκδοχές</span>`:''}</dt>${F[f].map(e=>`<dd>${esc(e.v)}${fn(e.s)}${note(e)}</dd>`).join('')}</div>`:'';
+  const block=(t,fs,extra='')=>{const h=extra+fs.map(row).join('');return h?`<div><h2>${t}</h2><dl>${h}</dl></div>`:''};
+  const st=F.status||[],now=`<div class="now"><b class="x">${S[x.st]}</b>${st.length?st.map(e=>`<p>${esc(e.v)}${fn(e.s)}${e.n.length?` <span class="small">${esc(e.n.join('. '))}</span>`:''}</p>`).join(''):'<p>Δεν βρέθηκε ακόμη πηγή για τη σημερινή κατάσταση.</p>'}</div>`;
+  const hist=F.history?`<div><h2>Ιστορικό</h2>${F.history.map(e=>`<p style="font-size:18px">${esc(e.v)}${fn(e.s)}</p>`).join('')}</div>`:'';
+  const ev=['d_design','d_build','d_open','year','d_ext','d_renov','d_close','d_demol'].flatMap(f=>(F[f]||[]).map(e=>({f,e,y:+(e.v.match(/\d{4}/)||[9999])[0]}))).sort((a,b)=>a.y-b.y);
+  const TC=[['#8cc9e8','#10162e'],['#ffc21a','#10162e'],['#1d3fa6','#fff'],['#f2431d','#10162e'],['#10162e','#fff']];
+  const tl=ev.length?`<section aria-label="Χρονολόγιο"><h2 style="padding:0 var(--p) 18px;font-size:44px">Χρονολόγιο</h2><ol class="tl">${ev.map(({f,e,y},i)=>{const t=TC[i%5],dec=/δεκαετ/.test(e.v),yy=y<9999?(dec?'δεκ. ':'')+y:'',rest=e.v==yy?'':e.v;return`<li style="background:${t[0]};color:${t[1]}"><b class="x">${yy||'–'}</b><span>${esc(f=='year'?'Έτος που δίνει η πηγή, χωρίς διευκρίνιση':lab[f])}${rest?`: ${esc(rest)}`:''}${fn(e.s)}${e.n.length?`<br>${esc(cap(e.n.join('. ')))}`:''}${e.w?'<br>Θέλει επαλήθευση στην πηγή':''}</span></li>`}).join('')}</ol></section>`:'';
+  const G66=M.fields.filter(f=>f.group=='Λειτουργία το 1966'&&F[f.key]),s66=[...new Set(G66.flatMap(f=>F[f.key].flatMap(e=>e.s)))];
+  const c66=(t,v,n)=>`<div><dt>${esc(t)}</dt><dd>${v}${n?`<small>${esc(n)}</small>`:''}</dd></div>`;
+  const b66=()=>G66.length?`<section class="y66"><h2>Λειτουργία το 1966${fn(s66)}</h2><dl>${G66.map(f=>F[f.key].map(e=>c66(f.label,f.key=='price66'?e.v.split(', ').map(p=>`<span class="pr">${esc(cap(p)).replace(/ (\d[\d.,]* δρχ\.)$/,'<b>$1</b>')}</span>`).join(''):esc(e.v),cap(e.n.join('. ')))).join('')).join('')}</dl></section>`:'';
+  const basic=`<div><dt>Τύπος</dt><dd>${esc(x.type=='συναφές'?'Συναφές έργο':cap(x.type))}</dd></div><div><dt>Περιοχή</dt><dd>${esc(x.region)}</dd></div>`;
+  const idn=block('Ταυτότητα',['alt','name_now','address','rooms','beds','class','area_b','area_p'],basic),ppl=block('Συντελεστές',['architect','collab','super','engineer','artist'],F.architect?'':'<div><dt>Αρχιτέκτονας</dt><dd><span class="gap">Δεν έχει τεκμηριωθεί</span></dd></div>'),
+   tod=block('Ιδιοκτησία και προστασία',['owner','operator','prot']);
+  const ok=x.pos=='ταυτισμένο κτίριο',pt={'ταυτισμένο κτίριο':'Το κτίριο ταυτίστηκε στον χάρτη','πιθανή ταύτιση':'Πιθανή ταύτιση, θέλει επιβεβαίωση','ανέλεγκτη':'Κατά προσέγγιση, δεν έχει ελεγχθεί','μόνο οικισμός':'Δείχνει τον οικισμό, όχι το κτίριο','λείπει':'Δεν έχει βρεθεί θέση'}[x.pos]||x.pos;
+  const best=(F.coords||[])[0];let mini='';if(x.xy){const a=x.xy[0]*8.36,b=x.xy[1]*7.24;mini=`<div class="mini" style="margin-bottom:14px"><svg role="img" aria-label="Θέση στον χάρτη" viewBox="${a-105} ${b-70} 210 140"><path fill="#8cc9e8" d="M-300 -300h1600v1600H-300z"/><path d="${M.coast.ot}" fill="#b9dff0"/><path d="${M.coast.gr}" fill="#fff" stroke="#10162e" stroke-width=".6"/><circle cx="${a}" cy="${b}" r="${ok?4.5:9}" fill="${ok?'#f2431d':'none'}" stroke="${ok?'#10162e':'#f2431d'}" stroke-width="${ok?1.2:2}" ${ok?'':'stroke-dasharray="3 2"'}/></svg></div>`}
+  const coord=x.ll?(ok?x.ll.map(v=>v.toFixed(5)):x.ll.map(v=>v.toFixed(2))).join(', '):'';
+  const loc=`<div><h2>Θέση</h2>${mini}<dl><div><dt>Συντεταγμένες</dt><dd>${coord?(ok?'':'Περίπου ')+coord+(best?fn(best.s):''):'<span class="gap">Δεν έχουν τεκμηριωθεί</span>'}<small>${esc(pt)}</small>${coord?`<small><a href="https://www.openstreetmap.org/?mlat=${x.ll[0]}&mlon=${x.ll[1]}#map=${ok?18:13}/${x.ll[0]}/${x.ll[1]}">Άνοιγμα στο OpenStreetMap</a></small>`:''}</dd></div>${row('kaek')||'<div><dt>ΚΑΕΚ</dt><dd><span class="gap">Δεν έχει τεκμηριωθεί</span></dd></div>'}</dl>${best?.s.includes('OSM')?'<p class="small" style="margin-top:12px">© συνεισφέροντες OpenStreetMap, ODbL</p>':''}</div>`;
+  const MC=['#8cc9e8','#ffc21a','#e6e9f1','#f2431d'],med=`<section class="sec"><h2>Φωτογραφίες και σχέδια</h2>${x.m.length?`<div class="med">${x.m.map((m,i)=>`<a href="${esc(m.url)}" style="background:${MC[i%4]}"><span><span class="x">${esc(cap(m.kind))}</span>${esc([m.creator,m.holder,m.date].filter(Boolean).join(', '))}</span><span><u>Άνοιγμα στην πηγή</u><br><span style="font-size:14px">${esc(m.rights||'')}</span></span></a>`).join('')}</div>`:'<p>Δεν έχει εντοπιστεί ακόμη φωτογραφία ή σχέδιο για αυτό το κτίριο.</p>'}</section>`;
+  const lack=M.fields.filter(f=>!F[f.key]&&f.group!='Λειτουργία το 1966'&&!['alt','name_now','d_ext','d_renov','d_close','d_demol','artist','year','collab'].includes(f.key)).map(f=>f.label.toLowerCase().replace('φεκ','ΦΕΚ').replace('κaek','ΚΑΕΚ').replace('καεκ','ΚΑΕΚ'));
+  const i=X.indexOf(x),pv=X[(i+X.length-1)%X.length],nx=X[(i+1)%X.length];
+  const body=[hist,idn,ppl].join(''),op=b66(),b2=[loc,tod].join('');
+  const src=ord.length?`<div><h2>Πηγές</h2><ol class="src">${ord.map((s,n)=>{const q=M.sources[s]||{title:s},u=s=='IG'&&ig?ig.url:q.url;return`<li id="p-${n+1}"><b>${n+1}</b>${u?`<a href="${esc(u)}">${esc(q.title)}</a>`:esc(q.title)}</li>`}).join('')}</ol></div>`:'';
+  $('one').innerHTML=`<header class="bh" style="background:${c[0]};color:${c[1]};${x.st=='D'?'border-bottom:3px solid #10162e':''}"><div><div><p style="font-size:18px;margin:0 0 12px">${esc([x.region,x.y].filter(Boolean).join(', '))}</p><h1>${esc(x.name)}</h1><p class="big">${esc(x.arch?`${x.type=='συναφές'?'Συναφές έργο':cap(x.type)}. ${x.arch}`:x.type=='συναφές'?'Συναφές έργο':cap(x.type))}</p></div>${now}</div><div class="pic">${x.ph?`<figure><img src="${esc(x.ph.file)}" alt="${esc(x.name)}"><figcaption>Φωτογραφία: ${esc(x.ph.credit)}. <a href="${esc(x.ph.url)}">${esc(x.ph.license)}</a></figcaption></figure>`:art(x,1)}</div></header><section class="sec cols">${body}</section>${tl}${op}${med}<section class="sec cols" style="padding-top:0">${b2}${src}</section>${lack.length?`<section class="sec lack" style="padding-block:34px"><h2 style="font-size:34px;margin-bottom:10px">Λείπουν ακόμη</h2><p>${esc(cap(lack.join(', ')))}.</p></section>`:''}<div class="pn"><a href="#${pv.id}">Προηγούμενο<b class="x">${esc(pv.name)}</b></a><a href="#${nx.id}">Επόμενο<b class="x">${esc(nx.name)}</b></a></div>`;
+  document.querySelectorAll('.fn').forEach(a=>a.onclick=e=>{e.preventDefault();const t=$('p-'+a.dataset.p);t.scrollIntoView({block:'center'});t.style.background='#fff1c4';setTimeout(()=>t.style.background='',1800)})}
+ const V={'Δ':'Διαβάστηκε','Μ':'Ελέγχθηκαν μόνο τα στοιχεία της έκδοσης','Π':'Από παραπομπή άλλης πηγής, δεν έχει ανοιχτεί'},BC=[['#1d3fa6','#fff'],['#8cc9e8','#10162e'],['#f2431d','#10162e'],['#ffc21a','#10162e'],['#10162e','#fff']];
+ const secs=[...new Set(M.bib.map(b=>b.section))],kinds={'επίσημο':'Επίσημα έγγραφα','έρευνα ή αρχείο':'Έρευνα και αρχεία','τύπος':'Τύπος','άλλο':'Άλλες πηγές'},src=Object.values(M.sources).sort((a,b)=>b.n-a.n),kn=[...new Set(src.map(s=>s.kind))];
+ const A=(u,t)=>u?`<a href="${esc(u)}">${esc(t)}</a>`:esc(t);
+ $('bib').innerHTML=`<header class="ph"><h1>Πηγές και<br>βιβλιογραφία</h1><p>Πρώτα η γενική βιβλιογραφία για το πρόγραμμα, μετά οι πηγές από όπου προέρχονται τα στοιχεία των κτιρίων. Σε κάθε τίτλο γράφουμε αν τον έχουμε διαβάσει.</p></header>`+secs.map((s,i)=>`<section><div style="background:${BC[i%5][0]};color:${BC[i%5][1]}"><h2>${esc(s)}</h2></div><ul>${M.bib.filter(b=>b.section==s).map(b=>`<li>${A(b.url,b.citation)}<br><span class="small">${V[b.verification]||''}</span></li>`).join('')}</ul></section>`).join('')+`<div class="sec" style="border-top:3px solid #10162e;padding-bottom:30px"><h2>Οι πηγές των στοιχείων</h2><p style="margin:0">Ο αριθμός δείχνει σε πόσα από τα ${X.length} κτίρια χρησιμοποιείται η πηγή.</p></div>`+kn.map((t,i)=>`<section><div style="background:${BC[(i+1)%5][0]};color:${BC[(i+1)%5][1]}"><h2>${esc(kinds[t]||cap(t))}</h2></div><ul>${src.filter(s=>s.kind==t).map(s=>`<li class="n"><span class="x">${s.n||'–'}</span><span>${A(s.url,s.title)}</span></li>`).join('')}</ul></section>`).join('');
+ let last='';function route(){const h=decodeURIComponent(location.hash.slice(1)),x=X.find(x=>x.id==h);view=x?'one':['chartis','piges'].includes(h)?h:'top';
+  $('home').hidden=view=='one'||view=='piges';$('one').hidden=view!='one';$('bib').hidden=view!='piges';$('hero').hidden=$('prog').hidden=view=='chartis';
+  if(view=='chartis')$('ttl').textContent='Ο χάρτης των Ξενία';else $('ttl').textContent=TT;
+  const c=x?PAL[x.st]:view=='piges'?['#ffc21a','#10162e']:['#1d3fa6','#fff'];$('nav').style.background=c[0];$('nav').style.color=c[1];
+  document.querySelectorAll('nav [data-v]').forEach(a=>a.dataset.v==view?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  if(x)one(x);else if(view!='piges')draw();document.title=x?x.name:'Τα Ξενία της Ελλάδας';
+  if(last){if(view=='top'&&last.y&&last.v=='one')scrollTo(0,last.y);else scrollTo(0,0)}last={v:view,y:view=='top'?0:last?.y||0}}
+ document.addEventListener('click',e=>{if(e.target.closest('#grid a'))last.y=scrollY});
+ $('states').onclick=e=>{const b=e.target.closest('button');if(!b)return;k=k==b.dataset.k?null:b.dataset.k;draw();$('states').querySelector(`[data-k="${b.dataset.k}"]`).focus()};
+ $('q').oninput=$('ft').onchange=$('fa').onchange=draw;$('clr').onclick=()=>{k=null;$('q').value=$('ft').value=$('fa').value='';draw()};$('more').onclick=()=>{all=true;draw()};
+ $('map').onclick=e=>{const b=e.target.closest('button');if(!b)return;sel=b.dataset.i;$('map').querySelectorAll('.dot').forEach(d=>d.setAttribute('aria-pressed',d==b));pickd()};
+ const zoom=n=>{const s=$('scr'),o=z;z=Math.min(5,Math.max(1,n));const fx=(s.scrollLeft+s.clientWidth/2)/o,fy=(s.scrollTop+s.clientHeight/2)/o;draw();s.scrollLeft=fx*z-s.clientWidth/2;s.scrollTop=fy*z-s.clientHeight/2};$('zi').onclick=()=>zoom(z*1.6);$('zo').onclick=()=>zoom(z/1.6);
+ route();addEventListener('hashchange',route);
+}).catch(e=>{console.error(e);$('n').textContent='Ο κατάλογος δεν φόρτωσε. Δοκίμασε να ανοίξεις ξανά τη σελίδα.'});
+}</script></body></html>

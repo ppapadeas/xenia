@@ -1,0 +1,55 @@
+"""Χτίζει το site από τη βάση. Εκτέλεση: python3 build.py [φάκελος εξόδου]"""
+import json,re,sys,math,pathlib,collections
+H=pathlib.Path(__file__).resolve().parent
+DB=json.loads((H.parent/'xenia-db'/'xenia.json').read_text()) if (H.parent/'xenia-db').exists() else json.load(open('/mnt/project-files/xenia-db/xenia.json'))
+OUT=pathlib.Path(sys.argv[1]) if len(sys.argv)>1 else H
+W,Hh=836,724
+SEA=set('andros argostoli volos zakynthos heraklion karteros thasos-alkyon makryammos igoumenitsa corfu-kanoni kos kythnos lefkada methoni mykonos-leto mykonos mytilene nafpaktos amphitryon akronafplia nafplia-palace ouranoupoli paliouri parga paros patmos poros pylos rethymno samos samothrace sifnos skiathos skopelos skyros spetses syros chania chios itea platamonas evripos kastellorizo lagonissi corfu-palace bourtzi achilleion helios-anavyssos helios-perea helios-kokkini-hani mornos mesolongi kastoria hydra hydra-hydra palaiokastritsa'.split())
+MT=set('andritsaina arachova vytina delphi karpenisi kastania naousa portaria tsagkarada ypati florina kalentzi mystras psychro mont-parnes parnitha stageira kalambaka epidaurus mycenae chania-piliou parnitha-pavilion osios-loukas'.split())
+def parts(v): return [p.split()[-1] for p in re.split(r',| και ',re.sub(r'\(.*?\)','',v.split(' με ')[0])) if p.strip()]
+def key(f,v): return '|'.join(sorted(parts(v))) + ('+' + v.split(' με ')[1] if ' με ' in v else '') if f=='architect' else v
+PH=json.loads((H/'photos.json').read_text())
+out=[];names=collections.defaultdict(list)
+for b in DB['buildings']:
+    F={}
+    for f,cl in b['fields'].items():
+        g={}
+        for c in cl:
+            k=(key(f,c['value']),c.get('note','') if f in('history','status') else '')
+            e=g.setdefault(k,{'v':c['value'],'s':[],'n':[],'w':0})
+            if f=='architect' and len(c['value'])>len(e['v']): e['v']=c['value']
+            if c.get('source') and c['source'] not in e['s']: e['s'].append(c['source'])
+            if c.get('note') and c['note'] not in e['n'] and not (c.get('source') and c['note'].startswith('Πηγές εγγραφής')): e['n'].append(c['note'])
+            if c.get('category'): e['c']=c['category']
+            if c['check'] in('χωρίς αντιστοίχιση σε πηγή','πρώτη καταγραφή'): e['w']=1
+            if f=='coords': e['k']=c['check']
+        F[f]=list(g.values())
+    ys=[int(y) for f in('year','d_design','d_build','d_open','d_renov') for c in b['fields'].get(f,[]) if 'δεκαετ' not in c['value'] for y in re.findall(r'\b19[5-7]\d\b',c['value'])]
+    A=F.get('architect',[]); sur=sorted({p for a in A for p in parts(a['v'])})
+    for a in A:
+        for p in re.split(r',| και ',re.sub(r'\(.*?\)','',a['v'].split(' με ')[0])):
+            if p.strip(): names[p.split()[-1]].append(p.strip())
+    main=max(A,key=lambda a:len(a['s']))['v'] if A else ''
+    o=dict(id=b['id'],name=b['name'],region=b['region'],type=b['type'],st=b['status_key'],y=min(ys) if ys else 0,arch=main,sur=sur,set='s' if b['id'] in SEA else 'm' if b['id'] in MT else 'p',pos=b['position_check'],f=F,m=[{k:v for k,v in m.items() if v} for m in b['media']])
+    if b['id'] in PH: o['ph']=PH[b['id']]
+    if b['lat']:
+        o['ll']=[b['lat'],b['lon']]
+        o['xy']=[round((b['lon']-19.25)*math.cos(math.radians(38.3))*1e4/W,2),round((41.9-b['lat'])*1e4/Hh,2)]
+    out.append(o)
+strip=re.compile(r'^(Ξενία|Ξενοδοχείο|Ξενώνας|Περίπτερο|Οδικός σταθμός) (?=\S)')
+import unicodedata
+norm=lambda s:''.join(c for c in unicodedata.normalize('NFD',s.lower()) if not unicodedata.combining(c))
+out.sort(key=lambda o:norm(strip.sub('',o['name'])))
+(OUT/'buildings.json').write_text('[\n'+',\n'.join(json.dumps(o,ensure_ascii=False,separators=(',',':')) for o in out)+'\n]\n')
+cnt=collections.Counter(s for p in names for s in {p})
+nb=collections.Counter(s for o in out for s in o['sur'])
+arch=sorted(((max(names[s],key=len),s,n) for s,n in nb.items() if n>1 and s!='ΕΟΤ'),key=lambda t:(-t[2],t[1]))
+use=collections.Counter(s for b in DB['buildings'] for s in {c.get('source') for cl in b['fields'].values() for c in cl}|{m.get('source') for m in b['media']} if s)
+meta=dict(updated=DB['updated'],fields=DB['fields'],sources={k:{**v,'n':use[k]} for k,v in DB['sources'].items()},bib=DB['bibliography'],arch=arch,coast=json.loads((H/'coast.json').read_text()))
+(OUT/'meta.json').write_text(json.dumps(meta,ensure_ascii=False,indent=0))
+site=json.loads((H/'site.json').read_text())
+page=(H/'template.html').read_text().replace('<!--ART-->',(H/'art.svg').read_text())
+canon=f'<link rel="canonical" href="{site["url"]}">' if site['url'] else ''
+for k,v in {'{{NAME}}':site['name'],'{{N}}':str(len(out)),'{{LOGO}}':site['logo'],'{{CANONICAL}}':canon}.items(): page=page.replace(k,v)
+(OUT/'index.html').write_text(page)
+print(len(out),'κτίρια',arch[:4],DB['updated'])
