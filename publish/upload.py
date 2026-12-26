@@ -1,5 +1,5 @@
 """Ανεβάζει τον φάκελο public/ στο xenia.papadeas.gr. Τρέχει μόνο μέσα στο GitHub Actions."""
-import hashlib, json, os, pathlib, time, urllib.request, urllib.error
+import concurrent.futures, hashlib, json, os, pathlib, time, urllib.request, urllib.error
 HOST = 'https://xenia.papadeas.gr'
 ROOT = pathlib.Path(__file__).resolve().parent.parent / 'public'
 
@@ -22,15 +22,19 @@ def token():
 files = {p.relative_to(ROOT).as_posix(): p for p in sorted(ROOT.rglob('*')) if p.is_file()}
 new = {name: hashlib.sha256(p.read_bytes()).hexdigest() for name, p in files.items()}
 old = set(json.loads(call('GET', HOST + '/_publish/manifest', token())).values())
-for name, h in new.items():
-    if h not in old:
-        call('PUT', f'{HOST}/_publish/file/{h}', token(), files[name].read_bytes())
-        print('ανέβηκε', name)
+todo = {h: name for name, h in new.items() if h not in old}
+
+def send(h):
+    call('PUT', f'{HOST}/_publish/file/{h}', token(), files[todo[h]].read_bytes())
+    print('ανέβηκε', todo[h])
+
+with concurrent.futures.ThreadPoolExecutor(8) as pool:
+    list(pool.map(send, todo))
 call('PUT', HOST + '/_publish/manifest', token(), json.dumps(new).encode())
 print(len(new), 'αρχεία στη δημοσιευμένη έκδοση')
-time.sleep(70)
+time.sleep(95)
 page = call('GET', HOST + '/', '')
 assert page == files['index.html'].read_bytes(), 'η δημόσια σελίδα δεν είναι η νέα έκδοση'
-for name in (n for n in files if not n.startswith('photos/')):
+for name in (n for i, n in enumerate(files) if not n.startswith('photos/') or i % 20 == 0):
     assert call('GET', f'{HOST}/{name}', '') == files[name].read_bytes(), name
 print('η δημόσια σελίδα είναι η νέα έκδοση')

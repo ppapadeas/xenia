@@ -65,24 +65,32 @@ async function publish(request, path, kv) {
   return text('Δεν βρέθηκε.', 404);
 }
 
+let manifest = {}, seen;
+
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (url.pathname.startsWith('/_publish/')) return publish(request, url.pathname.slice(10), env.SITE);
     if (request.method !== 'GET' && request.method !== 'HEAD') return text('Δεν επιτρέπεται.', 405);
     let path;
     try { path = decodeURIComponent(url.pathname).slice(1); } catch { return text('Δεν βρέθηκε.', 404); }
     if (!path || path.endsWith('/')) path += 'index.html';
-    const manifest = await env.SITE.get('manifest', { type: 'json', cacheTtl: 60 }) || {};
+    if (!(Date.now() - seen < 30000)) { manifest = await env.SITE.get('manifest', { type: 'json', cacheTtl: 60 }) || {}; seen = Date.now(); }
     const hash = Object.hasOwn(manifest, path) && manifest[path];
     if (!hash) return text('Δεν βρέθηκε.', 404);
     const headers = {
-      ...HEADERS, etag: `"${hash}"`, 'cache-control': 'public, max-age=60',
+      ...HEADERS, etag: `"${hash}"`, 'cache-control': `public, max-age=${path.startsWith('photos/') ? 86400 : 60}`,
       'content-type': TYPES[path.split('.').pop().toLowerCase()] || 'application/octet-stream',
     };
     if ((request.headers.get('if-none-match') || '').includes(hash)) return new Response(null, { status: 304, headers });
-    const body = await env.SITE.get('file:' + hash, { type: 'stream', cacheTtl: 86400 });
-    if (!body) return text('Δοκίμασε ξανά σε λίγο.', 503);
+    const key = `${HOST}/_file/${hash}`;
+    let body = (await caches.default.match(key))?.body;
+    if (!body) {
+      const file = await env.SITE.get('file:' + hash, { type: 'arrayBuffer', cacheTtl: 86400 });
+      if (!file) return text('Δοκίμασε ξανά σε λίγο.', 503);
+      ctx.waitUntil(caches.default.put(key, new Response(file, { headers: { 'cache-control': 'public, max-age=604800' } })));
+      body = file;
+    }
     return new Response(request.method === 'HEAD' ? null : body, { headers });
   },
 };

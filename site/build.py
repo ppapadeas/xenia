@@ -32,7 +32,9 @@ for b in DB['buildings']:
             if p.strip(): names[p.split()[-1]].append(p.strip())
     main=max(A,key=lambda a:len(a['s']))['v'] if A else ''
     o=dict(id=b['id'],name=b['name'],region=b['region'],type=b['type'],st=b['status_key'],y=min(ys) if ys else 0,arch=main,sur=sur,set='s' if b['id'] in SEA else 'm' if b['id'] in MT else 'p',pos=b['position_check'],f=F,m=[{k:v for k,v in m.items() if v} for m in b['media']])
-    if PH.get(b['id']): o['ph']=PH[b['id']]
+    if PH.get(b['id']):
+        small=lambda p,d:re.sub(r'^photos/(.+)\.\w+$',rf'photos/{d}/\1.webp',p)
+        o['ph']=[{**p,'file':small(p['file'],'m'),'s':small(p['file'],'s')} for p in PH[b['id']]]
     if b['lat']:
         o['ll']=[b['lat'],b['lon']]
         o['xy']=[round((b['lon']-19.25)*math.cos(math.radians(38.3))*1e4/W,2),round((41.9-b['lat'])*1e4/Hh,2)]
