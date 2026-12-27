@@ -4,8 +4,8 @@ H=pathlib.Path(__file__).resolve().parent
 DB=json.loads((H.parent/'xenia-db'/'xenia.json').read_text()) if (H.parent/'xenia-db').exists() else json.load(open('/mnt/project-files/xenia-db/xenia.json'))
 OUT=pathlib.Path(sys.argv[1]) if len(sys.argv)>1 else H
 W,Hh=836,724
-SEA=set('andros argostoli volos zakynthos heraklion karteros thasos-alkyon makryammos igoumenitsa corfu-kanoni kos kythnos lefkada methoni mykonos-leto mykonos mytilene nafpaktos amphitryon akronafplia nafplia-palace ouranoupoli paliouri parga paros patmos poros pylos rethymno samos samothrace sifnos skiathos skopelos skyros spetses syros chania chios itea platamonas evripos kastellorizo lagonissi corfu-palace bourtzi achilleion helios-anavyssos helios-perea helios-kokkini-hani mornos mesolongi kastoria hydra hydra-hydra palaiokastritsa p-aigio p-antirrio p-rio p-aidipsos p-eretria p-sounio p-sounio-palaio p-megali-ammos p-mytilini p-perissa p-lindos p-xylokastro p-porto-lagos p-methana p-mikri-mantineia p-kanoni p-agia-roumeli'.split())
-MT=set('andritsaina arachova vytina delphi karpenisi kastania naousa portaria tsagkarada ypati florina kalentzi mystras psychro mont-parnes parnitha stageira kalambaka epidaurus mycenae chania-piliou parnitha-pavilion osios-loukas p-zireia p-koziakas p-omalos p-agia-triada p-ymittos p-idaio p-zoniana p-vasses p-prousos'.split())
+SEA=set('andros argostoli volos zakynthos heraklion karteros thasos-alkyon makryammos igoumenitsa corfu-kanoni kos kythnos lefkada methoni mykonos-leto mykonos mytilene nafpaktos amphitryon akronafplia nafplia-palace ouranoupoli paliouri parga paros patmos poros pylos rethymno samos samothrace sifnos skiathos skopelos skyros spetses syros chania chios itea platamonas evripos kastellorizo lagonissi corfu-palace bourtzi achilleion helios-anavyssos helios-perea helios-kokkini-hani mornos mesolongi kastoria hydra hydra-hydra palaiokastritsa p-aigio p-antirrio p-rio p-aidipsos p-eretria p-sounio p-sounio-palaio p-megali-ammos p-mytilini p-perissa p-lindos p-xylokastro p-porto-lagos p-methana p-mikri-mantineia p-kanoni p-agia-roumeli delos-xenonas'.split())
+MT=set('andritsaina arachova vytina delphi karpenisi kastania naousa portaria tsagkarada ypati florina kalentzi mystras psychro mont-parnes parnitha stageira kalambaka epidaurus mycenae chania-piliou parnitha-pavilion osios-loukas p-zireia p-koziakas p-omalos p-agia-triada p-ymittos p-idaio p-zoniana p-vasses p-prousos epidaurus-xenones'.split())
 def people(v): return [p for p in (' '.join(p.split()) for p in re.split(r',| και ',re.sub(r'\(.*?\)','',v.split(' με ')[0]))) if p and p not in('ως ιδιώτης','Συνεργάτες')]
 def parts(v): return [p.split()[-1] for p in people(v)]
 def key(f,v): return '|'.join(sorted(parts(v))) + ('+' + v.split(' με ')[1] if ' με ' in v else '') if f=='architect' else v
@@ -14,9 +14,9 @@ DB=json.loads(json.dumps(DB,ensure_ascii=False).replace('Π. Παπαδέα, α�
 # Πεδία που περιμένουν έγκριση πριν δημοσιευτούν. Άδειο σύνολο σημαίνει ότι δημοσιεύονται όλα
 HOLD=set()
 # Τα περίπτερα είναι χωριστή κατηγορία: δεν μετρούν στα Ξενία και έχουν δική τους σελίδα
-# Με "periptera": false στο site.json μένουν μόνο όσα έχουν θέση, στον χάρτη και στην αναζήτηση
+# Με "periptera": false στο site.json δεν φαίνονται όσα έχουν id με p- και δεν έχουν θέση
 FULL=json.loads((H/'site.json').read_text()).get('periptera',False)
-PAV=[b for b in DB.get('pavilions',[]) if FULL or b['lat']]
+PAV=[b for b in DB.get('pavilions',[]) if FULL or b['lat'] or not b['id'].startswith('p-')]
 PV={b['id'] for b in PAV}
 ALL=DB['buildings']+PAV
 DB['fields']=[f for f in DB['fields'] if f['key'] not in HOLD]
