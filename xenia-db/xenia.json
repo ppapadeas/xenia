@@ -5943,7 +5943,7 @@
    "status": "Λειτουργεί ως ξενοδοχείο",
    "lat": 36.894314,
    "lon": 27.292442,
-   "position_check": "ανέλεγκτη",
+   "position_check": "ταυτισμένο κτίριο",
    "fields": {
     "architect": [
      {
@@ -6071,13 +6071,20 @@
     "coords": [
      {
       "value": "36.894314, 27.292442",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένη θέση. Χωρίς ΚΑΕΚ, δεν υπάρχει εκεί Εθνικό Κτηματολόγιο",
+      "check": "έλεγχος μηχανικού"
+     },
+     {
+      "value": "36.894314, 27.292442",
       "source": "IG",
       "note": "Δεν έχει ελεγχθεί σε χάρτη",
       "check": "ανέλεγκτη"
      }
     ]
    },
-   "confirmed": false,
+   "confirmed": true,
    "media": [
     {
      "kind": "φωτογραφία",
@@ -10117,7 +10124,7 @@
      "creator": "",
      "holder": "Ανώνυμη πηγή",
      "date": "",
-     "url": "https://xenia.papadeas.gr",
+     "url": "",
      "rights": "Ανώνυμη πηγή",
      "source": "AN"
     }
