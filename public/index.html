@@ -159,7 +159,7 @@ Promise.all([get('buildings.json'),get('meta.json')]).then(([X,M])=>{
  $('kr').onclick=e=>{const b=e.target.closest('button');if(!b)return;const x=X.find(x=>x.id==b.dataset.i);$('kr').hidden=true;$('kq').value='';if(!x.w){location.hash=x.id;return}halt();yr=y1;if(!on.has(x.st))$('kl').querySelector(`[data-k=${x.st}]`).click();pickm(x)};
  document.addEventListener('pointerdown',e=>{if(!e.target.closest('.kt'))$('kr').hidden=true});
  show();get('geo.json').then(g=>mp.land(g)).catch(e=>console.error(e));get('base.json').then(b=>mp.base(b)).catch(()=>{});
- const cr=p=>`${esc(p.credit)}. <a href="${esc(p.url)}">${esc(p.license)}</a>`;
+ const cr=p=>esc(p.credit)+(p.license?`. ${p.url?`<a href="${esc(p.url)}">${esc(p.license)}</a>`:esc(p.license)}`:'');
  // Δραχμές του 1966 σε ευρώ του Νοεμβρίου 2026: ο δείκτης τιμών ανέβηκε 101,27 φορές (ΟΟΣΑ 1966-2020, ΕΛΣΤΑΤ 2020-11/2026), 340,75 δρχ. = 1 ευρώ
  const DR=101.27/340.75,eur=n=>{const v=n.replace('.','').match(/\d+/g).map(d=>Math.round(d*DR)).reverse().join(' έως ');return`<button class="eb" type="button" aria-label="Περίπου ${v} ευρώ σήμερα">€<span>Περίπου ${v} € σήμερα</span></button>`};
  const VAR=['architect','beds','rooms','class','area_b','area_p'];
