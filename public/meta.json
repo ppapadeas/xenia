@@ -464,6 +464,20 @@
 "date": "2023-11-02",
 "n": 1
 },
+"NG": {
+"title": "News.gr, άρθρο για το σαλέ «Κυκλάμινα», 8.3.2021",
+"url": "https://www.news.gr/travel/article/2509859/pos-ine-simera-to-pale-pote-perifimo-sale-kiklamina-stin-parnitha.html",
+"kind": "τύπος",
+"date": "2021-03-08",
+"n": 1
+},
+"AX": {
+"title": "Αχαρναϊκά Νέα, 17.12.2021",
+"url": "https://www.acharnaika-nea.gr/to-xenodoxeio-kyklamina-kai-ektaseis-tis-parnithas-stin-kyriotita-tou-dimou-axarnon/",
+"kind": "τύπος",
+"date": "2021-12-17",
+"n": 1
+},
 "HY": {
 "title": "Hydra Portal, Σχολή Καλών Τεχνών Ύδρας",
 "url": "https://www.hydra-portal.gr/politismos/more-kalestexnes.php",
@@ -528,7 +542,7 @@
 "n": 51
 },
 "SY": {
-"title": "Συμβόλαιο του 1998 για το Ξενία Ανδρίτσαινας, αντίγραφο από τον Pierros Papadeas M.Arch NTUA",
+"title": "Συμβόλαιο του 1998 για το Ξενία Ανδρίτσαινας, αντίγραφο από τον Π. Παπαδέα",
 "url": "",
 "kind": "επίσημο",
 "date": "1998",
@@ -611,19 +625,19 @@
 "date": "",
 "n": 1
 },
-"Έλεγχος: Pierros Papadeas M.Arch NTUA": {
-"title": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+"Έλεγχος: Π. Παπαδέας": {
+"title": "Έλεγχος: Π. Παπαδέας",
 "url": "",
 "kind": "μηχανικός",
 "date": "",
-"n": 94
+"n": 95
 },
 "Κτηματολογικό φύλλο, Ν.Π.Δ.Δ. Ελληνικό Κτηματολόγιο": {
 "title": "Κτηματολογικό φύλλο, Ν.Π.Δ.Δ. Ελληνικό Κτηματολόγιο",
 "url": "",
 "kind": "μηχανικός",
 "date": "",
-"n": 78
+"n": 79
 }
 },
 "bib": [
