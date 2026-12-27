@@ -18552,9 +18552,9 @@
    "type": "ξενώνας",
    "status_key": "U",
    "status": "Δεν επιβεβαιώθηκε",
-   "lat": 39.5611,
-   "lon": 19.8984,
-   "position_check": "μόνο οικισμός",
+   "lat": 39.562578,
+   "lon": 19.904163,
+   "position_check": "ταυτισμένο κτίριο",
    "grp": "Ξενία",
    "fields": {
     "architect": [
@@ -18586,13 +18586,20 @@
     ],
     "coords": [
      {
+      "value": "39.562578, 19.904163",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένη θέση. Χωρίς ΚΑΕΚ, δεν υπάρχει εκεί ακόμη",
+      "check": "έλεγχος μηχανικού"
+     },
+     {
       "value": "39.5611, 19.8984",
       "note": "Σημείο οικισμού, GeoNames",
       "check": "μόνο οικισμός"
      }
     ]
    },
-   "confirmed": false,
+   "confirmed": true,
    "media": []
   },
   {
