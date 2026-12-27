@@ -443,6 +443,12 @@
    "kind": "επίσημο",
    "date": "1998"
   },
+  "BM": {
+   "title": "Μουσείο Μπενάκη, Αρχεία Νεοελληνικής Αρχιτεκτονικής, σειρά «ΕΟΤ Ξενία»",
+   "url": "https://www.benaki.org/index.php?option=com_collections&view=collection&id=23&lang=el",
+   "kind": "μηχανικός",
+   "date": ""
+  },
   "NK": {
    "title": "Πτυχιακή εργασία για το Ξενία Ναυπάκτου, ΤΕΙ Πάτρας",
    "url": "https://nereus.library.upatras.gr/formerpat/ptyxiakes/ste/ste_aak/2011-2014/11748pe.pdf",
@@ -741,7 +747,53 @@
     ]
    },
    "confirmed": true,
-   "media": []
+   "media": [
+    {
+     "kind": "σχέδιο: Ξενοδοχείο στην Άνδρο, Τοπογραφικό, κάτοψη Α’ ορόφου 10 Νοεμβρίου 1957",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147935&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Ξενοδοχείο στην Άνδρο, Κάτοψη ισογείου 10 Νοεμβρίου 1957",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147939&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Ξενοδοχείο στην Άνδρο, Κάτοψη Β’ ορόφου 10 Νοεμβρίου 1957",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147941&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Ξενοδοχείο στην Άνδρο, Κάτοψη Β’ ορόφου 10 Νοεμβρίου 1957",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147943&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Ξενοδοχείο στην Άνδρο, Κάτοψη υπογείου, θεμελίων 10 Νοεμβρίου 1957 (Υπόγειο και θεμέλια)",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147937&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    }
+   ]
   },
   {
    "id": "andritsaina",
@@ -2922,7 +2974,53 @@
     ]
    },
    "confirmed": false,
-   "media": []
+   "media": [
+    {
+     "kind": "σχέδιο: Μοτέλ στο Ηράκλειο, Γενική διάταξη 05 Ιανουαρίου 1962",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=148501&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Μοτέλ στο Ηράκλειο, Κάτοψη ισογείου, όψεις 05 Ιανουαρίου 1962",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=148503&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Μοτέλ στο Ηράκλειο, Κάτοψη ισογείου, Εστιατόριο 05 Ιανουαρίου 1962",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=148509&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Μοτέλ στο Ηράκλειο, Περίπτερα υπνοδωματίων 05 Ιανουαρίου 1962",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=148507&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Μοτέλ στο Ηράκλειο, Θάλαμοι προσωπικού, κατόψεις 05 Ιανουαρίου 1962",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=148513&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    }
+   ]
   },
   {
    "id": "thasos-alkyon",
@@ -3564,6 +3662,51 @@
      "url": "https://imagininggreece.com/artefacts/igoumenitsa-xenia-motel",
      "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
      "source": "IG"
+    },
+    {
+     "kind": "σχέδιο: Μοτέλ στην Ηγουμενίτσα, Τοπογραφικό 20 Μαρτίου 1958",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147051&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Μοτέλ στην Ηγουμενίτσα, Τοπογραφική διάταξη 01 Οκτωβρίου 1960",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147131&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Μοτέλ στην Ηγουμενίτσα, Γενική διάταξη, κάτοψη υπογείου, τομές 30 Μαρτίου 1958",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147053&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Μοτέλ στην Ηγουμενίτσα, Εστιατόριο, μπαρ, κάτοψη ισογείου 30 Μαρτίου 1958",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147055&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Μοτέλ στην Ηγουμενίτσα, Κατόψεις, τομές, όψεις περιπτέρων δωματίων 30 Μαρτίου 1958",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147133&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
     }
    ]
   },
@@ -3937,6 +4080,42 @@
      "url": "https://imagininggreece.com/artefacts/kalabaka-xenia-motel",
      "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
      "source": "IG"
+    },
+    {
+     "kind": "σχέδιο: Ξενοδοχείο Καλαμπάκας, Κάτοψη ισογείου, τομές 15 Νοεμβρίου 1958",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147883&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Ξενοδοχείο Καλαμπάκας, Κάτοψη Α΄ ορόφου 15 Νοεμβρίου 1958",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147885&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Ξενοδοχείο Καλαμπάκας, Κάτοψη Β΄ ορόφου 15 Νοεμβρίου 1958",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147887&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Ξενοδοχείο Καλαμπάκας, Κάτοψη Γ΄ ορόφου 15 Νοεμβρίου 1958",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147889&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
     }
    ]
   },
@@ -5646,7 +5825,53 @@
     ]
    },
    "confirmed": false,
-   "media": []
+   "media": [
+    {
+     "kind": "σχέδιο: Μοτέλ Λάρισας, Γενικό τοπογραφικό 26 Μαρτίου 1958",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147557&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Μοτέλ Λάρισας, Προσχέδιο γενικής διάταξης 24 Δεκεμβρίου 1957",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147561&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Μοτέλ Λάρισας, Κάτοψη ισογείου και όψεις 26 Μαρτίου 1958",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147559&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Μοτέλ Λάρισας, Πτέρυγες δωματίων, κατόψεις και όψεις 24 Δεκεμβρίου 1957",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147565&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Μοτέλ Λάρισας, Κάτοψη υπογείου 26 Μαρτίου 1958",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147563&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    }
+   ]
   },
   {
    "id": "lefkada",
@@ -6211,6 +6436,42 @@
      "url": "http://library.tee.gr/digital/architectoniki/1960/archit_1960_22_23_92.pdf",
      "rights": "Μόνο σύνδεσμος, δεν ανοίχτηκε",
      "source": "IG"
+    },
+    {
+     "kind": "σχέδιο: Ξενοδοχείο Μυκόνου, Τοπογραφικό 06 Μαΐου 1974",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=148315&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Νέον Ξενοδοχείο Μυκόνου, Κάτοψη ισογείου, Γενική διάταξη 15 Νοεμβρίου 1958",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=148221&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Νέον Ξενοδοχείο Μυκόνου, Κάτοψη ορόφου, Γενική διάταξη 15 Νοεμβρίου 1958",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=148223&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Νέον Ξενοδοχείο Μυκόνου, Κάτοψη ημιυπογείου, Γενική διάταξη 15 Νοεμβρίου 1958",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=148225&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
     }
    ]
   },
@@ -7273,7 +7534,44 @@
     ]
    },
    "confirmed": false,
-   "media": []
+   "media": [
+    {
+     "kind": "σχέδιο: Ξενοδοχείο Ολυμπία, Τοπογραφικό, κάτοψη ισογείου 25 Σεπτεμβρίου 1959",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147435&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Ξενοδοχείο Ολυμπία, Τοπογραφικό, κάτοψη 1ου ορόφου 25 Σεπτεμβρίου 1959",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147437&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Ξενοδοχείο Ολυμπία, Τοπογραφικό, κάτοψη 2ου ορόφου 25 Σεπτεμβρίου 1959",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147439&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Ξενοδοχείο Ολυμπία, Κάτοψη δώματος 27 Σεπτεμβρίου 1959 (Κάτοψη δώματος μόνο του τμήματος Α)",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147457&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    }
+   ]
   },
   {
    "id": "olympia-2",
@@ -7411,7 +7709,53 @@
     ]
    },
    "confirmed": false,
-   "media": []
+   "media": [
+    {
+     "kind": "σχέδιο: Μοτέλ στην Ολυμπία 2, Τοπογραφικό 01 Σεπτεμβρίου 1963",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147257&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Μοτέλ στην Ολυμπία 2, Γενική κάτοψη ισογείου 28 Φεβρουαρίου 1964",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147269&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Μοτέλ στην Ολυμπία 2, Γενική κάτοψη Α' ορόφου, Β' δώματος 28 Φεβρουαρίου 1964",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147271&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Μοτέλ στην Ολυμπία 2, Κάτοψη ισογείου 01 Σεπτεμβρίου 1963",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147261&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Μοτέλ στην Ολυμπία 2, Κάτοψη ορόφου 01 Σεπτεμβρίου 1963",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147263&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    }
+   ]
   },
   {
    "id": "ouranoupoli",
@@ -7905,6 +8249,42 @@
      "url": "https://imagininggreece.com/artefacts/paliouri-xenia-motel",
      "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
      "source": "IG"
+    },
+    {
+     "kind": "σχέδιο: Ξενοδοχείο στη Χαλκιδική, Τοπογραφικό 09 Μαρτίου 1960",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=148317&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Ξενοδοχείο στη Χαλκιδική, Εστιατόριο, Bar, Μαγειρείο 04 Οκτωβρίου 1960",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=148331&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Ξενοδοχείο στη Χαλκιδική, Εστιατόριο, Bar, Μαγειρείο 04 Οκτωβρίου 1960 (Κάτοψη δώματος: δείχνει το περίγραμμα της στέγης)",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=148333&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Ξενοδοχείο στη Χαλκιδική, Περίπτερα δωματίων 04 Οκτωβρίου 1960",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=148325&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
     }
    ]
   },
@@ -8456,7 +8836,44 @@
     ]
    },
    "confirmed": true,
-   "media": []
+   "media": [
+    {
+     "kind": "σχέδιο: Ξενοδοχείο Πόρου, Τοπογραφικό, κάτοψη Α΄ ορόφου 20 Ιουνίου 1961",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147699&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Ξενοδοχείο Πόρου, Τοπογραφικό, κάτοψη Β΄ ορόφου 20 Ιουνίου 1961",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147701&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Ξενοδοχείο Πόρου, Κάτοψη Γ΄ ορόφου 20 Ιουνίου 1961",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147703&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Ξενοδοχείο Πόρου, Κάτοψη δώματος 20 Ιουνίου 1961 (Κάτοψη δώματος: δείχνει το περίγραμμα της στέγης)",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147715&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    }
+   ]
   },
   {
    "id": "portaria",
@@ -10722,6 +11139,51 @@
      "url": "https://imagininggreece.com/artefacts/xenia-hotels-griechenland-1966",
      "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
      "source": "CB"
+    },
+    {
+     "kind": "σχέδιο: Ξενοδοχείο Τσαγκαράδας - Επέκταση, Τοπογραφικό 27 Ιανουαρίου 1965",
+     "creator": "Χ. Σφαέλλος",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=148201&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Ξενοδοχείο Τσαγκαράδας - Επέκταση, Κάτοψη ισογείου 27 Ιανουαρίου 1965",
+     "creator": "Χ. Σφαέλλος",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=148205&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Ξενοδοχείο Τσαγκαράδας - Επέκταση, Κάτοψη ορόφου 27 Ιανουαρίου 1965",
+     "creator": "Χ. Σφαέλλος",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=148207&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Ξενώνας Τσαγκαράδας, Κάτοψη ισογείου 28 Δεκεμβρίου 1956",
+     "creator": "Χ. Σφαέλλος",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=148161&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Ξενώνας Τσαγκαράδας, Κάτοψη ορόφου 22 Νοεμβρίου 1956",
+     "creator": "Χ. Σφαέλλος",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=148145&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
     }
    ]
   },
@@ -12422,6 +12884,51 @@
      "url": "http://library.tee.gr/digital/architectoniki/1965/archit_1965_52_65.pdf",
      "rights": "Μόνο σύνδεσμος, δεν ανοίχτηκε",
      "source": "IG"
+    },
+    {
+     "kind": "σχέδιο: Τουριστικός Ξενών Επιδαύρου, Τοπογραφικό 18 Μαρτίου 1964",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147233&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Τουριστικός Ξενών Επιδαύρου, Τοπογραφικό 08 Φεβρουαρίου 1961",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147197&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Τουριστικός Ξενών Επιδαύρου, Γενική διάταξη ξενώνων 05 Ιουνίου 1959",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147177&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Τουριστικός Ξενών Επιδαύρου, Κατόψεις, όψεις, τομές ξενώνων 05 Ιουνίου 1959",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147191&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
+    },
+    {
+     "kind": "σχέδιο: Τουριστικός Ξενών Επιδαύρου, Κατόψεις 28 Ιουνίου 1964",
+     "creator": "Α. Κωνσταντινίδης",
+     "holder": "Μουσείο Μπενάκη",
+     "date": "",
+     "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147235&lang=el",
+     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "source": "BM"
     }
    ]
   },
