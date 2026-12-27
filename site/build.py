@@ -35,6 +35,8 @@ for b in ALL:
     for f,cl in b['fields'].items():
         for c in cl:
             if c.get('source')=='M12' and PG.match(c.get('note','')): c['note']=PG.sub('',c['note'],count=1)
+            # Στις σελίδες δεν γράφουμε για τη δική μας διαδικασία
+            if 'μηχανικ' in c.get('note',''): c['note']=re.sub(r'(?:Ταύτιση επιβεβαιωμένη από μηχανικό|Ο έλεγχος μηχανικού)(?:, \d+\.\d+\.\d+|[^.]*)\.?\s*','',c['note'])
             if f in('year','history') and c.get('source')=='M12': c['value']=c['value'].replace('(;)',UNSURE)
             if f in('architect','collab','super','engineer','contractor','artist'):
                 if '(;)' in c['value'] and c.get('note'): c['note']=c['note'].replace('Το ερωτηματικό είναι της πηγής','').strip('. ')
@@ -76,6 +78,9 @@ for b in ALL:
     if PH.get(b['id']):
         small=lambda p,d:re.sub(r'^photos/(.+)\.\w+$',rf'photos/{d}/\1.webp',p)
         o['ph']=[{**p,'file':small(p['file'],'m'),'s':small(p['file'],'s')} for p in PH[b['id']]]
+        for p in o['ph']:
+            if p.get('shows','').startswith('Σελίδα περιοδικού'): p['pg']=1
+        o['ph'].sort(key=lambda p:p.get('pg',0))
     if b['lat']:
         o['ll']=[b['lat'],b['lon']]
         o['xy']=[round((b['lon']-19.25)*math.cos(math.radians(38.3))*1e4/W,2),round((41.9-b['lat'])*1e4/Hh,2)]
