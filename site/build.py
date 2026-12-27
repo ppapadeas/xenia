@@ -43,6 +43,7 @@ for b in DB['buildings']:
             if e.get('ok') and f=='kaek':   # ο έλεγχος του μηχανικού υπερισχύει
                 e.pop('p',None)
                 e['n']=[m for m in (re.sub(r',? ?(?:η|Η) θέση είναι πιθανή\.?','',n) for n in e['n']) if m]
+        if f=='kaek' and g and not any('KTX' in e['s'] for e in g.values()): next(iter(g.values()))['s'].append('KTX')   # υποχρεωτική αναφορά όπου φαίνεται ΚΑΕΚ
         F[f]=list(g.values())
     ys=[int(y) for f in('year','d_design','d_build','d_open','d_renov') for c in b['fields'].get(f,[]) if 'δεκαετ' not in c['value'] for y in re.findall(r'\b19[5-7]\d\b',c['value'])]
     A=F.get('architect',[]); sur=sorted({p for a in A for p in parts(a['v'])})
