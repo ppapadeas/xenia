@@ -6,7 +6,8 @@ OUT=pathlib.Path(sys.argv[1]) if len(sys.argv)>1 else H
 W,Hh=836,724
 SEA=set('andros argostoli volos zakynthos heraklion karteros thasos-alkyon makryammos igoumenitsa corfu-kanoni kos kythnos lefkada methoni mykonos-leto mykonos mytilene nafpaktos amphitryon akronafplia nafplia-palace ouranoupoli paliouri parga paros patmos poros pylos rethymno samos samothrace sifnos skiathos skopelos skyros spetses syros chania chios itea platamonas evripos kastellorizo lagonissi corfu-palace bourtzi achilleion helios-anavyssos helios-perea helios-kokkini-hani mornos mesolongi kastoria hydra hydra-hydra palaiokastritsa'.split())
 MT=set('andritsaina arachova vytina delphi karpenisi kastania naousa portaria tsagkarada ypati florina kalentzi mystras psychro mont-parnes parnitha stageira kalambaka epidaurus mycenae chania-piliou parnitha-pavilion osios-loukas'.split())
-def parts(v): return [p.split()[-1] for p in re.split(r',| και ',re.sub(r'\(.*?\)','',v.split(' με ')[0])) if p.strip()]
+def people(v): return [p for p in (' '.join(p.split()) for p in re.split(r',| και ',re.sub(r'\(.*?\)','',v.split(' με ')[0]))) if p and p not in('ως ιδιώτης','Συνεργάτες')]
+def parts(v): return [p.split()[-1] for p in people(v)]
 def key(f,v): return '|'.join(sorted(parts(v))) + ('+' + v.split(' με ')[1] if ' με ' in v else '') if f=='architect' else v
 # Το όνομα γράφεται πάντα έτσι, όπως κι αν είναι στη βάση
 DB=json.loads(json.dumps(DB,ensure_ascii=False).replace('Π. Παπαδέα, αρχιτέκτονα μηχανικού','Pierros Papadeas M.Arch NTUA').replace('ο Π. Παπαδέας','ο Pierros Papadeas M.Arch NTUA').replace('M.Arch NTUS','M.Arch NTUA'))
@@ -22,6 +23,16 @@ if 'owner_now' in HOLD:
 for b in DB['buildings']:
     for c in b['fields'].get('owner_now',[]):
         y,m,d=c['as_of'].split('-');c['note']=f"{c.get('note','').rstrip('. ')}. Φύλλο της {int(d)}/{int(m)}/{y}"
+# Ο κατάλογος M12 δίνει την ίδια σελίδα παντού: γράφεται μία φορά, στον τίτλο της πηγής. Το (;) του γίνεται λέξη
+UNSURE='(πιθανώς)';PG='Κατάλογος έργων, σ. 253-262'
+for b in DB['buildings']:
+    for f,cl in b['fields'].items():
+        for c in cl:
+            if c.get('source')=='M12' and c.get('note','').startswith(PG): c['note']=c['note'][len(PG):].lstrip('. ;,')
+            if f in('architect','collab','super','engineer','contractor','artist'):
+                if '(;)' in c['value'] and c.get('note'): c['note']=c['note'].replace('Το ερωτηματικό είναι της πηγής','').strip('. ')
+                c['value']=c['value'].replace('(;)',UNSURE).replace(', ως ιδιώτης','')
+if 'M12' in DB['sources']: DB['sources']['M12']['title']+=', σ. 253-262'
 PH=json.loads((H/'photos.json').read_text())
 out=[];names=collections.defaultdict(list)
 for b in DB['buildings']:
@@ -31,7 +42,7 @@ for b in DB['buildings']:
         for c in cl:
             k=(key(f,c['value']),c.get('note','') if f in('history','status') else '')
             e=g.setdefault(k,{'v':c['value'],'s':[],'n':[],'w':0})
-            if f=='architect' and len(c['value'])>len(e['v']): e['v']=c['value']
+            if f=='architect' and (UNSURE in e['v'],-len(e['v']))>(UNSURE in c['value'],-len(c['value'])): e['v']=c['value']   # το βέβαιο πριν από το πιθανό, μετά το πληρέστερο
             if c.get('source') and c['source'] not in e['s']: e['s'].append(c['source'])
             if c.get('note') and c['note'] not in e['n'] and not (c.get('source') and c['note'].startswith('Πηγές εγγραφής')): e['n'].append(c['note'])
             if c.get('category'): e['c']=c['category']
@@ -45,13 +56,14 @@ for b in DB['buildings']:
                 e['n']=[m for m in (re.sub(r',? ?(?:η|Η) θέση είναι πιθανή\.?','',n) for n in e['n']) if m]
         if f=='kaek' and g and not any('KTX' in e['s'] for e in g.values()): next(iter(g.values()))['s'].append('KTX')   # υποχρεωτική αναφορά όπου φαίνεται ΚΑΕΚ
         F[f]=list(g.values())
-    ys=[int(y) for f in('year','d_design','d_build','d_open','d_renov') for c in b['fields'].get(f,[]) if 'δεκαετ' not in c['value'] for y in re.findall(r'\b19[5-7]\d\b',c['value'])]
+    # Έτος στον τίτλο και στον χάρτη: αυτό που δίνουν οι περισσότερες πηγές, στην ισοψηφία το παλαιότερο
+    yr=lambda fs:collections.Counter(y for f in fs for c in b['fields'].get(f,[]) if 'δεκαετ' not in c['value'] for y in {int(y) for y in re.findall(r'\b19[5-7]\d\b',re.sub(r'(?i)πριν από το \d{4}','',c['value']))})
+    vy=yr(('year','d_design','d_build','d_open')) or yr(('d_renov',));y0=min(vy,key=lambda y:(-vy[y],y)) if vy else 0
     A=F.get('architect',[]); sur=sorted({p for a in A for p in parts(a['v'])})
     for a in A:
-        for p in re.split(r',| και ',re.sub(r'\(.*?\)','',a['v'].split(' με ')[0])):
-            if p.strip(): names[p.split()[-1]].append(p.strip())
+        for p in people(a['v']): names[p.split()[-1]].append(p)
     main=max(A,key=lambda a:len(a['s']))['v'] if A else ''
-    o=dict(id=b['id'],name=b['name'],region=b['region'],type=b['type'],st=b['status_key'],y=min(ys) if ys else 0,arch=main,sur=sur,set='s' if b['id'] in SEA else 'm' if b['id'] in MT else 'p',pos=b['position_check'],f=F,m=[{k:v for k,v in m.items() if v} for m in b['media']])
+    o=dict(id=b['id'],name=b['name'],region=b['region'],type=b['type'],st=b['status_key'],y=y0,arch=main,sur=sur,set='s' if b['id'] in SEA else 'm' if b['id'] in MT else 'p',pos=b['position_check'],f=F,m=[{k:v for k,v in m.items() if v} for m in b['media']])
     if b.get('confirmed'): o['ok']=1
     if PH.get(b['id']):
         small=lambda p,d:re.sub(r'^photos/(.+)\.\w+$',rf'photos/{d}/\1.webp',p)
