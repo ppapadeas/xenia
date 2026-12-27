@@ -1061,6 +1061,7 @@
    },
    "use_now": "καμία",
    "phase_now": "με υπογεγραμμένη μίσθωση ή παραχώρηση",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -1374,6 +1375,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "άγνωστος",
    "confirmed": true,
    "media": [
     {
@@ -1458,6 +1460,7 @@
    },
    "use_now": "καμία",
    "phase_now": "σε έργα",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -1737,6 +1740,7 @@
    },
    "use_now": "άγνωστη",
    "phase_now": "άγνωστη",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -2007,6 +2011,7 @@
    },
    "use_now": "καμία",
    "phase_now": "μόνο σχέδιο ή μελέτη",
+   "owner_kind": "αυτοδιοίκηση",
    "confirmed": true,
    "media": [
     {
@@ -2247,6 +2252,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "αυτοδιοίκηση",
    "confirmed": true,
    "media": [
     {
@@ -2517,6 +2523,7 @@
    },
    "use_now": "καμία",
    "phase_now": "σε διαγωνισμό ή πριν από υπογραφή",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -2842,6 +2849,7 @@
    },
    "use_now": "καμία",
    "phase_now": "μόνο σχέδιο ή μελέτη",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -3193,6 +3201,7 @@
    },
    "use_now": "καμία",
    "phase_now": "σε διαγωνισμό ή πριν από υπογραφή",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -3435,6 +3444,7 @@
    },
    "use_now": "καμία",
    "phase_now": "με υπογεγραμμένη μίσθωση ή παραχώρηση",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -3688,6 +3698,7 @@
    },
    "use_now": "δημόσιες ή δημοτικές υπηρεσίες",
    "phase_now": "λειτουργεί",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -3921,6 +3932,7 @@
    },
    "use_now": "δεν υπάρχει",
    "phase_now": "κατεδαφισμένο ή βυθισμένο",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -4107,6 +4119,7 @@
    },
    "use_now": "καμία",
    "phase_now": "με υπογεγραμμένη μίσθωση ή παραχώρηση",
+   "owner_kind": "άγνωστος",
    "confirmed": true,
    "media": [
     {
@@ -4495,6 +4508,7 @@
    },
    "use_now": "καμία",
    "phase_now": "κενό, χωρίς σχέδιο",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -4800,6 +4814,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "ιδιώτης ή συνεταιρισμός",
    "confirmed": true,
    "media": [
     {
@@ -5126,6 +5141,7 @@
    },
    "use_now": "καμία",
    "phase_now": "μόνο σχέδιο ή μελέτη",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -5495,6 +5511,7 @@
    },
    "use_now": "δεν υπάρχει",
    "phase_now": "κατεδαφισμένο ή βυθισμένο",
+   "owner_kind": "αυτοδιοίκηση",
    "confirmed": true,
    "media": [
     {
@@ -5746,6 +5763,7 @@
    },
    "use_now": "καμία",
    "phase_now": "κενό, χωρίς σχέδιο",
+   "owner_kind": "αυτοδιοίκηση",
    "confirmed": true,
    "media": [
     {
@@ -6034,6 +6052,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "άγνωστος",
    "confirmed": true,
    "media": [
     {
@@ -6271,6 +6290,7 @@
    },
    "use_now": "άγνωστη",
    "phase_now": "άγνωστη",
+   "owner_kind": "αυτοδιοίκηση",
    "confirmed": true,
    "media": [
     {
@@ -6462,6 +6482,7 @@
    },
    "use_now": "καμία",
    "phase_now": "σε διαγωνισμό ή πριν από υπογραφή",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": []
   },
@@ -6792,6 +6813,7 @@
    },
    "use_now": "καμία",
    "phase_now": "με υπογεγραμμένη μίσθωση ή παραχώρηση",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -7088,6 +7110,7 @@
    },
    "use_now": "δεν υπάρχει",
    "phase_now": "κατεδαφισμένο ή βυθισμένο",
+   "owner_kind": "ιδιώτης ή συνεταιρισμός",
    "confirmed": true,
    "media": [
     {
@@ -7322,6 +7345,7 @@
    },
    "use_now": "καμία",
    "phase_now": "σε διαγωνισμό ή πριν από υπογραφή",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -7641,6 +7665,7 @@
    },
    "use_now": "καμία",
    "phase_now": "σε διαγωνισμό ή πριν από υπογραφή",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -7844,6 +7869,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "άγνωστος",
    "confirmed": true,
    "media": [
     {
@@ -8020,6 +8046,7 @@
    },
    "use_now": "καμία",
    "phase_now": "μόνο σχέδιο ή μελέτη",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -8316,6 +8343,7 @@
    },
    "use_now": "δεν υπάρχει",
    "phase_now": "κατεδαφισμένο ή βυθισμένο",
+   "owner_kind": "αυτοδιοίκηση",
    "confirmed": true,
    "media": [
     {
@@ -8489,6 +8517,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "ιδιώτης ή συνεταιρισμός",
    "confirmed": true,
    "media": []
   },
@@ -8580,6 +8609,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "αυτοδιοίκηση",
    "confirmed": true,
    "media": []
   },
@@ -8861,6 +8891,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "ιδιώτης ή συνεταιρισμός",
    "confirmed": true,
    "media": [
     {
@@ -9176,6 +9207,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "άλλος δημόσιος φορέας",
    "confirmed": true,
    "media": [
     {
@@ -9439,6 +9471,7 @@
    },
    "use_now": "εκπαίδευση",
    "phase_now": "λειτουργεί",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": []
   },
@@ -9575,6 +9608,7 @@
    },
    "use_now": "καμία",
    "phase_now": "κενό, χωρίς σχέδιο",
+   "owner_kind": "αυτοδιοίκηση",
    "confirmed": true,
    "media": [
     {
@@ -9811,6 +9845,7 @@
    },
    "use_now": "δημόσιες ή δημοτικές υπηρεσίες",
    "phase_now": "λειτουργεί",
+   "owner_kind": "αυτοδιοίκηση",
    "confirmed": true,
    "media": [
     {
@@ -10078,6 +10113,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -10360,6 +10396,7 @@
    },
    "use_now": "καμία",
    "phase_now": "κενό, χωρίς σχέδιο",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -10667,6 +10704,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": []
   },
@@ -10866,6 +10904,7 @@
    },
    "use_now": "καμία",
    "phase_now": "σε διαγωνισμό ή πριν από υπογραφή",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -11140,6 +11179,7 @@
    },
    "use_now": "δημόσιες ή δημοτικές υπηρεσίες",
    "phase_now": "λειτουργεί",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -11382,6 +11422,7 @@
    },
    "use_now": "δημόσιες ή δημοτικές υπηρεσίες",
    "phase_now": "λειτουργεί",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -11732,6 +11773,7 @@
    },
    "use_now": "καμία",
    "phase_now": "σε έργα",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -12048,6 +12090,7 @@
    },
    "use_now": "καμία",
    "phase_now": "μόνο σχέδιο ή μελέτη",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -12222,6 +12265,7 @@
    },
    "use_now": "άγνωστη",
    "phase_now": "άγνωστη",
+   "owner_kind": "ιδιώτης ή συνεταιρισμός",
    "confirmed": true,
    "media": []
   },
@@ -12480,6 +12524,7 @@
    },
    "use_now": "δημόσιες ή δημοτικές υπηρεσίες",
    "phase_now": "λειτουργεί",
+   "owner_kind": "αυτοδιοίκηση",
    "confirmed": true,
    "media": [
     {
@@ -12681,6 +12726,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "ιδιώτης ή συνεταιρισμός",
    "confirmed": true,
    "media": [
     {
@@ -12933,6 +12979,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "ιδιώτης ή συνεταιρισμός",
    "confirmed": true,
    "media": [
     {
@@ -13253,6 +13300,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -13472,6 +13520,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "άγνωστος",
    "confirmed": true,
    "media": [
     {
@@ -13692,6 +13741,7 @@
    },
    "use_now": "εκπαίδευση",
    "phase_now": "λειτουργεί",
+   "owner_kind": "αυτοδιοίκηση",
    "confirmed": true,
    "media": []
   },
@@ -13911,6 +13961,7 @@
    },
    "use_now": "καμία",
    "phase_now": "μόνο σχέδιο ή μελέτη",
+   "owner_kind": "αυτοδιοίκηση",
    "confirmed": true,
    "media": [
     {
@@ -14149,6 +14200,7 @@
    },
    "use_now": "καμία",
    "phase_now": "μόνο σχέδιο ή μελέτη",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": []
   },
@@ -14453,6 +14505,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -14659,6 +14712,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "ιδιώτης ή συνεταιρισμός",
    "confirmed": true,
    "media": [
     {
@@ -14916,6 +14970,7 @@
    },
    "use_now": "καμία",
    "phase_now": "μόνο σχέδιο ή μελέτη",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -15061,6 +15116,7 @@
    },
    "use_now": "δημόσιες ή δημοτικές υπηρεσίες",
    "phase_now": "λειτουργεί",
+   "owner_kind": "αυτοδιοίκηση",
    "confirmed": true,
    "media": []
   },
@@ -15305,6 +15361,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "ιδιώτης ή συνεταιρισμός",
    "confirmed": true,
    "media": [
     {
@@ -15544,6 +15601,7 @@
    },
    "use_now": "καμία",
    "phase_now": "μόνο σχέδιο ή μελέτη",
+   "owner_kind": "αυτοδιοίκηση",
    "confirmed": true,
    "media": [
     {
@@ -15786,6 +15844,7 @@
    },
    "use_now": "καμία",
    "phase_now": "μόνο σχέδιο ή μελέτη",
+   "owner_kind": "ιδιώτης ή συνεταιρισμός",
    "confirmed": true,
    "media": [
     {
@@ -16014,6 +16073,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "ιδιώτης ή συνεταιρισμός",
    "confirmed": true,
    "media": []
   },
@@ -16291,6 +16351,7 @@
    },
    "use_now": "καμία",
    "phase_now": "σε διαγωνισμό ή πριν από υπογραφή",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -16616,6 +16677,7 @@
    },
    "use_now": "καμία",
    "phase_now": "κενό, χωρίς σχέδιο",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -16898,6 +16960,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "ιδιώτης ή συνεταιρισμός",
    "confirmed": true,
    "media": [
     {
@@ -17101,6 +17164,7 @@
    },
    "use_now": "δεν υπάρχει",
    "phase_now": "κατεδαφισμένο ή βυθισμένο",
+   "owner_kind": "αυτοδιοίκηση",
    "confirmed": true,
    "media": [
     {
@@ -17380,6 +17444,7 @@
    },
    "use_now": "καμία",
    "phase_now": "σε έργα",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -17584,6 +17649,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "ιδιώτης ή συνεταιρισμός",
    "confirmed": true,
    "media": []
   },
@@ -17779,6 +17845,7 @@
    },
    "use_now": "καμία",
    "phase_now": "σε διαγωνισμό ή πριν από υπογραφή",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": []
   },
@@ -18053,6 +18120,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "ιδιώτης ή συνεταιρισμός",
    "confirmed": true,
    "media": [
     {
@@ -18266,6 +18334,7 @@
    },
    "use_now": "καμία",
    "phase_now": "κενό, χωρίς σχέδιο",
+   "owner_kind": "ιδιώτης ή συνεταιρισμός",
    "confirmed": true,
    "media": [
     {
@@ -18482,6 +18551,7 @@
    },
    "use_now": "δεν υπάρχει",
    "phase_now": "κατεδαφισμένο ή βυθισμένο",
+   "owner_kind": "άλλος δημόσιος φορέας",
    "confirmed": true,
    "media": [
     {
@@ -18646,6 +18716,7 @@
    },
    "use_now": "καμία",
    "phase_now": "σε διαγωνισμό ή πριν από υπογραφή",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": []
   },
@@ -18753,6 +18824,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "αυτοδιοίκηση",
    "confirmed": true,
    "media": []
   },
@@ -18944,6 +19016,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
     {
@@ -19144,6 +19217,7 @@
    },
    "use_now": "καζίνο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "άγνωστος",
    "confirmed": true,
    "media": [
     {
@@ -19413,6 +19487,7 @@
    },
    "use_now": "καμία",
    "phase_now": "μόνο σχέδιο ή μελέτη",
+   "owner_kind": "αυτοδιοίκηση",
    "confirmed": true,
    "media": []
   },
@@ -19565,6 +19640,7 @@
    },
    "use_now": "καμία",
    "phase_now": "σε έργα",
+   "owner_kind": "ιδιώτης ή συνεταιρισμός",
    "confirmed": true,
    "media": []
   },
@@ -19747,6 +19823,7 @@
    },
    "use_now": "επισκέψιμο μνημείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": []
   },
@@ -19806,6 +19883,7 @@
    },
    "use_now": "άγνωστη",
    "phase_now": "άγνωστη",
+   "owner_kind": "άγνωστος",
    "confirmed": true,
    "media": [
     {
@@ -19889,6 +19967,7 @@
    },
    "use_now": "εκπαίδευση",
    "phase_now": "λειτουργεί",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": []
   },
@@ -19970,6 +20049,7 @@
    },
    "use_now": "εκπαίδευση",
    "phase_now": "λειτουργεί",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": []
   },
@@ -20034,6 +20114,7 @@
    },
    "use_now": "εκπαίδευση",
    "phase_now": "λειτουργεί",
+   "owner_kind": "άγνωστος",
    "confirmed": true,
    "media": []
   },
@@ -20229,6 +20310,7 @@
    },
    "use_now": "ξενοδοχείο",
    "phase_now": "λειτουργεί",
+   "owner_kind": "ιδιώτης ή συνεταιρισμός",
    "confirmed": true,
    "media": [
     {
@@ -20405,6 +20487,7 @@
    },
    "use_now": "εκπαίδευση",
    "phase_now": "λειτουργεί",
+   "owner_kind": "άγνωστος",
    "confirmed": true,
    "media": []
   },
@@ -20507,6 +20590,7 @@
    },
    "use_now": "άγνωστη",
    "phase_now": "άγνωστη",
+   "owner_kind": "άγνωστος",
    "confirmed": false,
    "media": []
   },
@@ -20636,6 +20720,7 @@
    },
    "use_now": "άγνωστη",
    "phase_now": "άγνωστη",
+   "owner_kind": "άγνωστος",
    "confirmed": true,
    "media": []
   },
@@ -20807,6 +20892,7 @@
    },
    "use_now": "καμία",
    "phase_now": "κενό, χωρίς σχέδιο",
+   "owner_kind": "αυτοδιοίκηση",
    "confirmed": true,
    "media": []
   },
@@ -20945,6 +21031,7 @@
    },
    "use_now": "άγνωστη",
    "phase_now": "άγνωστη",
+   "owner_kind": "κράτος",
    "confirmed": true,
    "media": []
   },
@@ -21008,6 +21095,7 @@
    },
    "use_now": "άγνωστη",
    "phase_now": "άγνωστη",
+   "owner_kind": "άγνωστος",
    "confirmed": true,
    "media": [
     {
@@ -21109,6 +21197,7 @@
    },
    "use_now": "δεν χτίστηκε",
    "phase_now": "μόνο μελέτη",
+   "owner_kind": "άγνωστος",
    "confirmed": false,
    "media": [
     {

@@ -85,6 +85,8 @@ for b in ALL:
     main=max(A,key=lambda a:len(a['s']))['v'] if A else ''
     o=dict(id=b['id'],name=b['name'],region=b['region'],type=b['type'],st=b['status_key'],y=y0,arch=main,sur=sur,set='s' if b['id'] in SEA else 'm' if b['id'] in MT else 'p',pos=b['position_check'],f=F,m=[{k:v for k,v in m.items() if v} for m in b['media']])
     if b.get('confirmed'): o['ok']=1
+    for k,v in (('us','use_now'),('fz','phase_now'),('ow','owner_kind')):
+        if b.get(v): o[k]=b[v]
     if b['id'] in PV: o['pv']=1
     if PH.get(b['id']):
         small=lambda p,d:re.sub(r'^photos/(.+)\.\w+$',rf'photos/{d}/\1.webp',p)
