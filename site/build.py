@@ -10,6 +10,18 @@ def parts(v): return [p.split()[-1] for p in re.split(r',| και ',re.sub(r'\(.
 def key(f,v): return '|'.join(sorted(parts(v))) + ('+' + v.split(' με ')[1] if ' με ' in v else '') if f=='architect' else v
 # Το όνομα γράφεται πάντα έτσι, όπως κι αν είναι στη βάση
 DB=json.loads(json.dumps(DB,ensure_ascii=False).replace('Π. Παπαδέα, αρχιτέκτονα μηχανικού','Pierros Papadeas M.Arch NTUA').replace('ο Π. Παπαδέας','ο Pierros Papadeas M.Arch NTUA').replace('M.Arch NTUS','M.Arch NTUA'))
+# Πεδία που περιμένουν έγκριση πριν δημοσιευτούν. Άδειο σύνολο σημαίνει ότι δημοσιεύονται όλα
+HOLD=set()
+DB['fields']=[f for f in DB['fields'] if f['key'] not in HOLD]
+for b in DB['buildings']:
+    for k in HOLD: b['fields'].pop(k,None)
+if 'owner_now' in HOLD:
+    for f in DB['fields']:
+        if f['key']=='owner': f['label']='Ιδιοκτησία'
+# Η ημερομηνία του κτηματολογικού φύλλου φαίνεται στη σημείωση
+for b in DB['buildings']:
+    for c in b['fields'].get('owner_now',[]):
+        y,m,d=c['as_of'].split('-');c['note']=f"{c.get('note','').rstrip('. ')}. Φύλλο της {int(d)}/{int(m)}/{y}"
 PH=json.loads((H/'photos.json').read_text())
 out=[];names=collections.defaultdict(list)
 for b in DB['buildings']:
