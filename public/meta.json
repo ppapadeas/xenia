@@ -283,11 +283,11 @@
 "n": 0
 },
 "LF": {
-"title": "LiFO, «20 φωτογραφίες απ' το Motel Xenia», 16.1.2014",
-"url": "https://www.lifo.gr/node/263333",
+"title": "LiFO, 2019",
+"url": "https://www.lifo.gr/culture/design/h-anodos-kai-i-ptosi-ton-xenodoheion-xenia",
 "kind": "τύπος",
 "date": "2019",
-"n": 1
+"n": 0
 },
 "LN": {
 "title": "larissanet.gr, 8.12.2025",
@@ -450,10 +450,31 @@
 "date": "",
 "n": 1
 },
+"LG": {
+"title": "LiFO, «20 φωτογραφίες απ' το Motel Xenia», 16.1.2014",
+"url": "https://www.lifo.gr/node/263333",
+"kind": "τύπος",
+"date": "2014-01-16",
+"n": 1
+},
+"LO": {
+"title": "Κ. Μπερτσιάς, «Το θαμμένο Ξενία στη θέση Στενό του Μόρνου», ιστολόγιο Κόκκινος - Λούτσοβος, 2.11.2023",
+"url": "https://loutsovos.gr/%cf%84%ce%bf-%ce%b8%ce%b1%ce%bc%ce%bc%ce%ad%ce%bd%ce%bf-%ce%be%ce%b5%ce%bd%ce%af%ce%b1-%cf%83%cf%84%ce%b7-%ce%b8%ce%ad%cf%83%ce%b7-%cf%83%cf%84%ce%b5%ce%bd%cf%8c-%cf%84%ce%bf%cf%85-%ce%bc%cf%8c%cf%81/",
+"kind": "τύπος",
+"date": "2023-11-02",
+"n": 1
+},
+"WM": {
+"title": "Βικιπαίδεια, Λίμνη του Μόρνου",
+"url": "https://el.wikipedia.org/wiki/Λίμνη_του_Μόρνου",
+"kind": "μηχανικός",
+"date": "",
+"n": 1
+},
 "AT": {
 "title": "Μ. Οικονόμου, «Οδοιπορικό στο Mont Parnes», Archetype",
 "url": "https://archetype.gr/blog/arthro-pdf/odiporiko-sto-mont-parnes",
-"kind": "μηχανικός",
+"kind": "τύπος",
 "date": "",
 "n": 1
 },

@@ -112,7 +112,7 @@ footer{background:var(--ink);color:#fff;padding:30px var(--p)}footer p{margin:0 
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt()};`),cap=s=>s?s[0].toUpperCase()+s.slice(1):s;
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ς/g,'σ');
-const S={H:'Λειτουργεί ως ξενοδοχείο',A:'Άλλη χρήση',P:'Σε έργα, μίσθωση ή σχεδιασμό',C:'Κλειστό ή εγκαταλελειμμένο',D:'Κατεδαφισμένο',U:'Δεν επιβεβαιώθηκε'};
+const S={H:'Λειτουργεί ως ξενοδοχείο',A:'Άλλη χρήση',P:'Σε έργα, μίσθωση ή σχεδιασμό',C:'Κλειστό ή εγκαταλελειμμένο',D:'Κατεδαφισμένο ή βυθισμένο',U:'Δεν επιβεβαιώθηκε'};
 // φόντο, κείμενο, ήλιος, τοπίο, έδαφος, κτίριο, ανοίγματα, πετάσματα
 const PAL={H:['#ffc21a','#10162e','#f2431d','#1d3fa6','#1d3fa6','#fff','#10162e','#f2431d'],A:['#8cc9e8','#10162e','#ffc21a','#fff','#1d3fa6','#fff','#10162e','#f2431d'],P:['#f2431d','#10162e','#ffc21a','#10162e','#10162e','#fff','#10162e','#ffc21a'],C:['#10162e','#fff','#f2431d','#1d3fa6','#1d3fa6','#fff','#10162e','#8cc9e8'],D:['#fff','#10162e','#d9dde8','#eef0f5','#d9dde8','none','none','none'],U:['#bcc5d9','#10162e','#fff','#97a3bf','#6f7d9f','#fff','#10162e','#97a3bf']};
 const box=(x,y,w,h)=>`M${x} ${y}h${w}v${h}h-${w}z`;

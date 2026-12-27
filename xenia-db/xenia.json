@@ -268,8 +268,8 @@
    "date": ""
   },
   "LF": {
-   "title": "LiFO, «20 φωτογραφίες απ' το Motel Xenia», 16.1.2014",
-   "url": "https://www.lifo.gr/node/263333",
+   "title": "LiFO, 2019",
+   "url": "https://www.lifo.gr/culture/design/h-anodos-kai-i-ptosi-ton-xenodoheion-xenia",
    "kind": "τύπος",
    "date": "2019"
   },
@@ -411,10 +411,28 @@
    "kind": "έρευνα ή αρχείο",
    "date": ""
   },
+  "LG": {
+   "title": "LiFO, «20 φωτογραφίες απ' το Motel Xenia», 16.1.2014",
+   "url": "https://www.lifo.gr/node/263333",
+   "kind": "τύπος",
+   "date": "2014-01-16"
+  },
+  "LO": {
+   "title": "Κ. Μπερτσιάς, «Το θαμμένο Ξενία στη θέση Στενό του Μόρνου», ιστολόγιο Κόκκινος - Λούτσοβος, 2.11.2023",
+   "url": "https://loutsovos.gr/%cf%84%ce%bf-%ce%b8%ce%b1%ce%bc%ce%bc%ce%ad%ce%bd%ce%bf-%ce%be%ce%b5%ce%bd%ce%af%ce%b1-%cf%83%cf%84%ce%b7-%ce%b8%ce%ad%cf%83%ce%b7-%cf%83%cf%84%ce%b5%ce%bd%cf%8c-%cf%84%ce%bf%cf%85-%ce%bc%cf%8c%cf%81/",
+   "kind": "τύπος",
+   "date": "2023-11-02"
+  },
+  "WM": {
+   "title": "Βικιπαίδεια, Λίμνη του Μόρνου",
+   "url": "https://el.wikipedia.org/wiki/Λίμνη_του_Μόρνου",
+   "kind": "μηχανικός",
+   "date": ""
+  },
   "AT": {
    "title": "Μ. Οικονόμου, «Οδοιπορικό στο Mont Parnes», Archetype",
    "url": "https://archetype.gr/blog/arthro-pdf/odiporiko-sto-mont-parnes",
-   "kind": "μηχανικός",
+   "kind": "τύπος",
    "date": ""
   },
   "EK": {
@@ -3478,7 +3496,7 @@
    "region": "Κρήτη",
    "type": "ξενοδοχείο",
    "status_key": "D",
-   "status": "Κατεδαφισμένο",
+   "status": "Κατεδαφισμένο ή βυθισμένο",
    "lat": 35.34225,
    "lon": 25.13084,
    "position_check": "ταυτισμένο κτίριο",
@@ -3913,7 +3931,7 @@
      "date": "δημοσίευση 2014",
      "url": "https://www.lifo.gr/node/263333",
      "rights": "Μέσω LiFO, δεν αναφέρεται άδεια",
-     "source": "LF"
+     "source": "LG"
     },
     {
      "kind": "φωτογραφία: Εξωτερικός τοίχος με τη φωτεινή επιγραφή MOTEL XENIA",
@@ -3922,7 +3940,7 @@
      "date": "δημοσίευση 2014",
      "url": "https://www.lifo.gr/node/263333",
      "rights": "Μέσω LiFO, δεν αναφέρεται άδεια",
-     "source": "LF"
+     "source": "LG"
     },
     {
      "kind": "φωτογραφία: Το συγκρότημα από τον δρόμο, με ξερούς φοίνικες",
@@ -3931,7 +3949,7 @@
      "date": "δημοσίευση 2014",
      "url": "https://www.lifo.gr/node/263333",
      "rights": "Μέσω LiFO, δεν αναφέρεται άδεια",
-     "source": "LF"
+     "source": "LG"
     },
     {
      "kind": "φωτογραφία: Χαμηλές πτέρυγες του εγκαταλειμμένου μοτέλ",
@@ -3940,7 +3958,7 @@
      "date": "δημοσίευση 2014",
      "url": "https://www.lifo.gr/node/263333",
      "rights": "Μέσω LiFO, δεν αναφέρεται άδεια",
-     "source": "LF"
+     "source": "LG"
     }
    ]
   },
@@ -5008,7 +5026,7 @@
    "region": "Ήπειρος",
    "type": "ξενοδοχείο",
    "status_key": "D",
-   "status": "Κατεδαφισμένο",
+   "status": "Κατεδαφισμένο ή βυθισμένο",
    "lat": 39.65977,
    "lon": 20.8523,
    "position_check": "ταυτισμένο κτίριο",
@@ -6599,7 +6617,7 @@
    "region": "Κέρκυρα",
    "type": "ξενοδοχείο",
    "status_key": "D",
-   "status": "Κατεδαφισμένο",
+   "status": "Κατεδαφισμένο ή βυθισμένο",
    "lat": 39.592061,
    "lon": 19.918926,
    "position_check": "ταυτισμένο κτίριο",
@@ -7812,7 +7830,7 @@
    "region": "Λάρισα",
    "type": "μοτέλ",
    "status_key": "D",
-   "status": "Κατεδαφισμένο",
+   "status": "Κατεδαφισμένο ή βυθισμένο",
    "lat": 39.606656,
    "lon": 22.432918,
    "position_check": "ταυτισμένο κτίριο",
@@ -16322,7 +16340,7 @@
    "region": "Κρήτη",
    "type": "ξενοδοχείο",
    "status_key": "D",
-   "status": "Κατεδαφισμένο",
+   "status": "Κατεδαφισμένο ή βυθισμένο",
    "lat": 35.518199,
    "lon": 24.014015,
    "position_check": "ταυτισμένο κτίριο",
@@ -17688,13 +17706,45 @@
    "name": "Οδικός σταθμός Μόρνου",
    "region": "Φωκίδα",
    "type": "οδικός σταθμός",
-   "status_key": "U",
-   "status": "Δεν επιβεβαιώθηκε",
+   "status_key": "D",
+   "status": "Κατεδαφισμένο ή βυθισμένο",
    "lat": null,
    "lon": null,
    "position_check": "λείπει",
    "grp": "Ξενία",
    "fields": {
+    "status": [
+     {
+      "value": "Στον πυθμένα της λίμνης του Μόρνου",
+      "category": "D",
+      "source": "LO",
+      "as_of": "2023-11-02",
+      "note": "Μία πηγή, τοπικό ιστολόγιο. Δεν βρέθηκε επίσημο έγγραφο",
+      "check": "διαβάστηκε"
+     }
+    ],
+    "address": [
+     {
+      "value": "Θέση Στενό, κάτω από το χωριό Κόκκινος, Φωκίδα",
+      "source": "LO",
+      "as_of": "2023-11-02",
+      "note": "Σήμερα μέσα στη λίμνη",
+      "check": "διαβάστηκε"
+     }
+    ],
+    "history": [
+     {
+      "value": "Σχεδιάστηκε όμοια με τον οδικό σταθμό του Αχελώου",
+      "source": "LO",
+      "as_of": "2023-11-02",
+      "check": "διαβάστηκε"
+     },
+     {
+      "value": "Τα έργα του φράγματος έγιναν από το 1972 έως το 1979 και η λίμνη χρησιμοποιείται από το 1981",
+      "source": "WM",
+      "check": "διαβάστηκε"
+     }
+    ],
     "architect": [
      {
       "value": "Αικατερίνη Διαλεισμά",
@@ -17790,7 +17840,17 @@
     ]
    },
    "confirmed": false,
-   "media": []
+   "media": [
+    {
+     "kind": "φωτογραφία: Ο σταθμός με την εξωτερική σκάλα και το υπόστεγο, 1962",
+     "creator": "",
+     "holder": "Από το βιβλίο του Νίκου Πάνου «Η νερομάννα της Αθήνας»",
+     "date": "1962",
+     "url": "https://loutsovos.gr/%cf%84%ce%bf-%ce%b8%ce%b1%ce%bc%ce%bc%ce%ad%ce%bd%ce%bf-%ce%be%ce%b5%ce%bd%ce%af%ce%b1-%cf%83%cf%84%ce%b7-%ce%b8%ce%ad%cf%83%ce%b7-%cf%83%cf%84%ce%b5%ce%bd%cf%8c-%cf%84%ce%bf%cf%85-%ce%bc%cf%8c%cf%81/",
+     "rights": "Μέσω loutsovos.gr, δεν αναφέρεται άδεια",
+     "source": "LO"
+    }
+   ]
   },
   {
    "id": "kalentzi",
@@ -21608,7 +21668,7 @@
    "region": "Κέρκυρα",
    "type": "τουριστικό περίπτερο",
    "status_key": "D",
-   "status": "Κατεδαφισμένο",
+   "status": "Κατεδαφισμένο ή βυθισμένο",
    "lat": null,
    "lon": null,
    "position_check": "λείπει",

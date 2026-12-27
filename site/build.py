@@ -36,6 +36,7 @@ for b in ALL:
         for c in cl:
             if c.get('source')=='M12' and PG.match(c.get('note','')): c['note']=PG.sub('',c['note'],count=1)
             # Στις σελίδες δεν γράφουμε για τη δική μας διαδικασία
+            if 'Δεν βρέθηκε επίσημο έγγραφο' in c.get('note',''): c['note']=c['note'].replace('Δεν βρέθηκε επίσημο έγγραφο','').strip('. ')
             if 'μηχανικ' in c.get('note',''): c['note']=re.sub(r'(?:Ταύτιση επιβεβαιωμένη από μηχανικό|Ο έλεγχος μηχανικού)(?:, \d+\.\d+\.\d+|[^.]*)\.?\s*','',c['note'])
             if f in('year','history') and c.get('source')=='M12': c['value']=c['value'].replace('(;)',UNSURE)
             if f in('architect','collab','super','engineer','contractor','artist'):
@@ -43,6 +44,10 @@ for b in ALL:
                 c['value']=c['value'].replace('(;)',UNSURE).replace(', ως ιδιώτης','')
 if 'M12' in DB['sources']: DB['sources']['M12']['title']+=', σ. 253-262 και 263-266'
 COVER=json.loads((H/'site.json').read_text()).get('cover',{})   # κύρια εικόνα, όταν δεν είναι η πρώτη
+# Ονόματα ιδιωτών συλλεκτών δεν δημοσιεύονται
+for b in ALL:
+    for m in b['media']:
+        if m.get('holder','').startswith('Ιδιωτική συλλογή'): m['holder']='Ιδιωτική συλλογή'
 PH=json.loads((H/'photos.json').read_text())
 out=[];names=collections.defaultdict(list)
 for b in ALL:
