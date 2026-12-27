@@ -38,6 +38,7 @@ for b in ALL:
             # Στις σελίδες δεν γράφουμε για τη δική μας διαδικασία
             if 'θέλει έλεγχο' in c.get('note',''): c['note']=re.sub(r',? ?άρα [^.]*θέλει έλεγχο','',c['note'])
             if 'Δεν βρέθηκε επίσημο έγγραφο' in c.get('note',''): c['note']=c['note'].replace('Δεν βρέθηκε επίσημο έγγραφο','').strip('. ')
+            if 'που επιβεβαίωσε ο μηχανικός' in c.get('note',''): c['note']=re.sub(r'(?:^|(?<=\. ))[^.]*που επιβεβαίωσε ο μηχανικός\.?','',c['note']).strip('. ')
             if 'μηχανικ' in c.get('note',''): c['note']=re.sub(r'(?:Ταύτιση επιβεβαιωμένη από μηχανικό|Ο έλεγχος μηχανικού)(?:, \d+\.\d+\.\d+|[^.]*)\.?\s*','',c['note'])
             if f in('year','history') and c.get('source')=='M12': c['value']=c['value'].replace('(;)',UNSURE)
             if f in('architect','collab','super','engineer','contractor','artist'):
