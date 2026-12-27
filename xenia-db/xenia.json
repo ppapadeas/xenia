@@ -470,19 +470,19 @@
    "title": "Σ. Ζυγουλιάνος, «Παλιές φωτογραφίες της Βέροιας: Το ξενοδοχείο Ξενία στο Σέλι», faretra.info, 13.9.2026",
    "url": "https://faretra.info/2026/09/13/palies-fotografies-tis-veroias-to-xenodocheio-xenia-sto-seli/",
    "kind": "έρευνα ή αρχείο",
-   "date": ""
+   "date": "2026-09-13"
   },
   "VE": {
    "title": "Βεροιώτης, άρθρο για το Ξενία στο Σέλι, 30.10.2019",
    "url": "https://www.veriotis.gr/2019/10/ksenodoxeio-xenia-seli-thanatos.html",
    "kind": "έρευνα ή αρχείο",
-   "date": ""
+   "date": "2019-10-30"
   },
   "VF": {
    "title": "Βεροιώτης, άρθρο για το πρώην Ξενία στο Σέλι, 24.6.2026",
    "url": "https://www.veriotis.gr/2026/06/iparxei-zoi-gia-to-proin-xenia-sto-seli-ti-apantisan-vorgiazidis-kai-tsaxouridis.html",
    "kind": "έρευνα ή αρχείο",
-   "date": ""
+   "date": "2026-06-24"
   },
   "AN": {
    "title": "Ανώνυμη πηγή, φωτογραφία του Ξενία Πύλου",
@@ -494,7 +494,7 @@
    "title": "AgrinioPress, «Το μοτέλ Ξενία του ΕΟΤ στη Στράτο», 3.2.2017",
    "url": "https://www.agriniopress.gr/to-motel-xenia-toy-e-o-t-sti-strato-ti-dek/",
    "kind": "έρευνα ή αρχείο",
-   "date": ""
+   "date": "2017-02-03"
   },
   "NK": {
    "title": "Πτυχιακή εργασία για το Ξενία Ναυπάκτου, ΤΕΙ Πάτρας",
@@ -7375,6 +7375,7 @@
      {
       "value": "Διονύσιος Ζήβας",
       "source": "FA",
+      "as_of": "2026-09-13",
       "note": "Κατά το άρθρο ανέλαβε τη μελέτη ως ιδιώτης",
       "check": "διαβάστηκε"
      }
@@ -7383,6 +7384,7 @@
      {
       "value": "40",
       "source": "FA",
+      "as_of": "2026-09-13",
       "check": "διαβάστηκε"
      }
     ],
@@ -7390,11 +7392,13 @@
      {
       "value": "Σέλι Βερμίου, κοντά στο χιονοδρομικό κέντρο",
       "source": "FA",
+      "as_of": "2026-09-13",
       "check": "διαβάστηκε"
      },
      {
       "value": "Στην άκρη του οικισμού του Σελίου",
       "source": "VE",
+      "as_of": "2019-10-30",
       "check": "διαβάστηκε"
      }
     ],
@@ -7402,20 +7406,23 @@
      {
       "value": "Ήταν χειμερινό και θερινό κέντρο της περιοχής, και φιλοξενούσε προετοιμασία αθλητικών ομάδων. Μια προσπάθεια ανακαίνισης σταμάτησε απότομα.",
       "source": "VE",
+      "as_of": "2019-10-30",
       "check": "διαβάστηκε"
      }
     ],
     "status": [
      {
-      "value": "Εγκαταλελειμμένο",
-      "category": "C",
-      "source": "VE",
-      "check": "διαβάστηκε"
-     },
-     {
       "value": "Χωρίς χρήση εδώ και χρόνια, στατικά επαρκές κατά τον έλεγχο του δήμου",
       "category": "C",
       "source": "VF",
+      "as_of": "2026-06-24",
+      "check": "διαβάστηκε"
+     },
+     {
+      "value": "Εγκαταλελειμμένο",
+      "category": "C",
+      "source": "VE",
+      "as_of": "2019-10-30",
       "check": "διαβάστηκε"
      }
     ],
@@ -7423,6 +7430,16 @@
      {
       "value": "Ο Δήμος Βέροιας δεν έχει ακόμη την πλήρη κυριότητα του χώρου",
       "source": "VF",
+      "as_of": "2026-06-24",
+      "check": "διαβάστηκε"
+     }
+    ],
+    "alt": [
+     {
+      "value": "Ξενία Σέλι",
+      "source": "VE",
+      "as_of": "2019-10-30",
+      "note": "Όπως γράφεται σε παλιά καρτ ποστάλ",
       "check": "διαβάστηκε"
      }
     ]
@@ -7437,6 +7454,69 @@
      "url": "https://faretra.info/2026/09/13/palies-fotografies-tis-veroias-to-xenodocheio-xenia-sto-seli/",
      "rights": "Δεν αναφέρεται άδεια, μόνο σύνδεσμος",
      "source": "FA"
+    },
+    {
+     "kind": "φωτογραφία: παλιά άποψη από μακριά",
+     "creator": "",
+     "holder": "Ανάρτηση Γιώργου Φαρσαρωτού, μέσω veriotis.gr",
+     "date": "",
+     "url": "https://www.veriotis.gr/2019/10/ksenodoxeio-xenia-seli-thanatos.html",
+     "rights": "Δεν αναφέρεται άδεια, μόνο σύνδεσμος",
+     "source": "VE"
+    },
+    {
+     "kind": "φωτογραφία: παλιά άποψη με χιόνι",
+     "creator": "",
+     "holder": "Ανάρτηση Γιώργου Φαρσαρωτού, μέσω veriotis.gr",
+     "date": "",
+     "url": "https://www.veriotis.gr/2019/10/ksenodoxeio-xenia-seli-thanatos.html",
+     "rights": "Δεν αναφέρεται άδεια, μόνο σύνδεσμος",
+     "source": "VE"
+    },
+    {
+     "kind": "φωτογραφία: παλιά καρτ ποστάλ «Ξενία Σέλι»",
+     "creator": "",
+     "holder": "Ανάρτηση Γιώργου Φαρσαρωτού, μέσω veriotis.gr",
+     "date": "",
+     "url": "https://www.veriotis.gr/2019/10/ksenodoxeio-xenia-seli-thanatos.html",
+     "rights": "Δεν αναφέρεται άδεια, μόνο σύνδεσμος",
+     "source": "VE"
+    },
+    {
+     "kind": "φωτογραφία: αυλή, είσοδος και πτέρυγα",
+     "creator": "",
+     "holder": "Ανάρτηση Γιώργου Φαρσαρωτού, μέσω veriotis.gr",
+     "date": "2019",
+     "url": "https://www.veriotis.gr/2019/10/ksenodoxeio-xenia-seli-thanatos.html",
+     "rights": "Δεν αναφέρεται άδεια, μόνο σύνδεσμος",
+     "source": "VE"
+    },
+    {
+     "kind": "φωτογραφία: είσοδος",
+     "creator": "",
+     "holder": "Ανάρτηση Γιώργου Φαρσαρωτού, μέσω veriotis.gr",
+     "date": "2019",
+     "url": "https://www.veriotis.gr/2019/10/ksenodoxeio-xenia-seli-thanatos.html",
+     "rights": "Δεν αναφέρεται άδεια, μόνο σύνδεσμος",
+     "source": "VE"
+    },
+    {
+     "kind": "φωτογραφία: καμπύλο άκρο χωρίς στέγη",
+     "creator": "",
+     "holder": "Ανάρτηση Γιώργου Φαρσαρωτού, μέσω veriotis.gr",
+     "date": "2019",
+     "url": "https://www.veriotis.gr/2019/10/ksenodoxeio-xenia-seli-thanatos.html",
+     "rights": "Δεν αναφέρεται άδεια, μόνο σύνδεσμος",
+     "source": "VE"
+    },
+    {
+     "kind": "φωτογραφία: πίσω πλευρά",
+     "creator": "",
+     "holder": "Ανάρτηση Γιώργου Φαρσαρωτού, μέσω veriotis.gr",
+     "date": "2019",
+     "url": "https://www.veriotis.gr/2019/10/ksenodoxeio-xenia-seli-thanatos.html",
+     "rights": "Δεν αναφέρεται άδεια, μόνο σύνδεσμος",
+     "source": "VE"
     }
    ]
   },
@@ -9224,6 +9304,16 @@
    "lon": 20.4004,
    "position_check": "μόνο οικισμός",
    "fields": {
+    "status": [
+     {
+      "value": "Αναφέρεται μόνο σε κατάλογο, δεν επιβεβαιώθηκε ότι χτίστηκε",
+      "category": "U",
+      "source": "M12",
+      "as_of": "2012",
+      "note": "Λείπει από τον πίνακα του ΕΟΤ του 1966. Αναζήτηση στις 27/12/2026 δεν έδωσε άλλη αναφορά",
+      "check": "διαβάστηκε"
+     }
+    ],
     "year": [
      {
       "value": "1960-1962",
@@ -13700,6 +13790,7 @@
      {
       "value": "Δίπλα στην εθνική οδό Αντιρρίου Ιωαννίνων, στη γέφυρα και το φράγμα του Αχελώου, κάτω από τα τείχη της αρχαίας Στράτου",
       "source": "AG",
+      "as_of": "2017-02-03",
       "check": "διαβάστηκε"
      }
     ],
@@ -13707,6 +13798,7 @@
      {
       "value": "Πουλήθηκε σε ιδιώτες το 1977. Κατά το άρθρο του 2017 είχε μείνει κλειστό και λεηλατημένο.",
       "source": "AG",
+      "as_of": "2017-02-03",
       "check": "διαβάστηκε"
      }
     ],
