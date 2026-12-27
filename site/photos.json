@@ -1016,5 +1016,35 @@
    "url": "https://commons.wikimedia.org/wiki/File:Xenia-zakynthos.jpg",
    "shows": "Εξωτερική άποψη με πινακίδα «XENIA», σε άλλη χρήση"
   }
+ ],
+ "acheloos": [
+  {
+   "file": "photos/acheloos-1.jpg",
+   "credit": "Άγνωστος φωτογράφος, ομάδα Facebook «Αιτωλία και Ακαρνανία στο πέρασμα του χρόνου», δεκαετία 1960",
+   "license": "Μέσω AgrinioPress, δεν αναφέρεται άδεια",
+   "url": "https://www.agriniopress.gr/to-motel-xenia-toy-e-o-t-sti-strato-ti-dek/",
+   "shows": "Γενική άποψη από ψηλά, με το φράγμα του Αχελώου πίσω"
+  },
+  {
+   "file": "photos/acheloos-2.jpg",
+   "credit": "Άγνωστος φωτογράφος, ομάδα Facebook «Αιτωλία και Ακαρνανία στο πέρασμα του χρόνου», δεκαετία 1960",
+   "license": "Μέσω AgrinioPress, δεν αναφέρεται άδεια",
+   "url": "https://www.agriniopress.gr/to-motel-xenia-toy-e-o-t-sti-strato-ti-dek/",
+   "shows": "Το κτίριο με την εξωτερική σκάλα και το φράγμα"
+  },
+  {
+   "file": "photos/acheloos-3.jpg",
+   "credit": "Άγνωστος φωτογράφος, ομάδα Facebook «Αιτωλία και Ακαρνανία στο πέρασμα του χρόνου», δεκαετία 1960",
+   "license": "Μέσω AgrinioPress, δεν αναφέρεται άδεια",
+   "url": "https://www.agriniopress.gr/to-motel-xenia-toy-e-o-t-sti-strato-ti-dek/",
+   "shows": "Το πρατήριο καυσίμων μπροστά στο μοτέλ"
+  },
+  {
+   "file": "photos/acheloos-4.jpg",
+   "credit": "Άγνωστος φωτογράφος, ομάδα Facebook «Αιτωλία και Ακαρνανία στο πέρασμα του χρόνου», δεκαετία 1960",
+   "license": "Μέσω AgrinioPress, δεν αναφέρεται άδεια",
+   "url": "https://www.agriniopress.gr/to-motel-xenia-toy-e-o-t-sti-strato-ti-dek/",
+   "shows": "Γωνία του κτιρίου, ο δρόμος και το φράγμα"
+  }
  ]
 }
