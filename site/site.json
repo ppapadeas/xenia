@@ -3,5 +3,9 @@
  "logo": "ΞΕΝΙΑ",
  "url": "https://xenia.papadeas.gr/",
  "issues": "https://github.com/ppapadeas/xenia/issues/new",
- "periptera": false
+ "periptera": false,
+ "cover": {
+  "sparta": "sparta-2",
+  "kozani": "kozani-2"
+ }
 }

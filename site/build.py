@@ -42,6 +42,7 @@ for b in ALL:
                 if '(;)' in c['value'] and c.get('note'): c['note']=c['note'].replace('Το ερωτηματικό είναι της πηγής','').strip('. ')
                 c['value']=c['value'].replace('(;)',UNSURE).replace(', ως ιδιώτης','')
 if 'M12' in DB['sources']: DB['sources']['M12']['title']+=', σ. 253-262 και 263-266'
+COVER=json.loads((H/'site.json').read_text()).get('cover',{})   # κύρια εικόνα, όταν δεν είναι η πρώτη
 PH=json.loads((H/'photos.json').read_text())
 out=[];names=collections.defaultdict(list)
 for b in ALL:
@@ -80,7 +81,7 @@ for b in ALL:
         o['ph']=[{**p,'file':small(p['file'],'m'),'s':small(p['file'],'s')} for p in PH[b['id']]]
         for p in o['ph']:
             if p.get('shows','').startswith('Σελίδα περιοδικού'): p['pg']=1
-        o['ph'].sort(key=lambda p:p.get('pg',0))
+        o['ph'].sort(key=lambda p:(p.get('pg',0),p['file']!=f"photos/m/{COVER.get(b['id'])}.webp"))
     if b['lat']:
         o['ll']=[b['lat'],b['lon']]
         o['xy']=[round((b['lon']-19.25)*math.cos(math.radians(38.3))*1e4/W,2),round((41.9-b['lat'])*1e4/Hh,2)]

@@ -252,7 +252,7 @@
 "url": "https://www.tovima.gr/2026/07/25/vimagazino/i-deyteri-zoi-ton-ksenia/",
 "kind": "τύπος",
 "date": "2026-07-25",
-"n": 6
+"n": 7
 },
 "SK": {
 "title": "ΣΚΑΪ, 22.8.2026",
@@ -283,11 +283,11 @@
 "n": 0
 },
 "LF": {
-"title": "LiFO, 2019",
-"url": "https://www.lifo.gr/culture/design/h-anodos-kai-i-ptosi-ton-xenodoheion-xenia",
+"title": "LiFO, «20 φωτογραφίες απ' το Motel Xenia», 16.1.2014",
+"url": "https://www.lifo.gr/node/263333",
 "kind": "τύπος",
 "date": "2019",
-"n": 0
+"n": 1
 },
 "LN": {
 "title": "larissanet.gr, 8.12.2025",
@@ -385,7 +385,7 @@
 "url": "https://archivecollections.visitgreece.gr/handle/123456789/11997",
 "kind": "έρευνα ή αρχείο",
 "date": "",
-"n": 21
+"n": 25
 },
 "SA": {
 "title": "ΣΑΔΑΣ-ΠΕΑ, αίτημα χαρακτηρισμού έργων ΕΟΤ, 11.6.2003",
@@ -427,7 +427,7 @@
 "url": "https://www.smileacadimos.gr/hotels/xenia-poros-image",
 "kind": "άλλο",
 "date": "",
-"n": 0
+"n": 1
 },
 "GT": {
 "title": "GTP, Xenia Poros Image",
@@ -441,12 +441,19 @@
 "url": "https://kozan.gr/archives/347110",
 "kind": "τύπος",
 "date": "2021-06-11",
-"n": 0
+"n": 1
 },
 "DM": {
 "title": "DOMa, Ξενία Μεσολογγίου",
 "url": "https://www.doma.archi/index/projects/3enodoxeio-3enia-mesologgioy",
 "kind": "έρευνα ή αρχείο",
+"date": "",
+"n": 1
+},
+"AT": {
+"title": "Μ. Οικονόμου, «Οδοιπορικό στο Mont Parnes», Archetype",
+"url": "https://archetype.gr/blog/arthro-pdf/odiporiko-sto-mont-parnes",
+"kind": "μηχανικός",
 "date": "",
 "n": 1
 },

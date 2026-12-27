@@ -268,8 +268,8 @@
    "date": ""
   },
   "LF": {
-   "title": "LiFO, 2019",
-   "url": "https://www.lifo.gr/culture/design/h-anodos-kai-i-ptosi-ton-xenodoheion-xenia",
+   "title": "LiFO, «20 φωτογραφίες απ' το Motel Xenia», 16.1.2014",
+   "url": "https://www.lifo.gr/node/263333",
    "kind": "τύπος",
    "date": "2019"
   },
@@ -409,6 +409,12 @@
    "title": "DOMa, Ξενία Μεσολογγίου",
    "url": "https://www.doma.archi/index/projects/3enodoxeio-3enia-mesologgioy",
    "kind": "έρευνα ή αρχείο",
+   "date": ""
+  },
+  "AT": {
+   "title": "Μ. Οικονόμου, «Οδοιπορικό στο Mont Parnes», Archetype",
+   "url": "https://archetype.gr/blog/arthro-pdf/odiporiko-sto-mont-parnes",
+   "kind": "μηχανικός",
    "date": ""
   },
   "EK": {
@@ -3899,6 +3905,42 @@
      "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=148513&lang=el",
      "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
      "source": "BM"
+    },
+    {
+     "kind": "φωτογραφία: Η είσοδος με το στέγαστρο και την επιγραφή XENIA MOTEL",
+     "creator": "Tomorrow is Sunday, Kari Backer Owe",
+     "holder": "LiFO",
+     "date": "δημοσίευση 2014",
+     "url": "https://www.lifo.gr/node/263333",
+     "rights": "Μέσω LiFO, δεν αναφέρεται άδεια",
+     "source": "LF"
+    },
+    {
+     "kind": "φωτογραφία: Εξωτερικός τοίχος με τη φωτεινή επιγραφή MOTEL XENIA",
+     "creator": "Tomorrow is Sunday, Kari Backer Owe",
+     "holder": "LiFO",
+     "date": "δημοσίευση 2014",
+     "url": "https://www.lifo.gr/node/263333",
+     "rights": "Μέσω LiFO, δεν αναφέρεται άδεια",
+     "source": "LF"
+    },
+    {
+     "kind": "φωτογραφία: Το συγκρότημα από τον δρόμο, με ξερούς φοίνικες",
+     "creator": "Tomorrow is Sunday, Kari Backer Owe",
+     "holder": "LiFO",
+     "date": "δημοσίευση 2014",
+     "url": "https://www.lifo.gr/node/263333",
+     "rights": "Μέσω LiFO, δεν αναφέρεται άδεια",
+     "source": "LF"
+    },
+    {
+     "kind": "φωτογραφία: Χαμηλές πτέρυγες του εγκαταλειμμένου μοτέλ",
+     "creator": "Tomorrow is Sunday, Kari Backer Owe",
+     "holder": "LiFO",
+     "date": "δημοσίευση 2014",
+     "url": "https://www.lifo.gr/node/263333",
+     "rights": "Μέσω LiFO, δεν αναφέρεται άδεια",
+     "source": "LF"
     }
    ]
   },
@@ -4509,13 +4551,22 @@
    "confirmed": true,
    "media": [
     {
-     "kind": "καρτ ποστάλ",
+     "kind": "φωτογραφία: Γενική άποψη του κόλπου με τα κτίσματα του μοτέλ, καρτ ποστάλ",
      "creator": "",
-     "holder": "Ιδιωτική συλλογή",
+     "holder": "Ιδιωτική συλλογή Erifyli Hontolidou",
      "date": "1969",
      "url": "https://imagininggreece.com/artefacts/makriammos-beach-xenia-motel-thassos",
-     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "rights": "Με αναφορά στην πηγή",
      "source": "IG"
+    },
+    {
+     "kind": "φωτογραφία: Η παραλία του μοτέλ από ψηλά, με στέγες κτισμάτων στη δεξιά άκρη",
+     "creator": "Άγνωστος φωτογράφος",
+     "holder": "Αρχειακές Συλλογές ΕΟΤ, gnto_pho_004337",
+     "date": "",
+     "url": "https://archivecollections.visitgreece.gr/handle/123456789/16208",
+     "rights": "CC BY-NC",
+     "source": "EA"
     }
    ]
   },
@@ -6994,7 +7045,35 @@
     ]
    },
    "confirmed": true,
-   "media": []
+   "media": [
+    {
+     "kind": "φωτογραφία: Πτέρυγα με εξώστη σε πιλοτή και ταινία αποκλεισμού",
+     "creator": "",
+     "holder": "kozan.gr",
+     "date": "2021",
+     "url": "https://kozan.gr/archives/347110",
+     "rights": "Μέσω kozan.gr, δεν αναφέρεται άδεια",
+     "source": "KZ"
+    },
+    {
+     "kind": "φωτογραφία: Η γωνία του κτιρίου με τον εξώστη και την πιλοτή",
+     "creator": "",
+     "holder": "kozan.gr",
+     "date": "2021",
+     "url": "https://kozan.gr/archives/347110",
+     "rights": "Μέσω kozan.gr, δεν αναφέρεται άδεια",
+     "source": "KZ"
+    },
+    {
+     "kind": "φωτογραφία: Το πλακόστρωτο κάτω από τη φθαρμένη προεξοχή του κτιρίου",
+     "creator": "",
+     "holder": "kozan.gr",
+     "date": "2021",
+     "url": "https://kozan.gr/archives/347110",
+     "rights": "Μέσω kozan.gr, δεν αναφέρεται άδεια",
+     "source": "KZ"
+    }
+   ]
   },
   {
    "id": "komotini",
@@ -8438,12 +8517,21 @@
    "confirmed": true,
    "media": [
     {
-     "kind": "φωτογραφία",
+     "kind": "φωτογραφία: Το ξενοδοχείο Λητώ κλιμακωτό στην πλαγιά, πάνω από κήπους",
      "creator": "",
-     "holder": "",
-     "date": "1953",
+     "holder": "Imagining Greece, δημιουργός δεν αναφέρεται",
+     "date": "1953 (χρονολογία περιεχομένου στη σελίδα)",
      "url": "https://imagininggreece.com/artefacts/hotel-leto-mykonos-1951",
-     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "rights": "Με αναφορά στην πηγή",
+     "source": "IG"
+    },
+    {
+     "kind": "φωτογραφία: Το ξενοδοχείο Λητώ με τις βεράντες των δωματίων",
+     "creator": "",
+     "holder": "Imagining Greece, δημιουργός δεν αναφέρεται",
+     "date": "1953 (χρονολογία περιεχομένου στη σελίδα)",
+     "url": "https://imagininggreece.com/artefacts/hotel-leto-mykonos-1951",
+     "rights": "Με αναφορά στην πηγή",
      "source": "IG"
     }
    ]
@@ -9361,7 +9449,17 @@
     ]
    },
    "confirmed": true,
-   "media": []
+   "media": [
+    {
+     "kind": "φωτογραφία: Ισόγειο κτίριο με συνεχή υαλοστάσια πίσω από γρασίδι",
+     "creator": "",
+     "holder": "Lepanto RTV",
+     "date": "δημοσίευση 2025",
+     "url": "https://lepantortv.gr/news/topika/sumbainei-ksenia-naupaktou.html",
+     "rights": "Μέσω Lepanto RTV, δεν αναφέρεται άδεια",
+     "source": "LT"
+    }
+   ]
   },
   {
    "id": "amphitryon",
@@ -10384,12 +10482,30 @@
    "confirmed": true,
    "media": [
     {
-     "kind": "φωτογραφία, καρτ ποστάλ",
+     "kind": "φωτογραφία: Η πτέρυγα των δωματίων σε πιλοτή και ο κήπος",
      "creator": "",
-     "holder": "",
-     "date": "1964",
+     "holder": "Imagining Greece, δημιουργός δεν αναφέρεται",
+     "date": "1964 (χρονολογία της σελίδας για το σύνολο)",
      "url": "https://imagininggreece.com/artefacts/xanthi-xenia-hotel",
-     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "rights": "Με αναφορά στην πηγή",
+     "source": "IG"
+    },
+    {
+     "kind": "φωτογραφία: Ο κήπος με καθίσματα και σημαίες μπροστά στο ξενοδοχείο, καρτ ποστάλ",
+     "creator": "",
+     "holder": "Imagining Greece, δημιουργός δεν αναφέρεται",
+     "date": "1964 (χρονολογία της σελίδας για το σύνολο)",
+     "url": "https://imagininggreece.com/artefacts/xanthi-xenia-hotel",
+     "rights": "Με αναφορά στην πηγή",
+     "source": "IG"
+    },
+    {
+     "kind": "φωτογραφία: Σύγχρονη άποψη της πίσω όψης με τούβλο και σκυρόδεμα",
+     "creator": "",
+     "holder": "Imagining Greece, δημιουργός δεν αναφέρεται",
+     "date": "σύγχρονη, χωρίς χρονολογία",
+     "url": "https://imagininggreece.com/artefacts/xanthi-xenia-hotel",
+     "rights": "Με αναφορά στην πηγή",
      "source": "IG"
     }
    ]
@@ -11921,12 +12037,12 @@
    "confirmed": true,
    "media": [
     {
-     "kind": "καρτ ποστάλ",
+     "kind": "φωτογραφία: Το ξενοδοχείο πάνω στα βράχια, από τη θάλασσα, με τον ανεμόμυλο αριστερά, καρτ ποστάλ",
      "creator": "",
-     "holder": "",
-     "date": "1955",
+     "holder": "Imagining Greece, δημιουργός δεν αναφέρεται",
+     "date": "1955 (κατά τη σελίδα)",
      "url": "https://imagininggreece.com/artefacts/paros-xenia-hotel",
-     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "rights": "Με αναφορά στην πηγή",
      "source": "IG"
     }
    ]
@@ -12120,12 +12236,12 @@
    "confirmed": true,
    "media": [
     {
-     "kind": "καρτ ποστάλ",
+     "kind": "φωτογραφία: Το ξενοδοχείο στον όρμο του Γροίκου, από την πλαγιά, καρτ ποστάλ",
      "creator": "",
-     "holder": "",
+     "holder": "Imagining Greece, δημιουργός δεν αναφέρεται",
      "date": "1961",
      "url": "https://imagininggreece.com/artefacts/patmos-xenia-hotel",
-     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "rights": "Με αναφορά στην πηγή",
      "source": "IG"
     }
    ]
@@ -12396,6 +12512,33 @@
      "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147715&lang=el",
      "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
      "source": "BM"
+    },
+    {
+     "kind": "φωτογραφία: Η όψη προς τη θάλασσα στη σημερινή μορφή, Xenia Poros Image",
+     "creator": "",
+     "holder": "Smile Acadimos",
+     "date": "σύγχρονη, χωρίς χρονολογία",
+     "url": "https://www.smileacadimos.gr/hotels/xenia-poros-image",
+     "rights": "Μέσω Smile Acadimos, δεν αναφέρεται άδεια",
+     "source": "SM"
+    },
+    {
+     "kind": "φωτογραφία: Εσωτερικό με εμφανές σκυρόδεμα και σκάλα",
+     "creator": "",
+     "holder": "Το Βήμα",
+     "date": "",
+     "url": "https://www.tovima.gr/2026/07/25/vimagazino/i-deyteri-zoi-ton-ksenia/",
+     "rights": "Μέσω Το Βήμα, δεν αναφέρεται άδεια",
+     "source": "V26"
+    },
+    {
+     "kind": "φωτογραφία: Η σημερινή πισίνα του ξενοδοχείου",
+     "creator": "",
+     "holder": "Smile Acadimos",
+     "date": "σύγχρονη, χωρίς χρονολογία",
+     "url": "https://www.smileacadimos.gr/hotels/xenia-poros-image",
+     "rights": "Μέσω Smile Acadimos, δεν αναφέρεται άδεια",
+     "source": "SM"
     }
    ]
   },
@@ -14025,7 +14168,17 @@
     ]
    },
    "confirmed": true,
-   "media": []
+   "media": [
+    {
+     "kind": "φωτογραφία: Ο Πλατύς Γιαλός από ψηλά, το ξενοδοχείο διακρίνεται στην άκρη της παραλίας",
+     "creator": "Νίκος Κοντός",
+     "holder": "Αρχειακές Συλλογές ΕΟΤ, gnto_pho_002801",
+     "date": "",
+     "url": "https://archivecollections.visitgreece.gr/handle/123456789/14672",
+     "rights": "CC BY-NC",
+     "source": "EA"
+    }
+   ]
   },
   {
    "id": "skiathos",
@@ -14833,7 +14986,35 @@
     ]
    },
    "confirmed": true,
-   "media": []
+   "media": [
+    {
+     "kind": "φωτογραφία: Το εγκαταλειμμένο κτίριο με ημιτελείς εργασίες",
+     "creator": "",
+     "holder": "Notospress",
+     "date": "δημοσίευση 2025",
+     "url": "https://www.notospress.gr/peloponnisos/story/119004/ksenia-spartis-ena-stigma-kai-mia-efthyni-gia-ti-sygxroni-sparti",
+     "rights": "Μέσω Notospress, δεν αναφέρεται άδεια",
+     "source": "NP"
+    },
+    {
+     "kind": "φωτογραφία: Η Σπάρτη με το Ξενία στον λόφο πίσω από την εκκλησία, παλιά έγχρωμη άποψη",
+     "creator": "",
+     "holder": "Notospress",
+     "date": "",
+     "url": "https://www.notospress.gr/peloponnisos/story/119004/ksenia-spartis-ena-stigma-kai-mia-efthyni-gia-ti-sygxroni-sparti",
+     "rights": "Μέσω Notospress, δεν αναφέρεται άδεια",
+     "source": "NP"
+    },
+    {
+     "kind": "φωτογραφία: Καρτ ποστάλ με έξι απόψεις του ξενοδοχείου, εξωτερική και εσωτερικοί χώροι",
+     "creator": "",
+     "holder": "Notospress",
+     "date": "",
+     "url": "https://www.notospress.gr/peloponnisos/story/119004/ksenia-spartis-ena-stigma-kai-mia-efthyni-gia-ti-sygxroni-sparti",
+     "rights": "Μέσω Notospress, δεν αναφέρεται άδεια",
+     "source": "NP"
+    }
+   ]
   },
   {
    "id": "spetses",
@@ -16326,13 +16507,22 @@
    "confirmed": true,
    "media": [
     {
-     "kind": "καρτ ποστάλ",
+     "kind": "φωτογραφία: Το ξενοδοχείο πάνω στον προμαχώνα, με την πισίνα μπροστά, καρτ ποστάλ",
      "creator": "",
-     "holder": "Ιδιωτική συλλογή",
+     "holder": "Ιδιωτική συλλογή Eugenia Perivolari",
      "date": "1964",
      "url": "https://imagininggreece.com/artefacts/the-demolished-xenia-hotel-in-chania-crete",
-     "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
+     "rights": "Με αναφορά στην πηγή",
      "source": "IG"
+    },
+    {
+     "kind": "φωτογραφία: Το ξενοδοχείο στον προμαχώνα πάνω από την πισίνα, καρτ ποστάλ",
+     "creator": "",
+     "holder": "Το Βήμα",
+     "date": "",
+     "url": "https://www.tovima.gr/2026/07/25/vimagazino/i-deyteri-zoi-ton-ksenia/",
+     "rights": "Μέσω Το Βήμα, δεν αναφέρεται άδεια",
+     "source": "V26"
     }
    ]
   },
@@ -18234,7 +18424,89 @@
     ]
    },
    "confirmed": true,
-   "media": []
+   "media": [
+    {
+     "kind": "φωτογραφία: Η κύρια όψη με τους εξώστες, η βεράντα και η πισίνα",
+     "creator": "Γιάννης Σκουρογιάννης",
+     "holder": "Αρχειακές Συλλογές ΕΟΤ, gnto_pho_000153",
+     "date": "",
+     "url": "https://archivecollections.visitgreece.gr/handle/123456789/12024",
+     "rights": "CC BY-NC",
+     "source": "EA"
+    },
+    {
+     "kind": "φωτογραφία: Πλαϊνή όψη με τη βεράντα σε πρόβολο και την πισίνα",
+     "creator": "Αφοί Μεγαλοκονόμου",
+     "holder": "Αρχειακές Συλλογές ΕΟΤ, gnto_pho_000102",
+     "date": "",
+     "url": "https://archivecollections.visitgreece.gr/handle/123456789/11973",
+     "rights": "CC BY-NC",
+     "source": "EA"
+    },
+    {
+     "kind": "φωτογραφία: Το ξενοδοχείο στην κορυφή, από χαμηλά",
+     "creator": "Άγνωστος φωτογράφος",
+     "holder": "Αρχειακές Συλλογές ΕΟΤ, gnto_pho_000170",
+     "date": "",
+     "url": "https://archivecollections.visitgreece.gr/handle/123456789/12041",
+     "rights": "CC BY-NC",
+     "source": "EA"
+    },
+    {
+     "kind": "φωτογραφία: Το ξενοδοχείο από μακριά και το τελεφερίκ",
+     "creator": "Άγνωστος φωτογράφος",
+     "holder": "Αρχειακές Συλλογές ΕΟΤ, gnto_pho_000152",
+     "date": "",
+     "url": "https://archivecollections.visitgreece.gr/handle/123456789/12023",
+     "rights": "CC BY-NC",
+     "source": "EA"
+    },
+    {
+     "kind": "φωτογραφία: Το σαλόνι με το τζάκι",
+     "creator": "Δημήτρης Χαρισιάδης",
+     "holder": "Αρχειακές Συλλογές ΕΟΤ, gnto_pho_000028",
+     "date": "",
+     "url": "https://archivecollections.visitgreece.gr/handle/123456789/11899",
+     "rights": "CC BY-NC",
+     "source": "EA"
+    },
+    {
+     "kind": "φωτογραφία: Το ξενοδοχείο στην κορυφή, από μακριά",
+     "creator": "",
+     "holder": "Archetype",
+     "date": "",
+     "url": "https://archetype.gr/blog/arthro-pdf/odiporiko-sto-mont-parnes",
+     "rights": "Μέσω Archetype, δεν αναφέρεται άδεια",
+     "source": "AT"
+    },
+    {
+     "kind": "φωτογραφία: Ο πύργος και οι τυφλοί τοίχοι του κτιρίου",
+     "creator": "",
+     "holder": "Archetype",
+     "date": "",
+     "url": "https://archetype.gr/blog/arthro-pdf/odiporiko-sto-mont-parnes",
+     "rights": "Μέσω Archetype, δεν αναφέρεται άδεια",
+     "source": "AT"
+    },
+    {
+     "kind": "φωτογραφία: Διαφημιστικό έντυπο με το ξενοδοχείο και την πισίνα",
+     "creator": "",
+     "holder": "Archetype",
+     "date": "",
+     "url": "https://archetype.gr/blog/arthro-pdf/odiporiko-sto-mont-parnes",
+     "rights": "Μέσω Archetype, δεν αναφέρεται άδεια",
+     "source": "AT"
+    },
+    {
+     "kind": "φωτογραφία: Σύνθεση με εσωτερικούς χώρους και δωμάτιο",
+     "creator": "",
+     "holder": "Archetype",
+     "date": "",
+     "url": "https://archetype.gr/blog/arthro-pdf/odiporiko-sto-mont-parnes",
+     "rights": "Μέσω Archetype, δεν αναφέρεται άδεια",
+     "source": "AT"
+    }
+   ]
   },
   {
    "id": "parnitha",
@@ -18771,7 +19043,17 @@
     ]
    },
    "confirmed": true,
-   "media": []
+   "media": [
+    {
+     "kind": "φωτογραφία: Σαλόνι με μαρμάρινο τζάκι και βελούδινες πολυθρόνες",
+     "creator": "Νίκος Μαυρογένης",
+     "holder": "Αρχειακές Συλλογές ΕΟΤ, gnto_pho_003640",
+     "date": "",
+     "url": "https://archivecollections.visitgreece.gr/handle/123456789/15511",
+     "rights": "CC BY-NC",
+     "source": "EA"
+    }
+   ]
   },
   {
    "id": "helios-anavyssos",
