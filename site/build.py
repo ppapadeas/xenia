@@ -4,8 +4,8 @@ H=pathlib.Path(__file__).resolve().parent
 DB=json.loads((H.parent/'xenia-db'/'xenia.json').read_text()) if (H.parent/'xenia-db').exists() else json.load(open('/mnt/project-files/xenia-db/xenia.json'))
 OUT=pathlib.Path(sys.argv[1]) if len(sys.argv)>1 else H
 W,Hh=836,724
-SEA=set('andros argostoli volos zakynthos heraklion karteros thasos-alkyon makryammos igoumenitsa corfu-kanoni kos kythnos lefkada methoni mykonos-leto mykonos mytilene nafpaktos amphitryon akronafplia nafplia-palace ouranoupoli paliouri parga paros patmos poros pylos rethymno samos samothrace sifnos skiathos skopelos skyros spetses syros chania chios itea platamonas evripos kastellorizo lagonissi corfu-palace bourtzi achilleion helios-anavyssos helios-perea helios-kokkini-hani mornos mesolongi kastoria hydra hydra-hydra palaiokastritsa'.split())
-MT=set('andritsaina arachova vytina delphi karpenisi kastania naousa portaria tsagkarada ypati florina kalentzi mystras psychro mont-parnes parnitha stageira kalambaka epidaurus mycenae chania-piliou parnitha-pavilion osios-loukas'.split())
+SEA=set('andros argostoli volos zakynthos heraklion karteros thasos-alkyon makryammos igoumenitsa corfu-kanoni kos kythnos lefkada methoni mykonos-leto mykonos mytilene nafpaktos amphitryon akronafplia nafplia-palace ouranoupoli paliouri parga paros patmos poros pylos rethymno samos samothrace sifnos skiathos skopelos skyros spetses syros chania chios itea platamonas evripos kastellorizo lagonissi corfu-palace bourtzi achilleion helios-anavyssos helios-perea helios-kokkini-hani mornos mesolongi kastoria hydra hydra-hydra palaiokastritsa p-aigio p-antirrio p-rio p-aidipsos p-eretria p-sounio p-sounio-palaio p-megali-ammos p-mytilini p-perissa p-lindos p-xylokastro p-porto-lagos p-methana p-mikri-mantineia p-kanoni p-agia-roumeli'.split())
+MT=set('andritsaina arachova vytina delphi karpenisi kastania naousa portaria tsagkarada ypati florina kalentzi mystras psychro mont-parnes parnitha stageira kalambaka epidaurus mycenae chania-piliou parnitha-pavilion osios-loukas p-zireia p-koziakas p-omalos p-agia-triada p-ymittos p-idaio p-zoniana p-vasses p-prousos'.split())
 def people(v): return [p for p in (' '.join(p.split()) for p in re.split(r',| και ',re.sub(r'\(.*?\)','',v.split(' με ')[0]))) if p and p not in('ως ιδιώτης','Συνεργάτες')]
 def parts(v): return [p.split()[-1] for p in people(v)]
 def key(f,v): return '|'.join(sorted(parts(v))) + ('+' + v.split(' με ')[1] if ' με ' in v else '') if f=='architect' else v
@@ -13,29 +13,36 @@ def key(f,v): return '|'.join(sorted(parts(v))) + ('+' + v.split(' με ')[1] if
 DB=json.loads(json.dumps(DB,ensure_ascii=False).replace('Π. Παπαδέα, αρχιτέκτονα μηχανικού','Pierros Papadeas M.Arch NTUA').replace('ο Π. Παπαδέας','ο Pierros Papadeas M.Arch NTUA').replace('M.Arch NTUS','M.Arch NTUA'))
 # Πεδία που περιμένουν έγκριση πριν δημοσιευτούν. Άδειο σύνολο σημαίνει ότι δημοσιεύονται όλα
 HOLD=set()
+# Τα περίπτερα είναι χωριστή κατηγορία: δεν μετρούν στα Ξενία και έχουν δική τους σελίδα
+# Με "periptera": false στο site.json μένουν μόνο όσα έχουν θέση, στον χάρτη και στην αναζήτηση
+FULL=json.loads((H/'site.json').read_text()).get('periptera',False)
+PAV=[b for b in DB.get('pavilions',[]) if FULL or b['lat']]
+PV={b['id'] for b in PAV}
+ALL=DB['buildings']+PAV
 DB['fields']=[f for f in DB['fields'] if f['key'] not in HOLD]
-for b in DB['buildings']:
+for b in ALL:
     for k in HOLD: b['fields'].pop(k,None)
 if 'owner_now' in HOLD:
     for f in DB['fields']:
         if f['key']=='owner': f['label']='Ιδιοκτησία'
 # Η ημερομηνία του κτηματολογικού φύλλου φαίνεται στη σημείωση
-for b in DB['buildings']:
+for b in ALL:
     for c in b['fields'].get('owner_now',[]):
         y,m,d=c['as_of'].split('-');c['note']=f"{c.get('note','').rstrip('. ')}. Φύλλο της {int(d)}/{int(m)}/{y}"
 # Ο κατάλογος M12 δίνει την ίδια σελίδα παντού: γράφεται μία φορά, στον τίτλο της πηγής. Το (;) του γίνεται λέξη
-UNSURE='(πιθανώς)';PG='Κατάλογος έργων, σ. 253-262'
-for b in DB['buildings']:
+UNSURE='(πιθανώς)';PG=re.compile(r'Κατάλογος έργων(?: χωρίς κλίνες)?, σ\. [\d-]+(?:, αρ\. [^\d.]*\d+)?[. ;,]*')
+for b in ALL:
     for f,cl in b['fields'].items():
         for c in cl:
-            if c.get('source')=='M12' and c.get('note','').startswith(PG): c['note']=c['note'][len(PG):].lstrip('. ;,')
+            if c.get('source')=='M12' and PG.match(c.get('note','')): c['note']=PG.sub('',c['note'],count=1)
+            if f in('year','history') and c.get('source')=='M12': c['value']=c['value'].replace('(;)',UNSURE)
             if f in('architect','collab','super','engineer','contractor','artist'):
                 if '(;)' in c['value'] and c.get('note'): c['note']=c['note'].replace('Το ερωτηματικό είναι της πηγής','').strip('. ')
                 c['value']=c['value'].replace('(;)',UNSURE).replace(', ως ιδιώτης','')
-if 'M12' in DB['sources']: DB['sources']['M12']['title']+=', σ. 253-262'
+if 'M12' in DB['sources']: DB['sources']['M12']['title']+=', σ. 253-262 και 263-266'
 PH=json.loads((H/'photos.json').read_text())
 out=[];names=collections.defaultdict(list)
-for b in DB['buildings']:
+for b in ALL:
     F={}
     for f,cl in b['fields'].items():
         g={}
@@ -65,6 +72,7 @@ for b in DB['buildings']:
     main=max(A,key=lambda a:len(a['s']))['v'] if A else ''
     o=dict(id=b['id'],name=b['name'],region=b['region'],type=b['type'],st=b['status_key'],y=y0,arch=main,sur=sur,set='s' if b['id'] in SEA else 'm' if b['id'] in MT else 'p',pos=b['position_check'],f=F,m=[{k:v for k,v in m.items() if v} for m in b['media']])
     if b.get('confirmed'): o['ok']=1
+    if b['id'] in PV: o['pv']=1
     if PH.get(b['id']):
         small=lambda p,d:re.sub(r'^photos/(.+)\.\w+$',rf'photos/{d}/\1.webp',p)
         o['ph']=[{**p,'file':small(p['file'],'m'),'s':small(p['file'],'s')} for p in PH[b['id']]]
@@ -78,14 +86,16 @@ norm=lambda s:''.join(c for c in unicodedata.normalize('NFD',s.lower()) if not u
 out.sort(key=lambda o:norm(strip.sub('',o['name'])))
 (OUT/'buildings.json').write_text('[\n'+',\n'.join(json.dumps(o,ensure_ascii=False,separators=(',',':')) for o in out)+'\n]\n')
 cnt=collections.Counter(s for p in names for s in {p})
-nb=collections.Counter(s for o in out for s in o['sur'])
+nb=collections.Counter(s for o in out if 'pv' not in o for s in o['sur'])
 arch=sorted(((max(names[s],key=len),s,n) for s,n in nb.items() if n>1 and s!='ΕΟΤ'),key=lambda t:(-t[2],t[1]))
-use=collections.Counter(s for b in DB['buildings'] for s in {c.get('source') for cl in b['fields'].values() for c in cl}|{m.get('source') for m in b['media']} if s)
-meta=dict(updated=DB['updated'],fields=DB['fields'],sources={k:{**v,'n':use[k]} for k,v in DB['sources'].items()},bib=DB['bibliography'],arch=arch,coast=json.loads((H/'coast.json').read_text()),url=json.loads((H/'site.json').read_text())['url'],issues=json.loads((H/'site.json').read_text()).get('issues',''))
+use=collections.Counter(s for b in ALL for s in {c.get('source') for cl in b['fields'].values() for c in cl}|{m.get('source') for m in b['media']} if s)
+cited=lambda L:{c.get('source') for b in L for cl in b['fields'].values() for c in cl}|{m.get('source') for b in L for m in b['media']}
+OFF=cited(DB.get('pavilions',[]))-cited(ALL)   # πηγές μόνο για όσα περίπτερα δεν φαίνονται
+meta=dict(per=FULL,updated=DB['updated'],fields=DB['fields'],sources={k:{**v,'n':use[k]} for k,v in DB['sources'].items() if k not in OFF},bib=DB['bibliography'],arch=arch,coast=json.loads((H/'coast.json').read_text()),url=json.loads((H/'site.json').read_text())['url'],issues=json.loads((H/'site.json').read_text()).get('issues',''))
 (OUT/'meta.json').write_text(json.dumps(meta,ensure_ascii=False,indent=0))
 site=json.loads((H/'site.json').read_text())
 page=(H/'template.html').read_text().replace('<!--ART-->',(H/'art.svg').read_text())
 canon=f'<link rel="canonical" href="{site["url"]}">' if site['url'] else ''
-for k,v in {'{{NAME}}':site['name'],'{{N}}':str(len(out)),'{{LOGO}}':site['logo'],'{{CANONICAL}}':canon}.items(): page=page.replace(k,v)
+for k,v in {'{{NAME}}':site['name'],'{{N}}':str(len(out)-len(PV)),'{{LOGO}}':site['logo'],'{{CANONICAL}}':canon}.items(): page=page.replace(k,v)
 (OUT/'index.html').write_text(page)
-print(len(out),'κτίρια',arch[:4],DB['updated'])
+print(len(out)-len(PV),'Ξενία',len(PV),'περίπτερα',arch[:4],DB['updated'])
