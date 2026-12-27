@@ -16210,9 +16210,9 @@
    "type": "οδικός σταθμός",
    "status_key": "P",
    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
-   "lat": null,
-   "lon": null,
-   "position_check": "λείπει",
+   "lat": 40.000068,
+   "lon": 22.602781,
+   "position_check": "ταυτισμένο κτίριο",
    "grp": "Ξενία",
    "fields": {
     "beds": [
@@ -16364,9 +16364,27 @@
       "note": "Τιμή δωματίου. Πρωινό και επιβαρύνσεις δίνονται χωριστά",
       "check": "διαβάστηκε"
      }
+    ],
+    "coords": [
+     {
+      "value": "40.000068, 22.602781",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένη θέση",
+      "check": "έλεγχος μηχανικού"
+     }
+    ],
+    "kaek": [
+     {
+      "value": "390450702041/0/0",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένο στον χάρτη",
+      "check": "έλεγχος μηχανικού"
+     }
     ]
    },
-   "confirmed": false,
+   "confirmed": true,
    "media": []
   },
   {
