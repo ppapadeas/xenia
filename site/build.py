@@ -8,6 +8,8 @@ SEA=set('andros argostoli volos zakynthos heraklion karteros thasos-alkyon makry
 MT=set('andritsaina arachova vytina delphi karpenisi kastania naousa portaria tsagkarada ypati florina kalentzi mystras psychro mont-parnes parnitha stageira kalambaka epidaurus mycenae chania-piliou parnitha-pavilion osios-loukas'.split())
 def parts(v): return [p.split()[-1] for p in re.split(r',| και ',re.sub(r'\(.*?\)','',v.split(' με ')[0])) if p.strip()]
 def key(f,v): return '|'.join(sorted(parts(v))) + ('+' + v.split(' με ')[1] if ' με ' in v else '') if f=='architect' else v
+# Το όνομα γράφεται πάντα έτσι, όπως κι αν είναι στη βάση
+DB=json.loads(json.dumps(DB,ensure_ascii=False).replace('Π. Παπαδέα, αρχιτέκτονα μηχανικού','Pierros Papadeas M.Arch NTUA').replace('ο Π. Παπαδέας','ο Pierros Papadeas M.Arch NTUA').replace('M.Arch NTUS','M.Arch NTUA'))
 PH=json.loads((H/'photos.json').read_text())
 out=[];names=collections.defaultdict(list)
 for b in DB['buildings']:
@@ -54,7 +56,7 @@ cnt=collections.Counter(s for p in names for s in {p})
 nb=collections.Counter(s for o in out for s in o['sur'])
 arch=sorted(((max(names[s],key=len),s,n) for s,n in nb.items() if n>1 and s!='ΕΟΤ'),key=lambda t:(-t[2],t[1]))
 use=collections.Counter(s for b in DB['buildings'] for s in {c.get('source') for cl in b['fields'].values() for c in cl}|{m.get('source') for m in b['media']} if s)
-meta=dict(updated=DB['updated'],fields=DB['fields'],sources={k:{**v,'n':use[k]} for k,v in DB['sources'].items()},bib=DB['bibliography'],arch=arch,coast=json.loads((H/'coast.json').read_text()))
+meta=dict(updated=DB['updated'],fields=DB['fields'],sources={k:{**v,'n':use[k]} for k,v in DB['sources'].items()},bib=DB['bibliography'],arch=arch,coast=json.loads((H/'coast.json').read_text()),url=json.loads((H/'site.json').read_text())['url'],issues=json.loads((H/'site.json').read_text()).get('issues',''))
 (OUT/'meta.json').write_text(json.dumps(meta,ensure_ascii=False,indent=0))
 site=json.loads((H/'site.json').read_text())
 page=(H/'template.html').read_text().replace('<!--ART-->',(H/'art.svg').read_text())
