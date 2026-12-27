@@ -484,7 +484,7 @@
 "url": "https://maps.ktimatologio.gr/",
 "kind": "επίσημο",
 "date": "2026-12-26",
-"n": 51
+"n": 50
 },
 "SY": {
 "title": "Συμβόλαιο του 1998 για το Ξενία Ανδρίτσαινας, αντίγραφο από τον Pierros Papadeas M.Arch NTUA",
@@ -500,6 +500,20 @@
 "date": "",
 "n": 12
 },
+"SPT": {
+"title": "Ό. Σπιτσέρη, «Ξενία Θάσου. Όραμα και Νόημα», διπλωματική εργασία, Πανεπιστήμιο Ιωαννίνων, 2024",
+"url": "https://olympias.lib.uoi.gr/jspui/handle/123456789/38226",
+"kind": "μηχανικός",
+"date": "",
+"n": 1
+},
+"DIS": {
+"title": "A. Muñoz-López, L. Redondo González, «Graphic Mimesis», diségno 15/2024",
+"url": "https://disegno.unioneitalianadisegno.it/index.php/disegno/article/download/677/1086",
+"kind": "μηχανικός",
+"date": "",
+"n": 1
+},
 "NK": {
 "title": "Πτυχιακή εργασία για το Ξενία Ναυπάκτου, ΤΕΙ Πάτρας",
 "url": "https://nereus.library.upatras.gr/formerpat/ptyxiakes/ste/ste_aak/2011-2014/11748pe.pdf",
@@ -512,7 +526,7 @@
 "url": "https://www.openstreetmap.org/",
 "kind": "χάρτης",
 "date": "2026-12-26",
-"n": 50
+"n": 49
 },
 "HP": {
 "title": "ΤΑΙΠΕΔ, ΣΜΠΕ ΕΣΧΑΔΑ Παλιουρίου",
@@ -526,7 +540,7 @@
 "url": "",
 "kind": "μηχανικός",
 "date": "",
-"n": 33
+"n": 46
 },
 "Κτηματολογικό φύλλο, Ν.Π.Δ.Δ. Ελληνικό Κτηματολόγιο": {
 "title": "Κτηματολογικό φύλλο, Ν.Π.Δ.Δ. Ελληνικό Κτηματολόγιο",
