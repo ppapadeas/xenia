@@ -47,6 +47,7 @@ COVER=json.loads((H/'site.json').read_text()).get('cover',{})   # κύρια ε�
 # Ονόματα ιδιωτών συλλεκτών δεν δημοσιεύονται
 for b in ALL:
     for m in b['media']:
+        m['kind']=re.sub(r'\s*\((?:Χωρίς βέλος βορρά|Κάτοψη δώματος)[^)]*\)','',m['kind'])  # σημειώσεις εργασίας
         if m.get('holder','').startswith('Ιδιωτική συλλογή'): m['holder']='Ιδιωτική συλλογή'
 PH=json.loads((H/'photos.json').read_text())
 out=[];names=collections.defaultdict(list)
