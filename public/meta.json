@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26",
+"updated": "2026-12-27",
 "fields": [
 {
 "key": "alt",
@@ -514,6 +514,13 @@
 "date": "",
 "n": 1
 },
+"AG": {
+"title": "AgrinioPress, «Το μοτέλ Ξενία του ΕΟΤ στη Στράτο», 3.2.2017",
+"url": "https://www.agriniopress.gr/to-motel-xenia-toy-e-o-t-sti-strato-ti-dek/",
+"kind": "έρευνα ή αρχείο",
+"date": "",
+"n": 1
+},
 "NK": {
 "title": "Πτυχιακή εργασία για το Ξενία Ναυπάκτου, ΤΕΙ Πάτρας",
 "url": "https://nereus.library.upatras.gr/formerpat/ptyxiakes/ste/ste_aak/2011-2014/11748pe.pdf",
@@ -540,7 +547,7 @@
 "url": "",
 "kind": "μηχανικός",
 "date": "",
-"n": 64
+"n": 77
 },
 "Κτηματολογικό φύλλο, Ν.Π.Δ.Δ. Ελληνικό Κτηματολόγιο": {
 "title": "Κτηματολογικό φύλλο, Ν.Π.Δ.Δ. Ελληνικό Κτηματολόγιο",

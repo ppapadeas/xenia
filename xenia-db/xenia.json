@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "fields": [
   {
    "key": "alt",
@@ -464,6 +464,12 @@
    "title": "A. Muñoz-López, L. Redondo González, «Graphic Mimesis», diségno 15/2024",
    "url": "https://disegno.unioneitalianadisegno.it/index.php/disegno/article/download/677/1086",
    "kind": "μηχανικός",
+   "date": ""
+  },
+  "AG": {
+   "title": "AgrinioPress, «Το μοτέλ Ξενία του ΕΟΤ στη Στράτο», 3.2.2017",
+   "url": "https://www.agriniopress.gr/to-motel-xenia-toy-e-o-t-sti-strato-ti-dek/",
+   "kind": "έρευνα ή αρχείο",
    "date": ""
   },
   "NK": {
@@ -6112,9 +6118,9 @@
    "type": "ξενοδοχείο",
    "status_key": "P",
    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
-   "lat": 37.4124,
-   "lon": 24.4307,
-   "position_check": "μόνο οικισμός",
+   "lat": 37.440593,
+   "lon": 24.424587,
+   "position_check": "ταυτισμένο κτίριο",
    "fields": {
     "architect": [
      {
@@ -6207,13 +6213,29 @@
     ],
     "coords": [
      {
+      "value": "37.440593, 24.424587",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένη θέση",
+      "check": "έλεγχος μηχανικού"
+     },
+     {
       "value": "37.4124, 24.4307",
       "note": "Σημείο οικισμού, GeoNames",
       "check": "μόνο οικισμός"
      }
+    ],
+    "kaek": [
+     {
+      "value": "290690212009/0/0",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένο στον χάρτη",
+      "check": "έλεγχος μηχανικού"
+     }
     ]
    },
-   "confirmed": false,
+   "confirmed": true,
    "media": [
     {
      "kind": "φωτογραφία",
@@ -6233,9 +6255,9 @@
    "type": "μοτέλ",
    "status_key": "D",
    "status": "Κατεδαφισμένο",
-   "lat": 39.6285,
-   "lon": 22.4211,
-   "position_check": "μόνο οικισμός",
+   "lat": 39.606656,
+   "lon": 22.432918,
+   "position_check": "ταυτισμένο κτίριο",
    "fields": {
     "history": [
      {
@@ -6366,13 +6388,29 @@
     ],
     "coords": [
      {
+      "value": "39.606656, 22.432918",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένη θέση",
+      "check": "έλεγχος μηχανικού"
+     },
+     {
       "value": "39.6285, 22.4211",
       "note": "Σημείο οικισμού, GeoNames",
       "check": "μόνο οικισμός"
      }
+    ],
+    "kaek": [
+     {
+      "value": "310813507001/0/0",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένο στον χάρτη",
+      "check": "έλεγχος μηχανικού"
+     }
     ]
    },
-   "confirmed": false,
+   "confirmed": true,
    "media": [
     {
      "kind": "σχέδιο: Μοτέλ Λάρισας, Γενικό τοπογραφικό 26 Μαρτίου 1958",
@@ -6428,9 +6466,9 @@
    "type": "ξενοδοχείο",
    "status_key": "U",
    "status": "Δεν επιβεβαιώθηκε",
-   "lat": 38.8304,
-   "lon": 20.7044,
-   "position_check": "μόνο οικισμός",
+   "lat": 38.834339,
+   "lon": 20.71126,
+   "position_check": "ταυτισμένο κτίριο",
    "fields": {
     "history": [
      {
@@ -6468,13 +6506,29 @@
     ],
     "coords": [
      {
+      "value": "38.834339, 20.711260",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένη θέση",
+      "check": "έλεγχος μηχανικού"
+     },
+     {
       "value": "38.8304, 20.7044",
       "note": "Σημείο οικισμού, GeoNames",
       "check": "μόνο οικισμός"
      }
+    ],
+    "kaek": [
+     {
+      "value": "340260507006/0/0",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένο στον χάρτη",
+      "check": "έλεγχος μηχανικού"
+     }
     ]
    },
-   "confirmed": false,
+   "confirmed": true,
    "media": []
   },
   {
@@ -7087,9 +7141,9 @@
    "type": "ξενοδοχείο",
    "status_key": "A",
    "status": "Άλλη χρήση",
-   "lat": 39.08543,
-   "lon": 26.56952,
-   "position_check": "μόνο οικισμός",
+   "lat": 39.085792,
+   "lon": 26.569034,
+   "position_check": "ταυτισμένο κτίριο",
    "fields": {
     "status": [
      {
@@ -7207,6 +7261,13 @@
     ],
     "coords": [
      {
+      "value": "39.085792, 26.569034",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένη θέση",
+      "check": "έλεγχος μηχανικού"
+     },
+     {
       "value": "39.08543, 26.56952",
       "source": "OSM",
       "as_of": "2026-12-26",
@@ -7218,9 +7279,18 @@
       "note": "Σημείο οικισμού, GeoNames",
       "check": "μόνο οικισμός"
      }
+    ],
+    "kaek": [
+     {
+      "value": "330560102023/0/0",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένο στον χάρτη",
+      "check": "έλεγχος μηχανικού"
+     }
     ]
    },
-   "confirmed": false,
+   "confirmed": true,
    "media": []
   },
   {
@@ -9870,9 +9940,9 @@
    "type": "ξενοδοχείο",
    "status_key": "H",
    "status": "Λειτουργεί ως ξενοδοχείο",
-   "lat": 36.913,
-   "lon": 21.6965,
-   "position_check": "μόνο οικισμός",
+   "lat": 36.913924,
+   "lon": 21.694312,
+   "position_check": "ταυτισμένο κτίριο",
    "fields": {
     "class": [
      {
@@ -9976,13 +10046,29 @@
     ],
     "coords": [
      {
+      "value": "36.913924, 21.694312",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένη θέση",
+      "check": "έλεγχος μηχανικού"
+     },
+     {
       "value": "36.913, 21.6965",
       "note": "Σημείο οικισμού, GeoNames",
       "check": "μόνο οικισμός"
      }
+    ],
+    "kaek": [
+     {
+      "value": "362220107003/0/0",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένο στον χάρτη",
+      "check": "έλεγχος μηχανικού"
+     }
     ]
    },
-   "confirmed": false,
+   "confirmed": true,
    "media": []
   },
   {
@@ -10732,9 +10818,9 @@
    "type": "ξενοδοχείο",
    "status_key": "H",
    "status": "Λειτουργεί ως ξενοδοχείο",
-   "lat": 36.9734,
-   "lon": 24.7239,
-   "position_check": "μόνο οικισμός",
+   "lat": 36.928644,
+   "lon": 24.725702,
+   "position_check": "ταυτισμένο κτίριο",
    "fields": {
     "d_build": [
      {
@@ -10847,13 +10933,29 @@
     ],
     "coords": [
      {
+      "value": "36.928644, 24.725702",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένη θέση",
+      "check": "έλεγχος μηχανικού"
+     },
+     {
       "value": "36.9734, 24.7239",
       "note": "Σημείο οικισμού, GeoNames",
       "check": "μόνο οικισμός"
      }
+    ],
+    "kaek": [
+     {
+      "value": "290181317012/0/0",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένο στον χάρτη",
+      "check": "έλεγχος μηχανικού"
+     }
     ]
    },
-   "confirmed": false,
+   "confirmed": true,
    "media": []
   },
   {
@@ -11109,9 +11211,9 @@
    "type": "ξενοδοχείο",
    "status_key": "U",
    "status": "Δεν επιβεβαιώθηκε",
-   "lat": 38.9042,
-   "lon": 24.5631,
-   "position_check": "μόνο οικισμός",
+   "lat": 38.910893,
+   "lon": 24.570632,
+   "position_check": "ταυτισμένο κτίριο",
    "fields": {
     "architect": [
      {
@@ -11247,13 +11349,29 @@
     ],
     "coords": [
      {
+      "value": "38.910893, 24.570632",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένη θέση",
+      "check": "έλεγχος μηχανικού"
+     },
+     {
       "value": "38.9042, 24.5631",
       "note": "Σημείο οικισμού, GeoNames",
       "check": "μόνο οικισμός"
      }
+    ],
+    "kaek": [
+     {
+      "value": "121474321016/0/0",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένο στον χάρτη",
+      "check": "έλεγχος μηχανικού"
+     }
     ]
    },
-   "confirmed": false,
+   "confirmed": true,
    "media": [
     {
      "kind": "φωτογραφία",
@@ -11453,9 +11571,9 @@
    "type": "ξενοδοχείο",
    "status_key": "P",
    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
-   "lat": 37.2619,
-   "lon": 23.1594,
-   "position_check": "μόνο οικισμός",
+   "lat": 37.274643,
+   "lon": 23.139213,
+   "position_check": "ταυτισμένο κτίριο",
    "fields": {
     "prot": [
      {
@@ -11568,13 +11686,29 @@
     ],
     "coords": [
      {
+      "value": "37.274643, 23.139213",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένη θέση",
+      "check": "έλεγχος μηχανικού"
+     },
+     {
       "value": "37.2619, 23.1594",
       "note": "Σημείο οικισμού, GeoNames",
       "check": "μόνο οικισμός"
      }
+    ],
+    "kaek": [
+     {
+      "value": "051342903001/0/0",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένο στον χάρτη",
+      "check": "έλεγχος μηχανικού"
+     }
     ]
    },
-   "confirmed": false,
+   "confirmed": true,
    "media": [
     {
      "kind": "φωτογραφία σε φυλλάδιο του ΕΟΤ",
@@ -12476,9 +12610,9 @@
    "type": "ξενοδοχείο",
    "status_key": "D",
    "status": "Κατεδαφισμένο",
-   "lat": 35.51825,
-   "lon": 24.01303,
-   "position_check": "πιθανή ταύτιση",
+   "lat": 35.518199,
+   "lon": 24.014015,
+   "position_check": "ταυτισμένο κτίριο",
    "fields": {
     "architect": [
      {
@@ -12578,6 +12712,13 @@
     ],
     "coords": [
      {
+      "value": "35.518199, 24.014015",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένη θέση",
+      "check": "έλεγχος μηχανικού"
+     },
+     {
       "value": "35.51825, 24.01303",
       "source": "OSM",
       "as_of": "2026-12-26",
@@ -12591,6 +12732,15 @@
       "check": "ανέλεγκτη"
      }
     ],
+    "kaek": [
+     {
+      "value": "501500713001/0/0",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένο στον χάρτη",
+      "check": "έλεγχος μηχανικού"
+     }
+    ],
     "year": [
      {
       "value": "1961-1970",
@@ -12599,7 +12749,7 @@
      }
     ]
    },
-   "confirmed": false,
+   "confirmed": true,
    "media": [
     {
      "kind": "καρτ ποστάλ",
@@ -12849,9 +12999,9 @@
    "type": "μοτέλ",
    "status_key": "H",
    "status": "Λειτουργεί ως ξενοδοχείο",
-   "lat": 38.432,
-   "lon": 22.4244,
-   "position_check": "μόνο οικισμός",
+   "lat": 38.427346,
+   "lon": 22.434982,
+   "position_check": "ταυτισμένο κτίριο",
    "fields": {
     "status": [
      {
@@ -12938,6 +13088,29 @@
       "check": "διαβάστηκε"
      }
     ],
+    "coords": [
+     {
+      "value": "38.427346, 22.434982",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένη θέση",
+      "check": "έλεγχος μηχανικού"
+     },
+     {
+      "value": "38.432, 22.4244",
+      "note": "Σημείο οικισμού, GeoNames",
+      "check": "μόνο οικισμός"
+     }
+    ],
+    "kaek": [
+     {
+      "value": "480420101003/0/0",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένο στον χάρτη",
+      "check": "έλεγχος μηχανικού"
+     }
+    ],
     "architect": [
      {
       "value": "Φίλιππος Βώκος",
@@ -12951,16 +13124,9 @@
       "note": "Πηγές εγγραφής: Μ. Μουσά 2012, κατάλογος έργων ΕΟΤ, ΥΠΠΟ προς Βουλή, 22.7.2025",
       "check": "χωρίς αντιστοίχιση σε πηγή"
      }
-    ],
-    "coords": [
-     {
-      "value": "38.432, 22.4244",
-      "note": "Σημείο οικισμού, GeoNames",
-      "check": "μόνο οικισμός"
-     }
     ]
    },
-   "confirmed": false,
+   "confirmed": true,
    "media": []
   },
   {
@@ -13346,10 +13512,24 @@
    "type": "οδικός σταθμός",
    "status_key": "U",
    "status": "Δεν επιβεβαιώθηκε",
-   "lat": 38.6673,
-   "lon": 21.3153,
-   "position_check": "μόνο οικισμός",
+   "lat": 38.668553,
+   "lon": 21.322086,
+   "position_check": "ταυτισμένο κτίριο",
    "fields": {
+    "address": [
+     {
+      "value": "Δίπλα στην εθνική οδό Αντιρρίου Ιωαννίνων, στη γέφυρα και το φράγμα του Αχελώου, κάτω από τα τείχη της αρχαίας Στράτου",
+      "source": "AG",
+      "check": "διαβάστηκε"
+     }
+    ],
+    "history": [
+     {
+      "value": "Πουλήθηκε σε ιδιώτες το 1977. Κατά το άρθρο του 2017 είχε μείνει κλειστό και λεηλατημένο.",
+      "source": "AG",
+      "check": "διαβάστηκε"
+     }
+    ],
     "eot_cat": [
      {
       "value": "Μοτέλ ή οδικός σταθμός",
@@ -13402,6 +13582,29 @@
       "check": "διαβάστηκε"
      }
     ],
+    "coords": [
+     {
+      "value": "38.668553, 21.322086",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένη θέση",
+      "check": "έλεγχος μηχανικού"
+     },
+     {
+      "value": "38.6673, 21.3153",
+      "note": "Σημείο οικισμού, GeoNames",
+      "check": "μόνο οικισμός"
+     }
+    ],
+    "kaek": [
+     {
+      "value": "011971213010/0/0",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένο στον χάρτη",
+      "check": "έλεγχος μηχανικού"
+     }
+    ],
     "architect": [
      {
       "value": "Τεχνική Υπηρεσία ΕΟΤ",
@@ -13415,16 +13618,9 @@
       "note": "Πηγές εγγραφής: Ψηφιακό αρχείο ΕΟΤ, Μ. Μουσά 2012, κατάλογος έργων ΕΟΤ",
       "check": "χωρίς αντιστοίχιση σε πηγή"
      }
-    ],
-    "coords": [
-     {
-      "value": "38.6673, 21.3153",
-      "note": "Σημείο οικισμού, GeoNames",
-      "check": "μόνο οικισμός"
-     }
     ]
    },
-   "confirmed": false,
+   "confirmed": true,
    "media": []
   },
   {
@@ -13510,9 +13706,9 @@
    "type": "ξενώνας",
    "status_key": "C",
    "status": "Κλειστό ή εγκαταλελειμμένο",
-   "lat": null,
-   "lon": null,
-   "position_check": "λείπει",
+   "lat": 37.951504,
+   "lon": 21.763218,
+   "position_check": "ταυτισμένο κτίριο",
    "fields": {
     "rooms": [
      {
@@ -13601,9 +13797,27 @@
       "as_of": "2003-06-11",
       "check": "διαβάστηκε"
      }
+    ],
+    "coords": [
+     {
+      "value": "37.951504, 21.763218",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένη θέση",
+      "check": "έλεγχος μηχανικού"
+     }
+    ],
+    "kaek": [
+     {
+      "value": "060870502102/0/0",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένο στον χάρτη",
+      "check": "έλεγχος μηχανικού"
+     }
     ]
    },
-   "confirmed": false,
+   "confirmed": true,
    "media": []
   },
   {
@@ -13917,10 +14131,33 @@
    "type": "τουριστικό περίπτερο",
    "status_key": "A",
    "status": "Άλλη χρήση",
-   "lat": 37.0685,
-   "lon": 22.3722,
-   "position_check": "μόνο οικισμός",
+   "lat": 37.076355,
+   "lon": 22.370457,
+   "position_check": "ταυτισμένο κτίριο",
    "fields": {
+    "coords": [
+     {
+      "value": "37.076355, 22.370457",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένη θέση",
+      "check": "έλεγχος μηχανικού"
+     },
+     {
+      "value": "37.0685, 22.3722",
+      "note": "Σημείο οικισμού, GeoNames",
+      "check": "μόνο οικισμός"
+     }
+    ],
+    "kaek": [
+     {
+      "value": "301041034003/0/0",
+      "source": "Έλεγχος: Pierros Papadeas M.Arch NTUA",
+      "as_of": "2026-12-27",
+      "note": "Επιβεβαιωμένο στον χάρτη",
+      "check": "έλεγχος μηχανικού"
+     }
+    ],
     "status": [
      {
       "value": "Χώρος εστίασης κατά το ΥΠΠΟ (2025)",
@@ -13928,16 +14165,9 @@
       "note": "Πηγές εγγραφής: ΥΠΠΟ προς Βουλή, 22.7.2025, Flash.gr",
       "check": "χωρίς αντιστοίχιση σε πηγή"
      }
-    ],
-    "coords": [
-     {
-      "value": "37.0685, 22.3722",
-      "note": "Σημείο οικισμού, GeoNames",
-      "check": "μόνο οικισμός"
-     }
     ]
    },
-   "confirmed": false,
+   "confirmed": true,
    "media": []
   },
   {
