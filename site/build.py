@@ -115,6 +115,8 @@ meta=dict(per=FULL,updated=DB['updated'],fields=DB['fields'],sources={k:{**v,'n'
 site=json.loads((H/'site.json').read_text())
 page=(H/'template.html').read_text().replace('<!--ART-->',(H/'art.svg').read_text())
 canon=f'<link rel="canonical" href="{site["url"]}">' if site['url'] else ''
-for k,v in {'{{NAME}}':site['name'],'{{N}}':str(len(out)-len(PV)),'{{LOGO}}':site['logo'],'{{CANONICAL}}':canon}.items(): page=page.replace(k,v)
+for k,v in {'{{NAME}}':site['name'],'{{N}}':str(len(out)-len(PV)),'{{LOGO}}':site['logo'],'{{URL}}':site['url'],'{{CANONICAL}}':canon}.items(): page=page.replace(k,v)
 (OUT/'index.html').write_text(page)
 print(len(out)-len(PV),'Ξενία',len(PV),'περίπτερα',arch[:4],DB['updated'])
+sys.path.insert(0,str(H));import export
+print(export.write(OUT,out,site['name'],site['url'],DB['updated']),'θέσεις στα xenia.csv, xenia.kml, xenia.geojson')

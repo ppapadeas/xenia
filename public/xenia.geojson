@@ -1,0 +1,2432 @@
+{
+ "type": "FeatureCollection",
+ "name": "Τα Ξενία της Ελλάδας",
+ "attribution": "Τα Ξενία της Ελλάδας, https://xenia.papadeas.gr/. Ενημέρωση: 28/12/2026. Επιμέλεια: Π. Παπαδέας. Περιέχει δεδομένα © συνεισφερόντων OpenStreetMap, ODbL. Για τα ΚΑΕΚ, πηγή δεδομένων: Ν.Π.Δ.Δ. ΕΛΛΗΝΙΚΟ ΚΤΗΜΑΤΟΛΟΓΙΟ.",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "corfu-palace",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.92274,
+     39.61935
+    ]
+   },
+   "properties": {
+    "id": "corfu-palace",
+    "name": "Corfu Palace, Γαρίτσα",
+    "category": "Ξενία",
+    "type": "συναφές",
+    "region": "Κέρκυρα",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1953,
+    "architect": "Περικλής Σακελλάριος",
+    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+    "kaek": "240542007017/0/0",
+    "url": "https://xenia.papadeas.gr/#corfu-palace"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "lagonissi",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.888354,
+     37.778856
+    ]
+   },
+   "properties": {
+    "id": "lagonissi",
+    "name": "Grand Resort Lagonissi",
+    "category": "Ξενία",
+    "type": "συναφές",
+    "region": "Αττική",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1960,
+    "architect": "Π. Τσολάκης, Αλ. Ζάννος",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "050613403002/0/0",
+    "url": "https://xenia.papadeas.gr/#lagonissi"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mont-parnes",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.73667,
+     38.15203
+    ]
+   },
+   "properties": {
+    "id": "mont-parnes",
+    "name": "Mont Parnes",
+    "category": "Ξενία",
+    "type": "συναφές",
+    "region": "Αττική",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1959,
+    "architect": "Π. Μυλωνάς",
+    "status": "Άλλη χρήση",
+    "kaek": "050287122027/0/0",
+    "url": "https://xenia.papadeas.gr/#mont-parnes"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "parnitha-pavilion",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.71981,
+     38.15603
+    ]
+   },
+   "properties": {
+    "id": "parnitha-pavilion",
+    "name": "Ξενοδοχείο «Πάρνης», Αγία Τριάδα Πάρνηθας",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Αττική",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1960,
+    "architect": "Σπύρος Στάικος",
+    "status": "Κλειστό ή εγκαταλελειμμένο",
+    "kaek": "050287122107/0/0",
+    "url": "https://xenia.papadeas.gr/#parnitha-pavilion"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "olympia-spap",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.625455,
+     37.641092
+    ]
+   },
+   "properties": {
+    "id": "olympia-spap",
+    "name": "Ξενοδοχείο «ΣΠΑΠ», Ολυμπία",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Ηλεία",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": null,
+    "architect": "Αικατερίνη Διαλεισμά (προσθήκη)",
+    "status": "Δεν επιβεβαιώθηκε",
+    "kaek": "150320101002/0/0",
+    "url": "https://xenia.papadeas.gr/#olympia-spap"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "hydra-hydra",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.464382,
+     37.350496
+    ]
+   },
+   "properties": {
+    "id": "hydra-hydra",
+    "name": "Ξενοδοχείο «Ύδρα», Ύδρα",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Αττική",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1954,
+    "architect": "Παναγής Μανουηλίδης",
+    "status": "Άλλη χρήση",
+    "kaek": "051403641002/0/0",
+    "url": "https://xenia.papadeas.gr/#hydra-hydra"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "andritsaina",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.90904,
+     37.48454
+    ]
+   },
+   "properties": {
+    "id": "andritsaina",
+    "name": "Ξενία Ανδρίτσαινας",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Ηλεία",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1959,
+    "architect": "Αικατερίνη (Καίτη) Διαλεισμά",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "150240239009/0/0",
+    "url": "https://xenia.papadeas.gr/#andritsaina"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "andros",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.93743,
+     37.83858
+    ]
+   },
+   "properties": {
+    "id": "andros",
+    "name": "Ξενία Άνδρου «Τρίτων»",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Κυκλάδες",
+    "address": "Πλακούρες, Χώρα Άνδρου",
+    "position": "επιβεβαιωμένη",
+    "year": 1958,
+    "architect": "Άρης Κωνσταντινίδης",
+    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+    "kaek": "290100113004/0/0",
+    "url": "https://xenia.papadeas.gr/#andros"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "arachova",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.581072,
+     38.478527
+    ]
+   },
+   "properties": {
+    "id": "arachova",
+    "name": "Ξενία Αράχωβας",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Βοιωτία",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1973,
+    "architect": "",
+    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+    "kaek": "070150403053/0/0",
+    "url": "https://xenia.papadeas.gr/#arachova"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "argostoli",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.48501,
+     38.18353
+    ]
+   },
+   "properties": {
+    "id": "argostoli",
+    "name": "Ξενία Αργοστολίου «Αίνος»",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Κεφαλονιά",
+    "address": "Χαροκόπου, Αργοστόλι",
+    "position": "επιβεβαιωμένη",
+    "year": 1955,
+    "architect": "Χαράλαμπος Σφαέλλος",
+    "status": "Άλλη χρήση",
+    "kaek": "250090104001/0/0",
+    "url": "https://xenia.papadeas.gr/#argostoli"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "arta",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.9876,
+     39.16572
+    ]
+   },
+   "properties": {
+    "id": "arta",
+    "name": "Ξενία Άρτας",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Ήπειρος",
+    "address": "Κάστρο Άρτας",
+    "position": "επιβεβαιωμένη",
+    "year": 1958,
+    "architect": "Διονύσης Ζήβας",
+    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+    "kaek": "040102911022/0/0",
+    "url": "https://xenia.papadeas.gr/#arta"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "corinth",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.87841,
+     37.90736
+    ]
+   },
+   "properties": {
+    "id": "corinth",
+    "name": "Περίπτερο Αρχαίας Κορίνθου «Λαΐς»",
+    "category": "Περίπτερο",
+    "type": "τουριστικό περίπτερο",
+    "region": "Κορινθία",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1951,
+    "architect": "",
+    "status": "Κλειστό ή εγκαταλελειμμένο",
+    "kaek": "280092622005/0/0",
+    "url": "https://xenia.papadeas.gr/#corinth"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "acheloos",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.322086,
+     38.668553
+    ]
+   },
+   "properties": {
+    "id": "acheloos",
+    "name": "Ξενία Αχελώου, Στράτος",
+    "category": "Ξενία",
+    "type": "οδικός σταθμός",
+    "region": "Αιτωλοακαρνανία",
+    "address": "Δίπλα στην εθνική οδό Αντιρρίου Ιωαννίνων, στη γέφυρα και το φράγμα του Αχελώου, κάτω από τα τείχη της αρχαίας Στράτου",
+    "position": "επιβεβαιωμένη",
+    "year": 1957,
+    "architect": "Αικατερίνη Διαλεισμά",
+    "status": "Κλειστό ή εγκαταλελειμμένο",
+    "kaek": "011971213010/0/0",
+    "url": "https://xenia.papadeas.gr/#acheloos"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "achilleion",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.904163,
+     39.562578
+    ]
+   },
+   "properties": {
+    "id": "achilleion",
+    "name": "Ξενώνας Αχιλλείου",
+    "category": "Ξενία",
+    "type": "ξενώνας",
+    "region": "Κέρκυρα",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1958,
+    "architect": "Raffaele Caritto, Antonio Landi (1890), Κωνσταντίνος Βουτσινάς (1958)",
+    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+    "kaek": "",
+    "url": "https://xenia.papadeas.gr/#achilleion"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "volos",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.95715,
+     39.35309
+    ]
+   },
+   "properties": {
+    "id": "volos",
+    "name": "Ξενία Βόλου",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Μαγνησία",
+    "address": "Πλαστήρα, Βόλος",
+    "position": "επιβεβαιωμένη",
+    "year": 1958,
+    "architect": "Κώστας Σταμάτης",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "350243609002/0/0",
+    "url": "https://xenia.papadeas.gr/#volos"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "vytina",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.122861,
+     37.650931
+    ]
+   },
+   "properties": {
+    "id": "vytina",
+    "name": "Ξενία Βυτίνας",
+    "category": "Ξενία",
+    "type": "μοτέλ",
+    "region": "Αρκαδία",
+    "address": "Οικισμός Πάνας, Βυτίνα",
+    "position": "επιβεβαιωμένη",
+    "year": 1961,
+    "architect": "Κώστας Μπίτσιος",
+    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+    "kaek": "031291201044/0/0",
+    "url": "https://xenia.papadeas.gr/#vytina"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "delphi",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.48985,
+     38.480567
+    ]
+   },
+   "properties": {
+    "id": "delphi",
+    "name": "Ξενία Δελφών",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Φωκίδα",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1951,
+    "architect": "Δημήτρης Πικιώνης",
+    "status": "Κλειστό ή εγκαταλελειμμένο",
+    "kaek": "480190125031/0/0",
+    "url": "https://xenia.papadeas.gr/#delphi"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "drama",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.1468,
+     41.14707
+    ]
+   },
+   "properties": {
+    "id": "drama",
+    "name": "Ξενία Δράμας",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Δράμα",
+    "address": "Εθνικής Αμύνης 10, Δράμα",
+    "position": "επιβεβαιωμένη",
+    "year": 1961,
+    "architect": "Κώστας Σταμάτης",
+    "status": "Κλειστό ή εγκαταλελειμμένο",
+    "kaek": "090145629005/0/0",
+    "url": "https://xenia.papadeas.gr/#drama"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "edessa",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.050227,
+     40.797577
+    ]
+   },
+   "properties": {
+    "id": "edessa",
+    "name": "Ξενία Έδεσσας",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Πέλλα",
+    "address": "Λεωφόρος Φιλίππου, λόφος «Παράδεισος», Έδεσσα",
+    "position": "επιβεβαιωμένη",
+    "year": 1963,
+    "architect": "Ιάσων Ρίζος",
+    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+    "kaek": "380291909007/0/0",
+    "url": "https://xenia.papadeas.gr/#edessa"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "epidaurus",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.076204,
+     37.595432
+    ]
+   },
+   "properties": {
+    "id": "epidaurus",
+    "name": "Περίπτερο Επιδαύρου",
+    "category": "Περίπτερο",
+    "type": "τουριστικό περίπτερο",
+    "region": "Αργολίδα",
+    "address": "Αρχαιολογικός χώρος Επιδαύρου",
+    "position": "επιβεβαιωμένη",
+    "year": 1951,
+    "architect": "Κίμων Λάσκαρης (1951)",
+    "status": "Άλλη χρήση",
+    "kaek": "020132004121/0/0",
+    "url": "https://xenia.papadeas.gr/#epidaurus"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "evripos",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.58603,
+     38.46529
+    ]
+   },
+   "properties": {
+    "id": "evripos",
+    "name": "Περίπτερο Ευρίπου, Χαλκίδα",
+    "category": "Περίπτερο",
+    "type": "τουριστικό περίπτερο",
+    "region": "Εύβοια",
+    "address": "Λόφος Φούρκα, δίπλα στο κάστρο Καράμπαμπα, Χαλκίδα",
+    "position": "επιβεβαιωμένη",
+    "year": 1961,
+    "architect": "Γιώργος Νικολετόπουλος",
+    "status": "Άλλη χρήση",
+    "kaek": "121626617142/0/0",
+    "url": "https://xenia.papadeas.gr/#evripos"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zakynthos",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.900319,
+     37.788332
+    ]
+   },
+   "properties": {
+    "id": "zakynthos",
+    "name": "Ξενία Ζακύνθου «Des Fleurs»",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Ζάκυνθος",
+    "address": "Μαρίνα, Ζάκυνθος",
+    "position": "επιβεβαιωμένη",
+    "year": 1955,
+    "architect": "Προκόπης Βασιλειάδης, Εμμανουήλ Βουρέκας, Περικλής Σακελλάριος",
+    "status": "Άλλη χρήση",
+    "kaek": "140210904001/0/0",
+    "url": "https://xenia.papadeas.gr/#zakynthos"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "igoumenitsa",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.257829,
+     39.510821
+    ]
+   },
+   "properties": {
+    "id": "igoumenitsa",
+    "name": "Ξενία Ηγουμενίτσας",
+    "category": "Ξενία",
+    "type": "μοτέλ",
+    "region": "Θεσπρωτία",
+    "address": "Ειρήνης, Ηγουμενίτσα",
+    "position": "επιβεβαιωμένη",
+    "year": 1959,
+    "architect": "Άρης Κωνσταντινίδης",
+    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+    "kaek": "180260518002/0/0, 180260518004/0/0",
+    "url": "https://xenia.papadeas.gr/#igoumenitsa"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "helios-anavyssos",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.91922,
+     37.71873
+    ]
+   },
+   "properties": {
+    "id": "helios-anavyssos",
+    "name": "Ξενία Ήλιος Αναβύσσου",
+    "category": "Ξενία",
+    "type": "συναφές",
+    "region": "Αττική",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": null,
+    "architect": "",
+    "status": "Άλλη χρήση",
+    "kaek": "050161401026/0/0",
+    "url": "https://xenia.papadeas.gr/#helios-anavyssos"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "helios-kokkini-hani",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.26576,
+     35.33092
+    ]
+   },
+   "properties": {
+    "id": "helios-kokkini-hani",
+    "name": "Ξενία Ήλιος Κοκκίνη Χάνι",
+    "category": "Ξενία",
+    "type": "συναφές",
+    "region": "Κρήτη",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": null,
+    "architect": "",
+    "status": "Άλλη χρήση",
+    "kaek": "170190101001/0/0",
+    "url": "https://xenia.papadeas.gr/#helios-kokkini-hani"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "helios-perea",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.93308,
+     40.51149
+    ]
+   },
+   "properties": {
+    "id": "helios-perea",
+    "name": "Ξενία Ήλιος Περαίας",
+    "category": "Ξενία",
+    "type": "συναφές",
+    "region": "Θεσσαλονίκη",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1978,
+    "architect": "",
+    "status": "Άλλη χρήση",
+    "kaek": "190940806001/0/0",
+    "url": "https://xenia.papadeas.gr/#helios-perea"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "heraklion",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.13084,
+     35.34225
+    ]
+   },
+   "properties": {
+    "id": "heraklion",
+    "name": "Ξενία Ηρακλείου",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Κρήτη",
+    "address": "Πλατεία Ξενίας, Ηράκλειο",
+    "position": "επιβεβαιωμένη",
+    "year": 1961,
+    "architect": "Γιώργος Νικολετόπουλος",
+    "status": "Κατεδαφισμένο ή βυθισμένο",
+    "kaek": "170630345008/0/0",
+    "url": "https://xenia.papadeas.gr/#heraklion"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "thasos-alkyon",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.705275,
+     40.77886
+    ]
+   },
+   "properties": {
+    "id": "thasos-alkyon",
+    "name": "Ξενία Θάσου «Αλκυών», Λιμένας",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Θάσος",
+    "address": "Δυτική άκρη του λιμανιού, Λιμένας Θάσου",
+    "position": "επιβεβαιωμένη",
+    "year": 1956,
+    "architect": "Χαράλαμπος Σφαέλλος",
+    "status": "Κλειστό ή εγκαταλελειμμένο",
+    "kaek": "210230224012/0/0",
+    "url": "https://xenia.papadeas.gr/#thasos-alkyon"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "itea",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.434982,
+     38.427346
+    ]
+   },
+   "properties": {
+    "id": "itea",
+    "name": "Ξενία Ιτέας",
+    "category": "Ξενία",
+    "type": "μοτέλ",
+    "region": "Φωκίδα",
+    "address": "Κίρρα, Ιτέα",
+    "position": "επιβεβαιωμένη",
+    "year": 1960,
+    "architect": "Αικατερίνη Διαλεισμά (πιθανώς)",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "480420101003/0/0",
+    "url": "https://xenia.papadeas.gr/#itea"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ioannina",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.8523,
+     39.65977
+    ]
+   },
+   "properties": {
+    "id": "ioannina",
+    "name": "Ξενία Ιωαννίνων",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Ήπειρος",
+    "address": "Λεωφόρος Βασιλέως Γεωργίου 11, Κουραμπάς, Ιωάννινα",
+    "position": "επιβεβαιωμένη",
+    "year": 1958,
+    "architect": "Φίλιππος Βώκος",
+    "status": "Κατεδαφισμένο ή βυθισμένο",
+    "kaek": "201192201001/0/0",
+    "url": "https://xenia.papadeas.gr/#ioannina"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "kalamata",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.14793,
+     37.0193
+    ]
+   },
+   "properties": {
+    "id": "kalamata",
+    "name": "Ξενία Καλαμάτας",
+    "category": "Ξενία",
+    "type": "μοτέλ",
+    "region": "Μεσσηνία",
+    "address": "Ναυαρίνου, Καλαμάτα",
+    "position": "επιβεβαιωμένη",
+    "year": 1961,
+    "architect": "Φίλιππος Βώκος",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "360540306003/0/0, 360540306002/0/0",
+    "url": "https://xenia.papadeas.gr/#kalamata"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "kalambaka",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.61727,
+     39.70435
+    ]
+   },
+   "properties": {
+    "id": "kalambaka",
+    "name": "Ξενία Καλαμπάκας",
+    "category": "Ξενία",
+    "type": "μοτέλ",
+    "region": "Τρίκαλα",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1960,
+    "architect": "Άρης Κωνσταντινίδης",
+    "status": "Κλειστό ή εγκαταλελειμμένο",
+    "kaek": "450470112001/0/0",
+    "url": "https://xenia.papadeas.gr/#kalambaka"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "kalentzi",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.763218,
+     37.951504
+    ]
+   },
+   "properties": {
+    "id": "kalentzi",
+    "name": "Ξενία Καλεντζίου",
+    "category": "Ξενία",
+    "type": "ξενώνας",
+    "region": "Αχαΐα",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1961,
+    "architect": "Φίλιππος Βώκος",
+    "status": "Κλειστό ή εγκαταλελειμμένο",
+    "kaek": "060870502102/0/0",
+    "url": "https://xenia.papadeas.gr/#kalentzi"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "karpenisi",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.792993,
+     38.915673
+    ]
+   },
+   "properties": {
+    "id": "karpenisi",
+    "name": "Ξενία Καρπενησίου",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Ευρυτανία",
+    "address": "Κέντρο Καρπενησίου",
+    "position": "επιβεβαιωμένη",
+    "year": 1959,
+    "architect": "Φίλιππος Βώκος",
+    "status": "Κλειστό ή εγκαταλελειμμένο",
+    "kaek": "130310908001/0/0",
+    "url": "https://xenia.papadeas.gr/#karpenisi"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "karteros",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.203512,
+     35.331131
+    ]
+   },
+   "properties": {
+    "id": "karteros",
+    "name": "Ξενία Καρτερού",
+    "category": "Ξενία",
+    "type": "μοτέλ",
+    "region": "Κρήτη",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1963,
+    "architect": "Άρης Κωνσταντινίδης",
+    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+    "kaek": "170560113006/0/0",
+    "url": "https://xenia.papadeas.gr/#karteros"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "kastania",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.37274,
+     37.867817
+    ]
+   },
+   "properties": {
+    "id": "kastania",
+    "name": "Ξενία Καστανιάς",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Κορινθία",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1960,
+    "architect": "Κώστας Μπίτσιος",
+    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+    "kaek": "280431302007/0/0",
+    "url": "https://xenia.papadeas.gr/#kastania"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "kastellorizo",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.59095,
+     36.152283
+    ]
+   },
+   "properties": {
+    "id": "kastellorizo",
+    "name": "Ξενία Καστελλόριζου",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Δωδεκάνησα",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1961,
+    "architect": "",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "100500589004/0/0",
+    "url": "https://xenia.papadeas.gr/#kastellorizo"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "kastoria",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.268345,
+     40.519909
+    ]
+   },
+   "properties": {
+    "id": "kastoria",
+    "name": "Ξενία Καστοριάς «du Lac»",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Καστοριά",
+    "address": "Λόφος Δεξαμενής (Κουλέ), Καστοριά",
+    "position": "επιβεβαιωμένη",
+    "year": 1952,
+    "architect": "Χαράλαμπος Σφαέλλος",
+    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+    "kaek": "230251411007/0/0",
+    "url": "https://xenia.papadeas.gr/#kastoria"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "corfu-kanoni",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.918926,
+     39.592061
+    ]
+   },
+   "properties": {
+    "id": "corfu-kanoni",
+    "name": "Ξενία Κέρκυρας, Κανόνι",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Κέρκυρα",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1955,
+    "architect": "Χαράλαμπος Σφαέλλος",
+    "status": "Κατεδαφισμένο ή βυθισμένο",
+    "kaek": "240541701065/0/0",
+    "url": "https://xenia.papadeas.gr/#corfu-kanoni"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "kozani",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.78249,
+     40.30259
+    ]
+   },
+   "properties": {
+    "id": "kozani",
+    "name": "Ξενία Κοζάνης",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Κοζάνη",
+    "address": "Μεταμορφώσεως, Ο.Τ. 693, Κοζάνη",
+    "position": "επιβεβαιωμένη",
+    "year": 1965,
+    "architect": "Άρης Κωνσταντινίδης",
+    "status": "Κλειστό ή εγκαταλελειμμένο",
+    "kaek": "270576203001/0/0",
+    "url": "https://xenia.papadeas.gr/#kozani"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "komotini",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.411821,
+     41.113217
+    ]
+   },
+   "properties": {
+    "id": "komotini",
+    "name": "Ξενία Κομοτηνής",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Ροδόπη",
+    "address": "Σισμάνογλου, Κομοτηνή",
+    "position": "επιβεβαιωμένη",
+    "year": 1961,
+    "architect": "Διονύσης Ζήβας",
+    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+    "kaek": "420171230001/0/0",
+    "url": "https://xenia.papadeas.gr/#komotini"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "kythnos",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.424587,
+     37.440593
+    ]
+   },
+   "properties": {
+    "id": "kythnos",
+    "name": "Ξενία Κύθνου, Λουτρά",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Κυκλάδες",
+    "address": "Λουτρά Κύθνου",
+    "position": "επιβεβαιωμένη",
+    "year": 1970,
+    "architect": "Hans Christian Hansen, εκτέλεση Charles Laurent, μετατροπές Ernst Ziller (1871-1891)",
+    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+    "kaek": "290690212009/0/0",
+    "url": "https://xenia.papadeas.gr/#kythnos"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "kos",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.2939,
+     36.893159
+    ]
+   },
+   "properties": {
+    "id": "kos",
+    "name": "Ξενία Κω",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Κως",
+    "address": "Ακτή Μιαούλη, Κως",
+    "position": "επιβεβαιωμένη",
+    "year": 1959,
+    "architect": "Φίλιππος Βώκος",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "",
+    "url": "https://xenia.papadeas.gr/#kos"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "larissa",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.432918,
+     39.606656
+    ]
+   },
+   "properties": {
+    "id": "larissa",
+    "name": "Ξενία Λάρισας",
+    "category": "Ξενία",
+    "type": "μοτέλ",
+    "region": "Λάρισα",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1959,
+    "architect": "Άρης Κωνσταντινίδης",
+    "status": "Κατεδαφισμένο ή βυθισμένο",
+    "kaek": "310813507001/0/0",
+    "url": "https://xenia.papadeas.gr/#larissa"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "lefkada",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.71126,
+     38.834339
+    ]
+   },
+   "properties": {
+    "id": "lefkada",
+    "name": "Ξενία Λευκάδας",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Λευκάδα",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1978,
+    "architect": "Φ. Δεληγιάννης",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "340260507006/0/0",
+    "url": "https://xenia.papadeas.gr/#lefkada"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "makryammos",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.72496,
+     40.77039
+    ]
+   },
+   "properties": {
+    "id": "makryammos",
+    "name": "Ξενία Μακρύαμμου",
+    "category": "Ξενία",
+    "type": "bungalows",
+    "region": "Θάσος",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1961,
+    "architect": "Σπύρος Τσαούσης",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "210230702310/0/0",
+    "url": "https://xenia.papadeas.gr/#makryammos"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "methoni",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.706543,
+     36.817171
+    ]
+   },
+   "properties": {
+    "id": "methoni",
+    "name": "Ξενία Μεθώνης",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Μεσσηνία",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1962,
+    "architect": "",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "361610229017/0/0",
+    "url": "https://xenia.papadeas.gr/#methoni"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mesolongi",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.42617,
+     38.35935
+    ]
+   },
+   "properties": {
+    "id": "mesolongi",
+    "name": "Ξενία Μεσολογγίου, Τουρλίδα",
+    "category": "Ξενία",
+    "type": "οδικός σταθμός",
+    "region": "Αιτωλοακαρνανία",
+    "address": "Τουρλίδα, Μεσολόγγι",
+    "position": "επιβεβαιωμένη",
+    "year": 1958,
+    "architect": "Ιωάννης Β. Τριανταφυλλίδης",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "011316118001/0/0",
+    "url": "https://xenia.papadeas.gr/#mesolongi"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mornos",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.158082,
+     38.543316
+    ]
+   },
+   "properties": {
+    "id": "mornos",
+    "name": "Οδικός σταθμός Μόρνου",
+    "category": "Ξενία",
+    "type": "οδικός σταθμός",
+    "region": "Φωκίδα",
+    "address": "Θέση Στενό, κάτω από το χωριό Κόκκινος, Φωκίδα",
+    "position": "επιβεβαιωμένη",
+    "year": 1957,
+    "architect": "Αικατερίνη Διαλεισμά",
+    "status": "Κατεδαφισμένο ή βυθισμένο",
+    "kaek": "48034ΕΚ07010/0/0",
+    "url": "https://xenia.papadeas.gr/#mornos"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "bourtzi",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.79054,
+     37.5697
+    ]
+   },
+   "properties": {
+    "id": "bourtzi",
+    "name": "Ξενώνας Μπούρτζι",
+    "category": "Ξενία",
+    "type": "ξενώνας",
+    "region": "Αργολίδα",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1951,
+    "architect": "Κίμων Λάσκαρης",
+    "status": "Άλλη χρήση",
+    "kaek": "020495001001/0/0",
+    "url": "https://xenia.papadeas.gr/#bourtzi"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mycenae",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.750283,
+     37.721368
+    ]
+   },
+   "properties": {
+    "id": "mycenae",
+    "name": "Περίπτερο Μυκηνών",
+    "category": "Περίπτερο",
+    "type": "τουριστικό περίπτερο",
+    "region": "Αργολίδα",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1951,
+    "architect": "Κίμων Λάσκαρης",
+    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+    "kaek": "020470411023/0/0",
+    "url": "https://xenia.papadeas.gr/#mycenae"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mykonos-leto",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.330508,
+     37.449362
+    ]
+   },
+   "properties": {
+    "id": "mykonos-leto",
+    "name": "Ξενία Μυκόνου I «Λητώ»",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Κυκλάδες",
+    "address": "Χώρα Μυκόνου, πάνω από το παλιό λιμάνι",
+    "position": "επιβεβαιωμένη",
+    "year": 1951,
+    "architect": "Προκόπης Βασιλειάδης",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "290850704007/0/0",
+    "url": "https://xenia.papadeas.gr/#mykonos-leto"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mykonos",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.32653,
+     37.44351
+    ]
+   },
+   "properties": {
+    "id": "mykonos",
+    "name": "Ξενία Μυκόνου II",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Κυκλάδες",
+    "address": "Κάτω Χώρα, Μύκονος",
+    "position": "επιβεβαιωμένη",
+    "year": 1960,
+    "architect": "Άρης Κωνσταντινίδης",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "290851601024/0/0",
+    "url": "https://xenia.papadeas.gr/#mykonos"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mystras",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.370457,
+     37.076355
+    ]
+   },
+   "properties": {
+    "id": "mystras",
+    "name": "Περίπτερο Μυστρά",
+    "category": "Περίπτερο",
+    "type": "τουριστικό περίπτερο",
+    "region": "Λακωνία",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1959,
+    "architect": "Ιωάννης Τραυλός",
+    "status": "Άλλη χρήση",
+    "kaek": "301041034003/0/0",
+    "url": "https://xenia.papadeas.gr/#mystras"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mytilene",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.569034,
+     39.085792
+    ]
+   },
+   "properties": {
+    "id": "mytilene",
+    "name": "Ξενία Μυτιλήνης",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Λέσβος",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1961,
+    "architect": "Ι. Αντωνιάδης",
+    "status": "Άλλη χρήση",
+    "kaek": "330560102023/0/0",
+    "url": "https://xenia.papadeas.gr/#mytilene"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "naousa",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.023188,
+     40.562484
+    ]
+   },
+   "properties": {
+    "id": "naousa",
+    "name": "Ξενία Νάουσας, Σέλι",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Ημαθία",
+    "address": "Σέλι Βερμίου, κοντά στο χιονοδρομικό κέντρο",
+    "position": "επιβεβαιωμένη",
+    "year": null,
+    "architect": "Διονύσιος Ζήβας",
+    "status": "Κλειστό ή εγκαταλελειμμένο",
+    "kaek": "160200101043/0/0",
+    "url": "https://xenia.papadeas.gr/#naousa"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "nafpaktos",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.83557,
+     38.39334
+    ]
+   },
+   "properties": {
+    "id": "nafpaktos",
+    "name": "Ξενία Ναυπάκτου «Ευδοκία»",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Αιτωλοακαρνανία",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1966,
+    "architect": "Παναγής Μανουηλίδης",
+    "status": "Άλλη χρήση",
+    "kaek": "011380233006/0/0",
+    "url": "https://xenia.papadeas.gr/#nafpaktos"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "nafplia-palace",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.79408,
+     37.56419
+    ]
+   },
+   "properties": {
+    "id": "nafplia-palace",
+    "name": "Ναύπλια Παλάς (Ξενία Ναυπλίου III)",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Αργολίδα",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1970,
+    "architect": "Θύμιος Παπαγιάννης και Συνεργάτες",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "020490620001/0/0",
+    "url": "https://xenia.papadeas.gr/#nafplia-palace"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "amphitryon",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.794109,
+     37.56585
+    ]
+   },
+   "properties": {
+    "id": "amphitryon",
+    "name": "Ξενία Ναυπλίου I «Αμφιτρύων»",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Αργολίδα",
+    "address": "Ναύπλιο",
+    "position": "επιβεβαιωμένη",
+    "year": 1951,
+    "architect": "Κλ. Κραντονέλλης",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "020490102001/0/0",
+    "url": "https://xenia.papadeas.gr/#amphitryon"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "akronafplia",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.7992,
+     37.5639
+    ]
+   },
+   "properties": {
+    "id": "akronafplia",
+    "name": "Ξενία Ναυπλίου II, Ακροναυπλία",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Αργολίδα",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1958,
+    "architect": "Ιωάννης Β. Τριανταφυλλίδης",
+    "status": "Κλειστό ή εγκαταλελειμμένο",
+    "kaek": "020490620004/0/0",
+    "url": "https://xenia.papadeas.gr/#akronafplia"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "xanthi",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.889349,
+     41.143502
+    ]
+   },
+   "properties": {
+    "id": "xanthi",
+    "name": "Ξενία Ξάνθης",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Ξάνθη",
+    "address": "Δίπλα στο πάρκο Λιμνίου, Ξάνθη",
+    "position": "επιβεβαιωμένη",
+    "year": 1964,
+    "architect": "Γιώργος Νικολετόπουλος",
+    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+    "kaek": "370261639002/0/0",
+    "url": "https://xenia.papadeas.gr/#xanthi"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "delos-xenonas",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2683,
+     37.401
+    ]
+   },
+   "properties": {
+    "id": "delos-xenonas",
+    "name": "Ξενώνας Ξενία Δήλου",
+    "category": "Ξενία",
+    "type": "ξενώνας",
+    "region": "Κυκλάδες",
+    "address": "",
+    "position": "κατά προσέγγιση",
+    "year": 1977,
+    "architect": "Άρης Κωνσταντινίδης",
+    "status": "Δεν φαίνεται να χτίστηκε",
+    "kaek": "",
+    "url": "https://xenia.papadeas.gr/#delos-xenonas"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "epidaurus-xenones",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.077384,
+     37.595358
+    ]
+   },
+   "properties": {
+    "id": "epidaurus-xenones",
+    "name": "Ξενώνες Ξενία Επιδαύρου",
+    "category": "Ξενία",
+    "type": "ξενώνας",
+    "region": "Αργολίδα",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1960,
+    "architect": "Άρης Κωνσταντινίδης",
+    "status": "Άλλη χρήση",
+    "kaek": "020132004121/0/0",
+    "url": "https://xenia.papadeas.gr/#epidaurus-xenones"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "olympia-1",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.62436,
+     37.64188
+    ]
+   },
+   "properties": {
+    "id": "olympia-1",
+    "name": "Ξενία Ολυμπίας I",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Ηλεία",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1963,
+    "architect": "Άρης Κωνσταντινίδης",
+    "status": "Άλλη χρήση",
+    "kaek": "150320104001/0/0",
+    "url": "https://xenia.papadeas.gr/#olympia-1"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "olympia-2",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.625193,
+     37.652175
+    ]
+   },
+   "properties": {
+    "id": "olympia-2",
+    "name": "Ξενία Ολυμπίας II",
+    "category": "Ξενία",
+    "type": "μοτέλ",
+    "region": "Ηλεία",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1966,
+    "architect": "Άρης Κωνσταντινίδης",
+    "status": "Άλλη χρήση",
+    "kaek": "150320150003/0/0",
+    "url": "https://xenia.papadeas.gr/#olympia-2"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osios-loukas",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.746376,
+     38.395299
+    ]
+   },
+   "properties": {
+    "id": "osios-loukas",
+    "name": "Ξενώνας Οσίου Λουκά",
+    "category": "Ξενία",
+    "type": "ξενώνας",
+    "region": "Βοιωτία",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1955,
+    "architect": "",
+    "status": "Δεν επιβεβαιώθηκε",
+    "kaek": "070671502076/0/0",
+    "url": "https://xenia.papadeas.gr/#osios-loukas"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ouranoupoli",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.979334,
+     40.329175
+    ]
+   },
+   "properties": {
+    "id": "ouranoupoli",
+    "name": "Ξενία Ουρανούπολης",
+    "category": "Ξενία",
+    "type": "μοτέλ",
+    "region": "Χαλκιδική",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1959,
+    "architect": "Περικλής Σακελλάριος",
+    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+    "kaek": "490500412006/0/0",
+    "url": "https://xenia.papadeas.gr/#ouranoupoli"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "palaiokastritsa",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.703468,
+     39.672475
+    ]
+   },
+   "properties": {
+    "id": "palaiokastritsa",
+    "name": "Περίπτερο Παλαιοκαστρίτσας",
+    "category": "Περίπτερο",
+    "type": "τουριστικό περίπτερο",
+    "region": "Κέρκυρα",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1960,
+    "architect": "Α. Κουστωδάκης (πιθανώς), Ι. Κόλλας (πιθανώς)",
+    "status": "Δεν επιβεβαιώθηκε",
+    "kaek": "",
+    "url": "https://xenia.papadeas.gr/#palaiokastritsa"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "paliouri",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.676716,
+     39.959019
+    ]
+   },
+   "properties": {
+    "id": "paliouri",
+    "name": "Ξενία Παλιουρίου",
+    "category": "Ξενία",
+    "type": "μοτέλ",
+    "region": "Χαλκιδική",
+    "address": "Παλιούρι, Κασσάνδρα Χαλκιδικής",
+    "position": "επιβεβαιωμένη",
+    "year": 1962,
+    "architect": "Άρης Κωνσταντινίδης",
+    "status": "Κλειστό ή εγκαταλελειμμένο",
+    "kaek": "490540306015/0/0",
+    "url": "https://xenia.papadeas.gr/#paliouri"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "parga",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.40498,
+     39.28334
+    ]
+   },
+   "properties": {
+    "id": "parga",
+    "name": "Ξενία Πάργας",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Πρέβεζα",
+    "address": "Παραλία Κρυονερίου, Πάργα",
+    "position": "επιβεβαιωμένη",
+    "year": 1960,
+    "architect": "Αλίκη Στάρα, Έφη Τσαρμακλή",
+    "status": "Δεν επιβεβαιώθηκε",
+    "kaek": "400470268004/0/0",
+    "url": "https://xenia.papadeas.gr/#parga"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "parnitha",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.71864,
+     38.14867
+    ]
+   },
+   "properties": {
+    "id": "parnitha",
+    "name": "Ξενία Πάρνηθας, πρώην σανατόριο",
+    "category": "Ξενία",
+    "type": "συναφές",
+    "region": "Αττική",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1960,
+    "architect": "Ι. Αντωνιάδης",
+    "status": "Κλειστό ή εγκαταλελειμμένο",
+    "kaek": "050287122107/0/0",
+    "url": "https://xenia.papadeas.gr/#parnitha"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "paros",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.143343,
+     37.080355
+    ]
+   },
+   "properties": {
+    "id": "paros",
+    "name": "Ξενία Πάρου «Μέλτεμι»",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Κυκλάδες",
+    "address": "Παροικιά, Πάρος",
+    "position": "επιβεβαιωμένη",
+    "year": 1955,
+    "architect": "Κωνσταντίνος Καψαμπέλης",
+    "status": "Άλλη χρήση",
+    "kaek": "290943834014/0/0",
+    "url": "https://xenia.papadeas.gr/#paros"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "patmos",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.5612,
+     37.30412
+    ]
+   },
+   "properties": {
+    "id": "patmos",
+    "name": "Ξενία Πάτμου, Γροίκος",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Δωδεκάνησα",
+    "address": "Κόλπος Γροίκου, Πάτμος",
+    "position": "επιβεβαιωμένη",
+    "year": 1960,
+    "architect": "Μίλτος Δάλλας",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "100600239001/0/0",
+    "url": "https://xenia.papadeas.gr/#patmos"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "platamonas",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.602781,
+     40.000068
+    ]
+   },
+   "properties": {
+    "id": "platamonas",
+    "name": "Ξενία Πλαταμώνα",
+    "category": "Ξενία",
+    "type": "οδικός σταθμός",
+    "region": "Πιερία",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1960,
+    "architect": "Φίλιππος Βώκος",
+    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+    "kaek": "390450702041/0/0",
+    "url": "https://xenia.papadeas.gr/#platamonas"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "poros",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.445317,
+     37.507978
+    ]
+   },
+   "properties": {
+    "id": "poros",
+    "name": "Ξενία Πόρου, Νεώριο",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Αττική",
+    "address": "Νεώριο, Πόρος",
+    "position": "επιβεβαιωμένη",
+    "year": 1964,
+    "architect": "Άρης Κωνσταντινίδης",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "051253301001/0/0",
+    "url": "https://xenia.papadeas.gr/#poros"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "portaria",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.99481,
+     39.38779
+    ]
+   },
+   "properties": {
+    "id": "portaria",
+    "name": "Ξενία Πορταριάς",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Μαγνησία",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1957,
+    "architect": "Κώστας Κιτσίκης",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "350650115017/0/0",
+    "url": "https://xenia.papadeas.gr/#portaria"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "pylos",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.694312,
+     36.913924
+    ]
+   },
+   "properties": {
+    "id": "pylos",
+    "name": "Ξενία Πύλου «Νέστωρ»",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Μεσσηνία",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1956,
+    "architect": "",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "362220107003/0/0",
+    "url": "https://xenia.papadeas.gr/#pylos"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "rethymno",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.48198,
+     35.36643
+    ]
+   },
+   "properties": {
+    "id": "rethymno",
+    "name": "Ξενία Ρεθύμνου",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Κρήτη",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1961,
+    "architect": "Αικατερίνη Διαλεισμά",
+    "status": "Άλλη χρήση",
+    "kaek": "411111011004/0/0",
+    "url": "https://xenia.papadeas.gr/#rethymno"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "samothrace",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.52842,
+     40.50362
+    ]
+   },
+   "properties": {
+    "id": "samothrace",
+    "name": "Ξενία Σαμοθράκης",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Έβρος",
+    "address": "Παλαιόπολη, Σαμοθράκη",
+    "position": "επιβεβαιωμένη",
+    "year": 1954,
+    "architect": "Stuart M. Shaw, Κ. Σπανός",
+    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+    "kaek": "110700415053/0/0",
+    "url": "https://xenia.papadeas.gr/#samothrace"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "samos",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.977341,
+     37.754146
+    ]
+   },
+   "properties": {
+    "id": "samos",
+    "name": "Ξενία Σάμου, Βαθύ",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Σάμος",
+    "address": "Πλατεία Σοφούλη, Βαθύ Σάμου",
+    "position": "επιβεβαιωμένη",
+    "year": 1958,
+    "architect": "Κώστας Σταμάτης",
+    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+    "kaek": "430401513001/0/0",
+    "url": "https://xenia.papadeas.gr/#samos"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "serres",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.5583,
+     41.09434
+    ]
+   },
+   "properties": {
+    "id": "serres",
+    "name": "Ξενία Σερρών «Χίλια Δένδρα»",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Σέρρες",
+    "address": "Αγίας Σοφίας, Σέρρες",
+    "position": "επιβεβαιωμένη",
+    "year": 1960,
+    "architect": "Κώστας Σταμάτης",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "441212726001/0/0",
+    "url": "https://xenia.papadeas.gr/#serres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "sifnos",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.725702,
+     36.928644
+    ]
+   },
+   "properties": {
+    "id": "sifnos",
+    "name": "Ξενία Σίφνου",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Κυκλάδες",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1961,
+    "architect": "Αλέξανδρος Παπαγεωργίου-Βενετάς",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "290181317012/0/0",
+    "url": "https://xenia.papadeas.gr/#sifnos"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "skiathos",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.3983,
+     39.147
+    ]
+   },
+   "properties": {
+    "id": "skiathos",
+    "name": "Ξενία Σκιάθου, Κουκουναριές",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Μαγνησία",
+    "address": "Κουκουναριές, Σκιάθος",
+    "position": "επιβεβαιωμένη",
+    "year": 1963,
+    "architect": "Γιώργος Νικολετόπουλος",
+    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+    "kaek": "350712401044/0/0, 350712401039/0/0, 350712401004/0/0",
+    "url": "https://xenia.papadeas.gr/#skiathos"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "skopelos",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.7294,
+     39.1205
+    ]
+   },
+   "properties": {
+    "id": "skopelos",
+    "name": "Ξενία Σκοπέλου",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Μαγνησία",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1961,
+    "architect": "Φίλιππος Βώκος",
+    "status": "Άλλη χρήση",
+    "kaek": "350720411001/0/0",
+    "url": "https://xenia.papadeas.gr/#skopelos"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "skyros",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.570632,
+     38.910893
+    ]
+   },
+   "properties": {
+    "id": "skyros",
+    "name": "Ξενία Σκύρου «Θέτις»",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Εύβοια",
+    "address": "Μώλος, Σκύρος",
+    "position": "επιβεβαιωμένη",
+    "year": 1955,
+    "architect": "Κωνσταντίνος Δοξιάδης, Αρθούρος Σκέπερς",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "121474321016/0/0",
+    "url": "https://xenia.papadeas.gr/#skyros"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "sparta",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.43462,
+     37.07508
+    ]
+   },
+   "properties": {
+    "id": "sparta",
+    "name": "Ξενία Σπάρτης",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Λακωνία",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1958,
+    "architect": "Χρ. Μπουγάτσος",
+    "status": "Κλειστό ή εγκαταλελειμμένο",
+    "kaek": "301341513057/0/0",
+    "url": "https://xenia.papadeas.gr/#sparta"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "spetses",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.139213,
+     37.274643
+    ]
+   },
+   "properties": {
+    "id": "spetses",
+    "name": "Ξενία Σπετσών, Λιγονέρι",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Αττική",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1960,
+    "architect": "Φίλιππος Βώκος",
+    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+    "kaek": "051342903001/0/0",
+    "url": "https://xenia.papadeas.gr/#spetses"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "stageira",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.74879,
+     40.52876
+    ]
+   },
+   "properties": {
+    "id": "stageira",
+    "name": "Περίπτερο Σταγείρων",
+    "category": "Περίπτερο",
+    "type": "τουριστικό περίπτερο",
+    "region": "Χαλκιδική",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1962,
+    "architect": "Ηλίας Ηλιάδης",
+    "status": "Άλλη χρήση",
+    "kaek": "490650304290/0/0",
+    "url": "https://xenia.papadeas.gr/#stageira"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "syros",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.94551,
+     37.44277
+    ]
+   },
+   "properties": {
+    "id": "syros",
+    "name": "Ξενία Σύρου «Ερμής»",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Κυκλάδες",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1956,
+    "architect": "Κωνσταντίνος Γεωργιάδης",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "290452005021/0/0",
+    "url": "https://xenia.papadeas.gr/#syros"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tsagkarada",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.176271,
+     39.384842
+    ]
+   },
+   "properties": {
+    "id": "tsagkarada",
+    "name": "Ξενία Τσαγκαράδας",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Μαγνησία",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1957,
+    "architect": "Χαράλαμπος Σφαέλλος",
+    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+    "kaek": "350780403030/0/0",
+    "url": "https://xenia.papadeas.gr/#tsagkarada"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "hydra",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.46558,
+     37.34842
+    ]
+   },
+   "properties": {
+    "id": "hydra",
+    "name": "Ξενία Ύδρας",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Αττική",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1958,
+    "architect": "Αικατερίνη Διαλεισμά (πιθανώς)",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "051403625001/0/0",
+    "url": "https://xenia.papadeas.gr/#hydra"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ypati",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.27451,
+     38.89739
+    ]
+   },
+   "properties": {
+    "id": "ypati",
+    "name": "Ξενία Υπάτης",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Φθιώτιδα",
+    "address": "Λουτρά Υπάτης",
+    "position": "επιβεβαιωμένη",
+    "year": 1956,
+    "architect": "Χαράλαμπος Σφαέλλος",
+    "status": "Κλειστό ή εγκαταλελειμμένο",
+    "kaek": "460920143001/0/0",
+    "url": "https://xenia.papadeas.gr/#ypati"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "phaistos",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.81343,
+     35.05189
+    ]
+   },
+   "properties": {
+    "id": "phaistos",
+    "name": "Περίπτερο Φαιστού",
+    "category": "Περίπτερο",
+    "type": "τουριστικό περίπτερο",
+    "region": "Κρήτη",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1954,
+    "architect": "",
+    "status": "Δεν επιβεβαιώθηκε",
+    "kaek": "170730510193/0/0",
+    "url": "https://xenia.papadeas.gr/#phaistos"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "florina",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.40908,
+     40.77658
+    ]
+   },
+   "properties": {
+    "id": "florina",
+    "name": "Ξενία Φλώρινας",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Φλώρινα",
+    "address": "Λόφος Αγίου Παντελεήμονα, Φλώρινα",
+    "position": "επιβεβαιωμένη",
+    "year": 1958,
+    "architect": "Γιώργος Νικολετόπουλος",
+    "status": "Λειτουργεί ως ξενοδοχείο",
+    "kaek": "470893612020/0/0",
+    "url": "https://xenia.papadeas.gr/#florina"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "chania",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.014015,
+     35.518199
+    ]
+   },
+   "properties": {
+    "id": "chania",
+    "name": "Ξενία Χανίων",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Κρήτη",
+    "address": "Πλατεία Ξενίας, Φρούριο Χανίων",
+    "position": "επιβεβαιωμένη",
+    "year": 1961,
+    "architect": "Ι. Τζομπανάκης, Σάββας Κουντούρης",
+    "status": "Κατεδαφισμένο ή βυθισμένο",
+    "kaek": "501500713001/0/0",
+    "url": "https://xenia.papadeas.gr/#chania"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "chios",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.143116,
+     38.363074
+    ]
+   },
+   "properties": {
+    "id": "chios",
+    "name": "Ξενία Χίου",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Χίος",
+    "address": "Παραλία Χίου",
+    "position": "επιβεβαιωμένη",
+    "year": 1958,
+    "architect": "Κώστας Σταμάτης",
+    "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+    "kaek": "510401425013/0/0",
+    "url": "https://xenia.papadeas.gr/#chios"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "psychro",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.447205,
+     35.164641
+    ]
+   },
+   "properties": {
+    "id": "psychro",
+    "name": "Περίπτερο Ψυχρού",
+    "category": "Περίπτερο",
+    "type": "τουριστικό περίπτερο",
+    "region": "Λασίθι",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1961,
+    "architect": "Τεχνικό Γραφείο Ηρακλείου Ε. Περράκη",
+    "status": "Κλειστό ή εγκαταλελειμμένο",
+    "kaek": "320870121344/0/0",
+    "url": "https://xenia.papadeas.gr/#psychro"
+   }
+  }
+ ]
+}
