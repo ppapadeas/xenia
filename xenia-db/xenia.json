@@ -585,6 +585,36 @@
    "kind": "επίσημο",
    "date": ""
   },
+  "ELV": {
+   "title": "Elivi Hotels, About us",
+   "url": "https://www.elivihotels.com/about-us/",
+   "kind": "άλλο",
+   "date": "2026-12-28"
+  },
+  "HNK": {
+   "title": "Hania.news, Σχολή Τουρισμού στο Κοκκίνη Χάνι",
+   "url": "https://hania.news/2025/09/16/654773/",
+   "kind": "άλλο",
+   "date": "2025-09-16"
+  },
+  "IRK": {
+   "title": "Iraklionews, Στην απόλυτη παρακμή η Σχολή Τουριστικών Επαγγελμάτων στο Κοκκίνη Χάνι",
+   "url": "https://iraklionews.gr/263106-stin-apolyti-parakmi-i-scholi-toyristikon-epaggelmaton-sto-kokkini-chani-oi-eikones-miloyn-apo-mones-toys-pics/",
+   "kind": "άλλο",
+   "date": "2024-06-15"
+  },
+  "ELC": {
+   "title": "Capital.gr, Ποια είναι η νέα μεγάλη τουριστική επένδυση στη Σκιάθο",
+   "url": "https://www.capital.gr/epixeiriseis/3574502/poia-einai-i-nea-megali-touristiki-ependusi-sti-skiatho/",
+   "kind": "άλλο",
+   "date": ""
+  },
+  "ELM": {
+   "title": "Mononews, Η αναγέννηση του Ξενία Σκιάθου",
+   "url": "https://www.mononews.gr/business/nathanailidis-elivi-i-anagennisi-tou-xenia-skiathou-ke-i-nea-ependisi-sta-ktimata-goulandri",
+   "kind": "άλλο",
+   "date": ""
+  },
   "RMA": {
    "title": "Royal Marmin Arachova, σελίδα του ξενοδοχείου",
    "url": "https://www.royalmarminarachova.gr/the-hotel",
@@ -14912,8 +14942,8 @@
    "name": "Ξενία Σκιάθου, Κουκουναριές",
    "region": "Μαγνησία",
    "type": "ξενοδοχείο",
-   "status_key": "P",
-   "status": "Σε έργα, μίσθωση ή σχεδιασμό",
+   "status_key": "H",
+   "status": "Λειτουργεί ως ξενοδοχείο",
    "lat": 39.147,
    "lon": 23.3983,
    "position_check": "ταυτισμένο κτίριο",
@@ -14928,6 +14958,13 @@
      }
     ],
     "status": [
+     {
+      "value": "Ξενοδοχείο σε λειτουργία, Elivi Xenia, στο συγκρότημα Elivi Skiathos",
+      "category": "H",
+      "source": "ELV",
+      "as_of": "2026-12-28",
+      "check": "διαβάστηκε"
+     },
      {
       "value": "Σχέδιο τουριστικού χωριού. Περιβαλλοντική μελέτη εγκεκριμένη το 2023",
       "category": "P",
@@ -14991,6 +15028,35 @@
      {
       "value": "Κουκουναριές, Σκιάθος",
       "source": "GF",
+      "check": "διαβάστηκε"
+     }
+    ],
+    "d_open": [
+     {
+      "value": "2018, ως Elivi Skiathos",
+      "source": "ELC",
+      "note": "Επαναλειτουργία",
+      "check": "διαβάστηκε"
+     }
+    ],
+    "name_now": [
+     {
+      "value": "Elivi Xenia, Elivi Skiathos",
+      "source": "ELM",
+      "check": "διαβάστηκε"
+     }
+    ],
+    "history": [
+     {
+      "value": "Το 1960 το έργο είχε ανατεθεί αρχικά στον Παύλο Μιχαλέα",
+      "source": "M12",
+      "as_of": "2012",
+      "note": "Κατάλογος έργων, σ. 253-262",
+      "check": "διαβάστηκε"
+     },
+     {
+      "value": "Το κτίριο ανακαινίστηκε και λειτουργεί με 32 δωμάτια. Στην έκταση προστέθηκαν 68 bungalows.",
+      "source": "ELM",
       "check": "διαβάστηκε"
      }
     ],
@@ -15075,15 +15141,6 @@
       "check": "διαβάστηκε"
      }
     ],
-    "history": [
-     {
-      "value": "Το 1960 το έργο είχε ανατεθεί αρχικά στον Παύλο Μιχαλέα",
-      "source": "M12",
-      "as_of": "2012",
-      "note": "Κατάλογος έργων, σ. 253-262",
-      "check": "διαβάστηκε"
-     }
-    ],
     "eot_cat": [
      {
       "value": "Ξενοδοχείο Ξενία",
@@ -15149,8 +15206,8 @@
      }
     ]
    },
-   "use_now": "καμία",
-   "phase_now": "μόνο σχέδιο ή μελέτη",
+   "use_now": "ξενοδοχείο",
+   "phase_now": "λειτουργεί",
    "owner_kind": "κράτος",
    "confirmed": true,
    "media": [
@@ -20279,8 +20336,8 @@
    "name": "Ξενία Ήλιος Κοκκίνη Χάνι",
    "region": "Κρήτη",
    "type": "συναφές",
-   "status_key": "A",
-   "status": "Άλλη χρήση",
+   "status_key": "C",
+   "status": "Κλειστό ή εγκαταλελειμμένο",
    "lat": 35.33092,
    "lon": 25.26576,
    "position_check": "ταυτισμένο κτίριο",
@@ -20288,10 +20345,25 @@
    "fields": {
     "status": [
      {
-      "value": "Στεγάζει σχολή τουριστικής εκπαίδευσης. Προβλέπεται διαγωνισμός μετά την Ανάβυσσο",
-      "category": "A",
+      "value": "Προβλέπεται διαγωνισμός μετά την Ανάβυσσο",
+      "category": "C",
       "source": "TB",
       "as_of": "2026-12-15",
+      "check": "διαβάστηκε"
+     },
+     {
+      "value": "Κλειστό και εγκαταλελειμμένο. Σχεδιάζεται διαγωνισμός για μακροχρόνια μίσθωση",
+      "category": "C",
+      "source": "HNK",
+      "as_of": "2025-09-16",
+      "check": "διαβάστηκε"
+     }
+    ],
+    "history": [
+     {
+      "value": "Στέγαζε σχολή τουριστικών επαγγελμάτων, που έκλεισε. Έμεινε έρημο μετά τον σεισμό.",
+      "source": "IRK",
+      "as_of": "2024-06-15",
       "check": "διαβάστηκε"
      }
     ],
@@ -20333,8 +20405,8 @@
      }
     ]
    },
-   "use_now": "εκπαίδευση",
-   "phase_now": "λειτουργεί",
+   "use_now": "καμία",
+   "phase_now": "μόνο σχέδιο ή μελέτη",
    "owner_kind": "άγνωστος",
    "confirmed": true,
    "media": []
