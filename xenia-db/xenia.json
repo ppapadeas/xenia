@@ -597,6 +597,18 @@
    "kind": "άλλο",
    "date": "2025-09-16"
   },
+  "IEF": {
+   "title": "iefimerida, Το ιστορικό ξενοδοχείο «Ξένιος Ζευς», του Άρη Κωνσταντινίδη, στην Αρχαία Ολυμπία παίρνει ξανά ζωή",
+   "url": "https://www.iefimerida.gr/politismos/xenia-stin-arhaia-olympia-kentro-politismoy",
+   "kind": "άλλο",
+   "date": "2022-02-24"
+  },
+  "OTX": {
+   "title": "Omorfa Taxidia, Πότε θα αξιοποιηθεί το Xenia Ήλιος στην Περαία",
+   "url": "https://omorfataxidia.gr/gnomi-apopsi/pote-tha-axiopoiithei-to-xenia-ilios-stin-peraia-tis-thessalonikis/",
+   "kind": "άλλο",
+   "date": "2024-04-27"
+  },
   "IRK": {
    "title": "Iraklionews, Στην απόλυτη παρακμή η Σχολή Τουριστικών Επαγγελμάτων στο Κοκκίνη Χάνι",
    "url": "https://iraklionews.gr/263106-stin-apolyti-parakmi-i-scholi-toyristikon-epaggelmaton-sto-kokkini-chani-oi-eikones-miloyn-apo-mones-toys-pics/",
@@ -8613,10 +8625,17 @@
     ],
     "status": [
      {
-      "value": "Στη θέση λειτουργεί το ξενοδοχείο Ionion Star. Δεν είναι βέβαιο ότι σώζεται το κτίριο του ΕΟΤ",
+      "value": "Ξενοδοχείο σε λειτουργία, Ionion Star, στο κτίριο του ΕΟΤ",
+      "category": "H",
+      "source": "Έλεγχος: Π. Παπαδέας",
+      "as_of": "2026-12-28",
+      "check": "έλεγχος μηχανικού"
+     },
+     {
+      "value": "Στη θέση λειτουργεί το ξενοδοχείο Ionion Star",
       "category": "H",
       "source": "GLE",
-      "note": "Καταχώριση σε τουριστικό οδηγό, χωρίς ημερομηνία ενημέρωσης. Η ταύτιση από τον κύριο (ΤΑΟΛ). Ο οδηγός δίνει κατασκευή 1983: δεν είναι βέβαιο ότι σώζεται το κτίριο του ΕΟΤ",
+      "note": "Καταχώριση σε τουριστικό οδηγό, χωρίς ημερομηνία ενημέρωσης. Η ταύτιση από τον κύριο (ΤΑΟΛ). Ο οδηγός δίνει κατασκευή 1983",
       "check": "διαβάστηκε"
      }
     ],
@@ -11640,6 +11659,15 @@
      "url": "https://www.benaki.org/index.php?option=com_collectionitems&view=collectionitem&id=147263&lang=el",
      "rights": "Χωρίς άδεια αναδημοσίευσης, μόνο σύνδεσμος",
      "source": "BM"
+    },
+    {
+     "kind": "φωτογραφία: η πτέρυγα των δωματίων, εγκαταλελειμμένη",
+     "creator": "",
+     "holder": "iefimerida",
+     "date": "",
+     "url": "https://www.iefimerida.gr/politismos/xenia-stin-arhaia-olympia-kentro-politismoy",
+     "rights": "Δεν αναφέρεται άδεια, μόνο σύνδεσμος",
+     "source": "IEF"
     }
    ]
   },
@@ -20254,8 +20282,8 @@
    "name": "Ξενία Ήλιος Περαίας",
    "region": "Θεσσαλονίκη",
    "type": "συναφές",
-   "status_key": "A",
-   "status": "Άλλη χρήση",
+   "status_key": "C",
+   "status": "Κλειστό ή εγκαταλελειμμένο",
    "lat": 40.51149,
    "lon": 22.93308,
    "position_check": "ταυτισμένο κτίριο",
@@ -20263,10 +20291,24 @@
    "fields": {
     "status": [
      {
-      "value": "Στεγάζει σχολή τουριστικής εκπαίδευσης. Προβλέπεται διαγωνισμός μετά την Ανάβυσσο",
-      "category": "A",
+      "value": "Το ξενοδοχείο είναι άδειο. Η σχολή τουρισμού στεγάζεται στο διπλανό κτίριο",
+      "category": "C",
+      "source": "Έλεγχος: Π. Παπαδέας",
+      "as_of": "2026-12-28",
+      "check": "έλεγχος μηχανικού"
+     },
+     {
+      "value": "Προβλέπεται διαγωνισμός μετά την Ανάβυσσο",
+      "category": "C",
       "source": "TB",
       "as_of": "2026-12-15",
+      "check": "διαβάστηκε"
+     },
+     {
+      "value": "Το ξενοδοχείο είναι άδειο από το 2013. Η σχολή τουρισμού στεγάζεται στο διπλανό κτίριο",
+      "category": "C",
+      "source": "OTX",
+      "as_of": "2024-04-27",
       "check": "διαβάστηκε"
      }
     ],
@@ -20325,8 +20367,8 @@
      }
     ]
    },
-   "use_now": "εκπαίδευση",
-   "phase_now": "λειτουργεί",
+   "use_now": "καμία",
+   "phase_now": "μόνο σχέδιο ή μελέτη",
    "owner_kind": "κράτος",
    "confirmed": true,
    "media": []
