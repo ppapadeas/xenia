@@ -78,6 +78,7 @@ export default {
     if (!path || path.endsWith('/')) path += 'index.html';
     if (!(Date.now() - seen < 30000)) { manifest = await env.SITE.get('manifest', { type: 'json', cacheTtl: 60 }) || {}; seen = Date.now(); }
     const hash = Object.hasOwn(manifest, path) && manifest[path];
+    if (!hash && Object.hasOwn(manifest, path + '/index.html')) return new Response(null, { status: 301, headers: { ...HEADERS, location: `${HOST}/${path}/${url.search}`, 'cache-control': 'public, max-age=3600' } });
     if (!hash) return text('Δεν βρέθηκε.', 404);
     const headers = {
       ...HEADERS, etag: `"${hash}"`, 'cache-control': `public, max-age=${path.startsWith('photos/') ? 86400 : 60}`,
