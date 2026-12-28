@@ -1,5 +1,5 @@
 """Χτίζει το site από τη βάση. Εκτέλεση: python3 build.py [φάκελος εξόδου]"""
-import json,re,sys,math,pathlib,collections
+import json,re,sys,math,pathlib,collections,html,shutil,subprocess
 H=pathlib.Path(__file__).resolve().parent
 DB=json.loads((H.parent/'xenia-db'/'xenia.json').read_text()) if (H.parent/'xenia-db').exists() else json.load(open('/mnt/project-files/xenia-db/xenia.json'))
 OUT=pathlib.Path(sys.argv[1]) if len(sys.argv)>1 else H
@@ -101,11 +101,11 @@ for b in ALL:
         if b.get(v): o[k]=b[v]
     if b['id'] in PV: o['pv']=1
     if PH.get(b['id']):
-        small=lambda p,d:re.sub(r'^photos/(.+)\.\w+$',rf'photos/{d}/\1.webp',p)
+        small=lambda p,d:re.sub(r'^photos/(.+)\.\w+$',rf'/photos/{d}/\1.webp',p)
         o['ph']=[{**p,'file':small(p['file'],'m'),'s':small(p['file'],'s')} for p in PH[b['id']]]
         for p in o['ph']:
             if p.get('shows','').startswith('Σελίδα περιοδικού'): p['pg']=1
-        o['ph'].sort(key=lambda p:(p.get('pg',0),p['file']!=f"photos/m/{COVER.get(b['id'])}.webp"))
+        o['ph'].sort(key=lambda p:(p.get('pg',0),p['file']!=f"/photos/m/{COVER.get(b['id'])}.webp"))
     if b['lat']:
         o['ll']=[b['lat'],b['lon']]
         o['xy']=[round((b['lon']-19.25)*math.cos(math.radians(38.3))*1e4/W,2),round((41.9-b['lat'])*1e4/Hh,2)]
@@ -121,13 +121,16 @@ arch=sorted(((max(names[s],key=len),s,n) for s,n in nb.items() if n>1 and s!='Ε
 use=collections.Counter(s for b in ALL for s in {c.get('source') for cl in b['fields'].values() for c in cl}|{m.get('source') for m in b['media']} if s)
 cited=lambda L:{c.get('source') for b in L for cl in b['fields'].values() for c in cl}|{m.get('source') for b in L for m in b['media']}
 OFF=cited(DB.get('pavilions',[]))-cited(ALL)   # πηγές μόνο για όσα περίπτερα δεν φαίνονται
-meta=dict(per=FULL,updated=DB['updated'],fields=DB['fields'],sources={k:{**v,'n':use[k]} for k,v in DB['sources'].items() if k not in OFF},bib=DB['bibliography'],arch=arch,coast=json.loads((H/'coast.json').read_text()),url=json.loads((H/'site.json').read_text())['url'],issues=json.loads((H/'site.json').read_text()).get('issues',''))
-(OUT/'meta.json').write_text(json.dumps(meta,ensure_ascii=False,indent=0))
 site=json.loads((H/'site.json').read_text())
+meta=dict(name=site['name'],logo=site['logo'],per=FULL,updated=DB['updated'],fields=DB['fields'],sources={k:{**v,'n':use[k]} for k,v in DB['sources'].items() if k not in OFF},bib=DB['bibliography'],arch=arch,coast=json.loads((H/'coast.json').read_text()),url=site['url'],issues=site.get('issues',''))
+(OUT/'meta.json').write_text(json.dumps(meta,ensure_ascii=False,indent=0))
 page=(H/'template.html').read_text().replace('<!--ART-->',(H/'art.svg').read_text())
 canon=f'<link rel="canonical" href="{site["url"]}">' if site['url'] else ''
-for k,v in {'{{NAME}}':site['name'],'{{N}}':str(len(out)-len(PV)),'{{LOGO}}':site['logo'],'{{URL}}':site['url'],'{{CANONICAL}}':canon}.items(): page=page.replace(k,v)
+for k,v in {'{{NAME}}':site['name'],'{{N}}':str(len(out)-len(PV)),'{{LOGO}}':site['logo'],'{{URL}}':site['url'],'{{CANONICAL}}':canon,'{{IDS}}':json.dumps([o['id'] for o in out],separators=(',',':')),'{{LINKS}}':''.join(f'<li><a href="/{o["id"]}/">{html.escape(o["name"])}</a></li>' for o in out)}.items(): page=page.replace(k,v)
 (OUT/'index.html').write_text(page)
+if OUT!=H:
+    for f in ('site.css','app.js','ktirio.js'): shutil.copyfile(H/f,OUT/f)
 print(len(out)-len(PV),'Ξενία',len(PV),'περίπτερα',arch[:4],DB['updated'])
 sys.path.insert(0,str(H));import export
 print(export.write(OUT,out,site['name'],site['url'],DB['updated']),'θέσεις στα xenia.csv, xenia.kml, xenia.geojson')
+subprocess.run(['node',str(H/'prerender.js'),str(OUT)],check=True)   # μία έτοιμη σελίδα για κάθε κτίριο

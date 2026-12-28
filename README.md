@@ -30,12 +30,12 @@
 
 <table>
   <tr>
-    <td width="50%"><a href="https://xenia.papadeas.gr/#platamonas"><img src="docs/ktirio.webp" alt="Η σελίδα του Ξενία Πλαταμώνα"></a><br><b>Σελίδα για κάθε κτίριο</b><br>Ιστορικό, συντελεστές, φωτογραφίες, θέση και πηγές.</td>
+    <td width="50%"><a href="https://xenia.papadeas.gr/platamonas/"><img src="docs/ktirio.webp" alt="Η σελίδα του Ξενία Πλαταμώνα"></a><br><b>Σελίδα για κάθε κτίριο</b><br>Ιστορικό, συντελεστές, φωτογραφίες, θέση και πηγές.</td>
     <td width="50%"><a href="https://xenia.papadeas.gr/#simera"><img src="docs/simera.webp" alt="Η σελίδα «Τι είναι σήμερα», με ένα τετράγωνο για κάθε κτίριο"></a><br><b>Τι είναι σήμερα</b><br>Πόσα λειτουργούν, πόσα μένουν κλειστά και σε ποιον ανήκουν.</td>
   </tr>
   <tr>
     <td width="50%"><a href="https://xenia.papadeas.gr/#lista"><img src="docs/lista.webp" alt="Η λίστα των κτιρίων ως πίνακας"></a><br><b>Λίστα με φίλτρα</b><br>Αναζήτηση ανά τόπο, αρχιτέκτονα, τύπο, έτος και χρήση.</td>
-    <td width="50%"><a href="https://xenia.papadeas.gr/#kalambaka"><img src="docs/kalambaka.webp" alt="Η σελίδα του Ξενία Καλαμπάκας"></a><br><b>Από το σχέδιο ως το ερείπιο</b><br>Παλιές και νέες εικόνες, με δημιουργό και προέλευση.</td>
+    <td width="50%"><a href="https://xenia.papadeas.gr/kalambaka/"><img src="docs/kalambaka.webp" alt="Η σελίδα του Ξενία Καλαμπάκας"></a><br><b>Από το σχέδιο ως το ερείπιο</b><br>Παλιές και νέες εικόνες, με δημιουργό και προέλευση.</td>
   </tr>
 </table>
 
@@ -67,7 +67,7 @@ for b in db["buildings"]:
 
 ## Τρέξε το τοπικά
 
-Χρειάζεται μόνο Python 3, χωρίς άλλα πακέτα.
+Χρειάζεται Python 3 και Node, χωρίς άλλα πακέτα.
 
 ```sh
 git clone https://github.com/ppapadeas/xenia.git
@@ -103,6 +103,7 @@ python3 -m http.server -d public
 |---|---|
 | Κώδικας, εμφάνιση και εικονίδιο | [GNU AGPL 3.0 ή νεότερη](LICENSE) |
 | Βάση δεδομένων, αρχεία θέσεων και χάρτης (`xenia-db/` και τα `.json`, `.csv`, `.geojson`, `.kml` του `public/`) | [Open Database License 1.0](LICENSE-DATA) |
+| Γράμματα (`public/fonts/`) | [SIL Open Font License 1.1](public/fonts/OFL.txt) |
 | Φωτογραφίες και σχέδια (`public/photos/`) | **Δεν καλύπτονται από τις παραπάνω άδειες.** Ανήκουν στους δημιουργούς και στα αρχεία τους |
 
 - **Αναφορά για τα δεδομένα:** «Τα Ξενία της Ελλάδας, Π. Παπαδέας, xenia.papadeas.gr, ODbL 1.0». Μέρος των θέσεων και ο χάρτης προέρχονται από το OpenStreetMap: «© συνεισφέροντες OpenStreetMap, ODbL». Οι οικισμοί του χάρτη έχουν και στοιχεία GeoNames, CC BY 4.0.

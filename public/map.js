@@ -6,10 +6,10 @@ class XMap{
   const pts=new Map;let mv=0,last=0,vel=[0,0];
   el.addEventListener('pointerdown',e=>{if(e.button)return;pts.set(e.pointerId,[e.clientX,e.clientY]);if(pts.size==1)mv=0;vel=[0,0];this.stop()});
   addEventListener('pointermove',e=>{const p=pts.get(e.pointerId);if(!p)return;const n=[e.clientX,e.clientY],k=this.v.k;
-   if(pts.size==1){const dx=n[0]-p[0],dy=n[1]-p[1];mv+=Math.abs(dx)+Math.abs(dy);if(mv>5){el.classList.add('drag');this.v.x-=dx/k;this.v.y-=dy/k;vel=[dx,dy];last=performance.now()}}
+   if(pts.size==1){const dx=n[0]-p[0],dy=n[1]-p[1];if(this.py&&e.pointerType=='touch'&&mv<=5&&Math.abs(dy)>=Math.abs(dx))return;mv+=Math.abs(dx)+Math.abs(dy);if(mv>5){el.classList.add('drag');this.v.x-=dx/k;this.v.y-=dy/k;vel=[dx,dy];last=performance.now()}}
    else{const o=[...pts].find(([i])=>i!=e.pointerId)[1],a=Math.hypot(p[0]-o[0],p[1]-o[1]),b=Math.hypot(n[0]-o[0],n[1]-o[1]),r=el.getBoundingClientRect();mv=9;this.v.x-=(n[0]-p[0])/2/k;this.v.y-=(n[1]-p[1])/2/k;this.at((n[0]+o[0])/2-r.left,(n[1]+o[1])/2-r.top,b/(a||1))}
    pts.set(e.pointerId,n);this.draw()});
-  const up=e=>{if(!pts.delete(e.pointerId))return;el.classList.remove('drag');this.moved=mv>5;if(!pts.size&&mv>5&&!this.calm&&performance.now()-last<60){const f=()=>{vel=vel.map(v=>v*.92);this.v.x-=vel[0]/this.v.k;this.v.y-=vel[1]/this.v.k;this.draw();if(Math.hypot(...vel)>.4)this.raf=requestAnimationFrame(f)};this.raf=requestAnimationFrame(f)}};
+  const up=e=>{if(!pts.delete(e.pointerId))return;el.classList.remove('drag');this.moved=mv>5;if(!pts.size&&mv>5&&e.type=='pointerup'&&!this.calm&&performance.now()-last<60){const f=()=>{vel=vel.map(v=>v*.92);this.v.x-=vel[0]/this.v.k;this.v.y-=vel[1]/this.v.k;this.draw();if(Math.hypot(...vel)>.4)this.raf=requestAnimationFrame(f)};this.raf=requestAnimationFrame(f)}};
   addEventListener('pointerup',up);addEventListener('pointercancel',up);
   el.addEventListener('wheel',e=>{e.preventDefault();this.stop();const r=el.getBoundingClientRect();this.at(e.clientX-r.left,e.clientY-r.top,Math.exp(-e.deltaY*(e.deltaMode?.05:.0016)));this.draw()},{passive:false});
   el.addEventListener('dblclick',e=>{if(e.target.closest('.mk'))return;const r=el.getBoundingClientRect(),p=this.inv(e.clientX-r.left,e.clientY-r.top);this.fly(...p,this.v.k*2.2)});
@@ -25,6 +25,8 @@ class XMap{
   this.G={gr:path(g.gr),ot:path(g.ot),rip:g.rip.map(rip)};this.draw()}
  base(b){const C=400;this.R=b.r.map(ws=>{const m=new Map;for(const w of ws){let x=w[0]/10,y=w[1]/10,p,k;for(let i=2;i<w.length;i+=2){const q=(x/C|0)+','+(y/C|0);if(q!=k){k=q;if(!m.has(k))m.set(k,new Path2D);p=m.get(k);p.moveTo(x,y)}x+=w[i]/10;y+=w[i+1]/10;p.lineTo(x,y)}}return m});this.C=C;
   this.P=b.p.map(([t,x,y,n])=>({t,x:x/10,y:y/10,n}));this.draw()}
+ // Όταν φαίνεται όλη η Ελλάδα, το κατακόρυφο σύρσιμο με το δάχτυλο κυλά τη σελίδα. Με μεγέθυνση, μετακινεί τον χάρτη
+ over(y){if(y!==this.py){this.py=y;this.el.style.touchAction=y?'pan-y':''}}
  stop(){cancelAnimationFrame(this.raf);this.full=false}
  at(px,py,f){const v=this.v,k=Math.max(this.kmin*.8,Math.min(5,v.k*f)),p=this.inv(px,py);v.k=k;v.x=p[0]-(px-this.w/2)/k;v.y=p[1]-(py-this.h/2)/k}
  by(f){this.fly(this.v.x,this.v.y,Math.max(this.kmin*.8,this.v.k*f),350)}

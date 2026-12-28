@@ -11,7 +11,7 @@ def rows(out,url):
         yield o['st'],dict(id=o['id'],name=o['name'],category='Περίπτερο' if 'pv' in o else 'Ξενία',type=o['type'],region=o['region'],address=first('address'),lat=o['ll'][0],lon=o['ll'][1],
             position='επιβεβαιωμένη' if o['pos']=='ταυτισμένο κτίριο' else 'κατά προσέγγιση',year=o['y'] or None,architect=o['arch'],
             status='Δεν φαίνεται να χτίστηκε' if o.get('us')=='δεν χτίστηκε' else STATUS[o['st']],
-            kaek=', '.join(c['v'] for c in o['f'].get('kaek',[]) if not c.get('p')),url=f"{url}#{o['id']}")
+            kaek=', '.join(c['v'] for c in o['f'].get('kaek',[]) if not c.get('p')),url=f"{url}{o['id']}/")
 def write(folder,out,name,url,updated):
     R=list(rows(out,url));y,m,d=updated.split('-');day=f'{int(d)}/{int(m)}/{y}'
     note=f'{name}, {url}. Ενημέρωση: {day}. Επιμέλεια: Π. Παπαδέας. Περιέχει δεδομένα © συνεισφερόντων OpenStreetMap, ODbL. Για τα ΚΑΕΚ, πηγή δεδομένων: Ν.Π.Δ.Δ. ΕΛΛΗΝΙΚΟ ΚΤΗΜΑΤΟΛΟΓΙΟ.'
