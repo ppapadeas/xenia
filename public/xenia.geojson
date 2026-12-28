@@ -105,6 +105,31 @@
   },
   {
    "type": "Feature",
+   "id": "pileus",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.064222,
+     39.395944
+    ]
+   },
+   "properties": {
+    "id": "pileus",
+    "name": "Ξενοδοχείο «Πηλεύς», Χάνια Πηλίου",
+    "category": "Ξενία",
+    "type": "ξενοδοχείο",
+    "region": "Μαγνησία",
+    "address": "",
+    "position": "επιβεβαιωμένη",
+    "year": 1954,
+    "architect": "",
+    "status": "Δεν επιβεβαιώθηκε",
+    "kaek": "350300204001/0/0",
+    "url": "https://xenia.papadeas.gr/#pileus"
+   }
+  },
+  {
+   "type": "Feature",
    "id": "olympia-spap",
    "geometry": {
     "type": "Point",

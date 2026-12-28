@@ -189,7 +189,7 @@
 "url": "https://www.academia.edu/35271660",
 "kind": "έρευνα ή αρχείο",
 "date": "2012",
-"n": 92
+"n": 93
 },
 "J": {
 "title": "M. Moussa, Journal of Tourism Research, τ. 17",
@@ -560,7 +560,7 @@
 "url": "https://maps.ktimatologio.gr/",
 "kind": "επίσημο",
 "date": "2026-12-26",
-"n": 51
+"n": 52
 },
 "SY": {
 "title": "Συμβόλαιο του 1998 για το Ξενία Ανδρίτσαινας, αντίγραφο από τον Π. Παπαδέα",
@@ -658,6 +658,20 @@
 "url": "https://hania.news/2025/09/16/654773/",
 "kind": "άλλο",
 "date": "2025-09-16",
+"n": 1
+},
+"VDP": {
+"title": "Volosday, Ο Δήμος Βόλου αξιοποιεί την ακίνητη περιουσία του",
+"url": "https://www.volosday.gr/andreas-zervas-o-dimos-volou-axiopoiei-tin-akiniti-periousia-tou/",
+"kind": "άλλο",
+"date": "2022-10-18",
+"n": 1
+},
+"ETH": {
+"title": "e-thessalia, Ξενοδοχεία πωλούνται ή «βγαίνουν στο σφυρί»",
+"url": "https://e-thessalia.gr/xenodocheia-poloyntai-i-vgainoyn-sto-sfyri/",
+"kind": "άλλο",
+"date": "",
 "n": 1
 },
 "IEF": {
@@ -959,14 +973,14 @@
 "url": "",
 "kind": "μηχανικός",
 "date": "",
-"n": 98
+"n": 99
 },
 "Κτηματολογικό φύλλο, Ν.Π.Δ.Δ. Ελληνικό Κτηματολόγιο": {
 "title": "Κτηματολογικό φύλλο, Ν.Π.Δ.Δ. Ελληνικό Κτηματολόγιο",
 "url": "",
 "kind": "μηχανικός",
 "date": "",
-"n": 81
+"n": 82
 }
 },
 "bib": [
