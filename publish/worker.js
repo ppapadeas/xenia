@@ -15,6 +15,7 @@ const TYPES = {
   css: 'text/css; charset=utf-8', js: 'text/javascript; charset=utf-8',
   txt: 'text/plain; charset=utf-8', xml: 'application/xml; charset=utf-8',
   svg: 'image/svg+xml', jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png',
+  csv: 'text/csv; charset=utf-8', kml: 'application/vnd.google-earth.kml+xml', geojson: 'application/geo+json',
   webp: 'image/webp', avif: 'image/avif', ico: 'image/x-icon', woff2: 'font/woff2',
 };
 const HEADERS = {
@@ -82,6 +83,7 @@ export default {
       ...HEADERS, etag: `"${hash}"`, 'cache-control': `public, max-age=${path.startsWith('photos/') ? 86400 : 60}`,
       'content-type': TYPES[path.split('.').pop().toLowerCase()] || 'application/octet-stream',
     };
+    if (/\.(csv|kml|geojson)$/.test(path)) headers['access-control-allow-origin'] = '*'; // τα διαβάζουν και άλλοι χάρτες
     if ((request.headers.get('if-none-match') || '').includes(hash)) return new Response(null, { status: 304, headers });
     const key = `${HOST}/_file/${hash}`;
     let body = (await caches.default.match(key))?.body;

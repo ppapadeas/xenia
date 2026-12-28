@@ -37,4 +37,7 @@ page = call('GET', HOST + '/', '')
 assert page == files['index.html'].read_bytes(), 'η δημόσια σελίδα δεν είναι η νέα έκδοση'
 for name in (n for i, n in enumerate(files) if not n.startswith('photos/') or i % 20 == 0):
     assert call('GET', f'{HOST}/{name}', '') == files[name].read_bytes(), name
+for name, kind in (('xenia.csv', 'text/csv; charset=utf-8'), ('xenia.kml', 'application/vnd.google-earth.kml+xml'), ('xenia.geojson', 'application/geo+json')):
+    with urllib.request.urlopen(urllib.request.Request(f'{HOST}/{name}', headers={'User-Agent': 'xenia-publish'}), timeout=60) as r:
+        assert (r.headers['Content-Type'], r.headers['Access-Control-Allow-Origin']) == (kind, '*'), (name, dict(r.headers))
 print('η δημόσια σελίδα είναι η νέα έκδοση')

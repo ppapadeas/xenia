@@ -646,6 +646,55 @@
 "date": "",
 "n": 1
 },
+"RMA": {
+"title": "Royal Marmin Arachova, σελίδα του ξενοδοχείου",
+"url": "https://www.royalmarminarachova.gr/the-hotel",
+"kind": "άλλο",
+"date": "2026-12-28",
+"n": 1
+},
+"NTR": {
+"title": "newstourism.gr, επένδυση 16 εκατ. για το Santa Marina της Αράχωβας, 9.1.2023",
+"url": "https://newstourism.gr/ependysi-16-ekat-gia-santa-marina-arahovas/",
+"kind": "άλλο",
+"date": "2023-01-09",
+"n": 1
+},
+"SPE": {
+"title": "Εφορεία Αρχαιοτήτων Ηλείας, Συνεδριακό Κέντρο ΣΠΑΠ Αρχαίας Ολυμπίας, 14.11.2017",
+"url": "https://ilia-olympia.org/ημερίδες-συνέδρια/συνεδριακό-κέντρο-σπαπ-αρχαίας-ολυμπ/",
+"kind": "άλλο",
+"date": "2017-11-14",
+"n": 1
+},
+"SPC": {
+"title": "Υπουργείο Πολιτισμού, Αναβάθμιση Νέου Μουσείου Ολυμπίας, επισκευή κτιρίων ΣΠΑΠ",
+"url": "https://www.culture.gov.gr/el/service/SitePages/view.aspx?iID=1514",
+"kind": "άλλο",
+"date": "",
+"n": 1
+},
+"BIA": {
+"title": "Hotels.com, Bianco Resort, Πάργα",
+"url": "https://uk.hotels.com/ho1726870976/bianco-resort-adults-only-parga-greece/",
+"kind": "άλλο",
+"date": "2026-12-28",
+"n": 1
+},
+"KLV": {
+"title": "Ιστοσελίδα του κληροδοτήματος, ακίνητη περιουσία",
+"url": "",
+"kind": "άλλο",
+"date": "2026-12-28",
+"n": 1
+},
+"PZB": {
+"title": "Ιστολόγιο parga-zozefina, «Ανέγερση ξενία Πάργας (1953)», 24.3.2015",
+"url": "https://parga-zozefina.blogspot.com/2015/03/1953.html",
+"kind": "άλλο",
+"date": "2015-03-24",
+"n": 1
+},
 "ANA": {
 "title": "Αναγνώστης, «Ξενία: Το όραμα της αναβίωσης και η σκληρή πραγματικότητα», 30.11.2025",
 "url": "https://www.anagnostis.org/2025/11/30/xenia-to-orama-tis-anaviosis-kai-i-skliri-pragmatikotita-se-nafplio-kai-epidavro/",
@@ -861,7 +910,7 @@
 "url": "",
 "kind": "μηχανικός",
 "date": "",
-"n": 97
+"n": 98
 },
 "Κτηματολογικό φύλλο, Ν.Π.Δ.Δ. Ελληνικό Κτηματολόγιο": {
 "title": "Κτηματολογικό φύλλο, Ν.Π.Δ.Δ. Ελληνικό Κτηματολόγιο",
