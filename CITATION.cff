@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: Αν χρησιμοποιήσεις τη βάση ή τον κώδικα, κάνε αυτή την αναφορά.
+title: Τα Ξενία της Ελλάδας
+abstract: Ανοιχτή βάση δεδομένων και διαδραστικός χάρτης των ξενοδοχείων Ξενία του ΕΟΤ, με θέση, συντελεστές, ιστορικό, σημερινή κατάσταση και πηγές.
+type: dataset
+authors:
+  - family-names: Παπαδέας
+    given-names: Π.
+url: https://xenia.papadeas.gr
+repository-code: https://github.com/ppapadeas/xenia
+license: ODbL-1.0
+date-released: '2026-12-28'
+keywords: [Ξενία, ΕΟΤ, αρχιτεκτονική, μοντερνισμός, Xenia, Greece, modernist architecture]
