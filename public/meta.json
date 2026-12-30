@@ -2,7 +2,7 @@
 "name": "Τα Ξενία της Ελλάδας",
 "logo": "ΞΕΝΙΑ",
 "per": false,
-"updated": "2026-12-28",
+"updated": "2026-12-30",
 "fields": [
 {
 "key": "alt",
@@ -450,6 +450,13 @@
 "url": "https://www.doma.archi/index/projects/3enodoxeio-3enia-mesologgioy",
 "kind": "έρευνα ή αρχείο",
 "date": "",
+"n": 1
+},
+"EKA": {
+"title": "Ν. Νικηταρίδης, «Η ιστορία του ξενοδοχείου «Ξενία» Τσαγκαράδας στο Πήλιο και οι Αιγυπτιώτες», Ελληνική Κοινότητα Αλεξανδρείας, 14.9.2018",
+"url": "https://ekalexandria.org/el/2018/09/14/i-istoria-toy-xenia-tsagkaradas-kai-oi-aigyptiotes/",
+"kind": "τύπος",
+"date": "2018-09-14",
 "n": 1
 },
 "LG": {
